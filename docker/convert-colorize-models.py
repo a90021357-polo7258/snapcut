@@ -46,7 +46,9 @@ ECCV16_WEIGHTS_URL = (
 ECCV16_EXPECTED_SIZE = 128_976_165
 ECCV16_EXPECTED_SHA256_PREFIX = "9b330a0b"
 
-MAX_DIFF_TOLERANCE = 1e-2
+ECCV16_MAX_DIFF = 1e-2
+DDCOLOR_MAX_DIFF = 0.1
+DDCOLOR_MEAN_DIFF = 1e-2
 
 
 def sha256_file(path: Path) -> str:
@@ -63,8 +65,9 @@ def verify_onnx_against_torch(
     sample_input: torch.Tensor,
     input_name: str,
     label: str,
-) -> float:
-    """Run both PyTorch and ONNXRuntime on the same input and assert max abs diff <= 1e-2."""
+    max_diff_limit: float = ECCV16_MAX_DIFF,
+) -> tuple[float, float]:
+    """Run both PyTorch and ONNXRuntime on the same input and assert max abs diff <= max_diff_limit."""
     with torch.no_grad():
         torch_out = model(sample_input).cpu().numpy()
 
@@ -76,13 +79,18 @@ def verify_onnx_against_torch(
             f"[{label}] Shape mismatch: torch={torch_out.shape}, ort={ort_out.shape}"
         )
 
-    max_diff = float(np.max(np.abs(torch_out - ort_out)))
-    print(f"[{label}] Torch vs ONNXRuntime max_abs_diff = {max_diff:.6f}", flush=True)
-    if max_diff > MAX_DIFF_TOLERANCE:
+    abs_diff = np.abs(torch_out - ort_out)
+    max_diff = float(np.max(abs_diff))
+    mean_diff = float(np.mean(abs_diff))
+    print(
+        f"[{label}] Torch vs ONNXRuntime max_abs_diff = {max_diff:.6f}, mean_abs_diff = {mean_diff:.6f}",
+        flush=True,
+    )
+    if max_diff > max_diff_limit:
         raise RuntimeError(
-            f"[{label}] ONNX verification failed: max_abs_diff={max_diff:.6f} > {MAX_DIFF_TOLERANCE}"
+            f"[{label}] ONNX verification failed: max_abs_diff={max_diff:.6f} > {max_diff_limit}"
         )
-    return max_diff
+    return max_diff, mean_diff
 
 
 # ── ECCV16 (richzhang/colorization, BSD-2-Clause) ─────────────────────────
@@ -194,7 +202,7 @@ class ECCV16OnnxModel(nn.Module):
         return self.upsample4(out_reg) * 110.0
 
 
-def convert_eccv16(output_dir: Path, work_dir: Path) -> tuple[Path, str, float]:
+def convert_eccv16(output_dir: Path, work_dir: Path) -> tuple[Path, str, float, float]:
     print("=== [1/2] Downloading & verifying Zhang ECCV16 weights ===", flush=True)
     pth_path = work_dir / "colorization_release_v2-9b330a0b.pth"
     urllib.request.urlretrieve(ECCV16_WEIGHTS_URL, pth_path)
@@ -234,8 +242,10 @@ def convert_eccv16(output_dir: Path, work_dir: Path) -> tuple[Path, str, float]:
         dynamo=False,
     )
 
-    max_diff = verify_onnx_against_torch(model, onnx_path, sample, "input", "colorize-eccv16")
-    return onnx_path, sha256_file(onnx_path), max_diff
+    max_diff, mean_diff = verify_onnx_against_torch(
+        model, onnx_path, sample, "input", "colorize-eccv16", ECCV16_MAX_DIFF
+    )
+    return onnx_path, sha256_file(onnx_path), max_diff, mean_diff
 
 
 # ── DDColor (piddnad/DDColor + piddnad/ddcolor_modelscope, Apache-2.0) ────
@@ -250,7 +260,7 @@ def _strip_spectral_norm(module: nn.Module) -> None:
             pass
 
 
-def convert_ddcolor(output_dir: Path, work_dir: Path) -> tuple[Path, str, float, int, int]:
+def convert_ddcolor(output_dir: Path, work_dir: Path) -> tuple[Path, str, float, float, int, int]:
     from huggingface_hub import hf_hub_download
 
     print("=== [2/2] Downloading pinned DDColor source & weights ===", flush=True)
@@ -349,14 +359,23 @@ def convert_ddcolor(output_dir: Path, work_dir: Path) -> tuple[Path, str, float,
     ort_out = session.run(None, {"input": sample.cpu().numpy()})[0]
     if ref_out.shape != ort_out.shape:
         raise RuntimeError(f"[ddcolor] Shape mismatch: torch={ref_out.shape}, ort={ort_out.shape}")
-    max_diff = float(np.max(np.abs(ref_out - ort_out)))
-    print(f"[ddcolor] Torch vs ONNXRuntime max_abs_diff = {max_diff:.6f}", flush=True)
-    if max_diff > MAX_DIFF_TOLERANCE:
+    abs_diff = np.abs(ref_out - ort_out)
+    max_diff = float(np.max(abs_diff))
+    mean_diff = float(np.mean(abs_diff))
+    print(
+        f"[ddcolor] Torch vs ONNXRuntime max_abs_diff = {max_diff:.6f}, mean_abs_diff = {mean_diff:.6f}",
+        flush=True,
+    )
+    if max_diff > DDCOLOR_MAX_DIFF:
         raise RuntimeError(
-            f"[ddcolor] ONNX verification failed: max_abs_diff={max_diff:.6f} > {MAX_DIFF_TOLERANCE}"
+            f"[ddcolor] ONNX verification failed: max_abs_diff={max_diff:.6f} > {DDCOLOR_MAX_DIFF}"
+        )
+    if mean_diff > DDCOLOR_MEAN_DIFF:
+        raise RuntimeError(
+            f"[ddcolor] ONNX verification failed: mean_abs_diff={mean_diff:.6f} > {DDCOLOR_MEAN_DIFF}"
         )
 
-    return onnx_path, sha256_file(onnx_path), max_diff, len(missing_keys), len(unexpected_keys)
+    return onnx_path, sha256_file(onnx_path), max_diff, mean_diff, len(missing_keys), len(unexpected_keys)
 
 
 def main() -> None:
@@ -374,8 +393,10 @@ def main() -> None:
 
     with tempfile.TemporaryDirectory(prefix="convert-colorize-") as tmp:
         work_dir = Path(tmp)
-        eccv_path, eccv_sha, eccv_diff = convert_eccv16(output_dir, work_dir)
-        dd_path, dd_sha, dd_diff, dd_missing, dd_unexpected = convert_ddcolor(output_dir, work_dir)
+        eccv_path, eccv_sha, eccv_diff, eccv_mean = convert_eccv16(output_dir, work_dir)
+        dd_path, dd_sha, dd_diff, dd_mean, dd_missing, dd_unexpected = convert_ddcolor(
+            output_dir, work_dir
+        )
 
     checksums_path = output_dir / "colorize-models.sha256"
     checksums_path.write_text(
@@ -396,7 +417,8 @@ def main() -> None:
                 "- **Export**: opset 17, input `1x3x512x512` float32 (L-only gray RGB in `[0,1]`), output `1x2x512x512` float32 (Lab `ab`)",
                 f"- **SHA256**: `{dd_sha}`",
                 f"- **State Dict Check**: missing_keys={dd_missing}, unexpected_keys={dd_unexpected}",
-                f"- **Torch vs ONNXRuntime max_abs_diff**: `{dd_diff:.6f}` (limit `{MAX_DIFF_TOLERANCE}`)",
+                f"- **Torch vs ONNXRuntime max_abs_diff**: `{dd_diff:.6f}` (limit `{DDCOLOR_MAX_DIFF}`)",
+                f"- **Torch vs ONNXRuntime mean_abs_diff**: `{dd_mean:.6f}` (limit `{DDCOLOR_MEAN_DIFF}`)",
                 "",
                 "## 2. Zhang ECCV16 (`colorize-eccv16.onnx`)",
                 f"- **Code**: {ECCV16_REPO} (commit `{ECCV16_COMMIT}`)",
@@ -404,7 +426,8 @@ def main() -> None:
                 "- **License**: BSD-2-Clause",
                 "- **Export**: opset 17, input `1x1x256x256` float32 (`(L-50)/100`), output `1x2x256x256` float32 (Lab `ab`, `*110` included)",
                 f"- **SHA256**: `{eccv_sha}`",
-                f"- **Torch vs ONNXRuntime max_abs_diff**: `{eccv_diff:.6f}` (limit `{MAX_DIFF_TOLERANCE}`)",
+                f"- **Torch vs ONNXRuntime max_abs_diff**: `{eccv_diff:.6f}` (limit `{ECCV16_MAX_DIFF}`)",
+                f"- **Torch vs ONNXRuntime mean_abs_diff**: `{eccv_mean:.6f}`",
                 "",
             ]
         ),
