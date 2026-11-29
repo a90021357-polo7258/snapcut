@@ -38,7 +38,7 @@
       },
       "packages": {
         "common": ["rembg==2.0.62"],
-        "amd64": ["onnxruntime-gpu==1.20.1", "mediapipe>=0.10.21"],
+        "amd64": ["onnxruntime-gpu==1.20.2", "mediapipe>=0.10.21"],
         "arm64": ["onnxruntime==1.20.1", "mediapipe>=0.10.18"]
       },
       "pipFlags": {},
@@ -170,7 +170,7 @@
       },
       "packages": {
         "common": ["huggingface-hub[hf_xet]==0.36.2"],
-        "amd64": ["onnxruntime-gpu==1.20.1"],
+        "amd64": ["onnxruntime-gpu==1.20.2"],
         "arm64": ["onnxruntime==1.20.1", "protobuf>=4.25.3,<5"]
       },
       "pipFlags": {},
@@ -342,7 +342,7 @@
       "packages": {
         "common": ["huggingface-hub[hf_xet]==0.36.2", "setuptools<75"],
         "amd64": [
-          "onnxruntime-gpu==1.20.1",
+          "onnxruntime-gpu==1.20.2",
           "mediapipe>=0.10.21",
           "torch==2.7.0+cu126 torchvision==0.22.0+cu126 --index-url https://download.pytorch.org/whl/cu126",
           "lpips",
