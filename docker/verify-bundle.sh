@@ -61,12 +61,23 @@ run_python() {
 SITE_PACKAGES="$(run_python -c "import sysconfig; print(sysconfig.get_path('purelib') or '')")"
 [[ -n "${SITE_PACKAGES}" && -d "${SITE_PACKAGES}" ]] || fail "Could not resolve valid site-packages directory: '${SITE_PACKAGES}'" 1
 
+dump_err() {
+  local err_file="$1"
+  local lines="${2:-40}"
+  if [[ -s "${err_file}" ]]; then
+    echo "--- last ${lines} lines of ${err_file} ---" >&2
+    tail -n "${lines}" "${err_file}" >&2
+  fi
+}
+
 check_imports() {
   local mods="$1"
   for mod in ${mods}; do
-    if run_python -c "import ${mod}" 2>/dev/null; then
+    local err_file="/tmp/verify-import-${mod}.err"
+    if run_python -c "import ${mod}" 2>"${err_file}"; then
       pass "import ${mod}"
     else
+      dump_err "${err_file}" 20
       fail "import ${mod} failed" 2
     fi
   done
@@ -167,7 +178,7 @@ case "${BUNDLE_ID}" in
     check_imports "onnxruntime cv2"
     ;;
   upscale-enhance)
-    check_imports "torch realesrgan onnxruntime"
+    check_imports "torch torchvision realesrgan basicsr"
     ;;
   photo-restoration)
     check_imports "torch onnxruntime mediapipe"
@@ -199,16 +210,23 @@ smoke_background_removal() {
   local input="/fixtures/image/valid/test-200x150.png"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-rembg.png"
-  timeout 300 run_python "${AI_SCRIPTS}/remove_bg.py" "${input}" "${output}" 2>/dev/null || true
-  [[ -f "${output}" && -s "${output}" ]] || fail "remove_bg output missing or empty" 3
+  local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/remove_bg.py" "${input}" "${output}" 2>"${err_file}" || true
+  if [[ ! -f "${output}" || ! -s "${output}" ]]; then
+    dump_err "${err_file}" 40
+    fail "remove_bg output missing or empty" 3
+  fi
   # Verify it's a valid PNG (check magic bytes)
-  run_python -c "
+  if ! run_python -c "
 import sys
 with open('${output}', 'rb') as f:
     magic = f.read(8)
 if magic[:4] != b'\\x89PNG':
     sys.exit(1)
-" || fail "remove_bg output is not a valid PNG" 3
+"; then
+    dump_err "${err_file}" 40
+    fail "remove_bg output is not a valid PNG" 3
+  fi
   pass "remove_bg produced valid PNG output"
 }
 
@@ -216,8 +234,12 @@ smoke_face_detection() {
   local input="/fixtures/image/valid/sample-photo.jpg"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-faces.png"
-  timeout 300 run_python "${AI_SCRIPTS}/detect_faces.py" "${input}" "${output}" 2>/dev/null || true
-  [[ -f "${output}" ]] || fail "detect_faces output missing" 3
+  local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/detect_faces.py" "${input}" "${output}" 2>"${err_file}" || true
+  if [[ ! -f "${output}" ]]; then
+    dump_err "${err_file}" 40
+    fail "detect_faces output missing" 3
+  fi
   pass "detect_faces produced output"
 }
 
@@ -237,10 +259,16 @@ img.save('${input}')
 
   for model in ddcolor opencv; do
     local output="/tmp/verify-smoke-color-${model}.png"
-    timeout 300 run_python "${AI_SCRIPTS}/colorize.py" "${input}" "${output}" "{\"model\":\"${model}\"}" \
-      || fail "colorize (${model}) failed" 3
-    [[ -f "${output}" && -s "${output}" ]] || fail "colorize (${model}) output missing or empty" 3
-    run_python -c "
+    local err_file="/tmp/verify-smoke-${BUNDLE_ID}-${model}.err"
+    if ! timeout 300 "${PYTHON}" "${AI_SCRIPTS}/colorize.py" "${input}" "${output}" "{\"model\":\"${model}\"}" 2>"${err_file}"; then
+      dump_err "${err_file}" 40
+      fail "colorize (${model}) failed" 3
+    fi
+    if [[ ! -f "${output}" || ! -s "${output}" ]]; then
+      dump_err "${err_file}" 40
+      fail "colorize (${model}) output missing or empty" 3
+    fi
+    if ! run_python -c "
 import sys
 import cv2
 import numpy as np
@@ -254,7 +282,10 @@ print(f'  colorize (${model}) mean saturation: {mean_sat:.2f}')
 if mean_sat < 2.0:
     print(f'Output appears grayscale (mean_sat={mean_sat:.2f} < 2.0)', file=sys.stderr)
     sys.exit(1)
-" || fail "colorize (${model}) output remained grayscale" 3
+"; then
+      dump_err "${err_file}" 40
+      fail "colorize (${model}) output remained grayscale" 3
+    fi
     pass "colorize (${model}) produced colorized output"
   done
 }
@@ -263,9 +294,13 @@ smoke_upscale_enhance() {
   local input="/fixtures/image/valid/test-100x100.jpg"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-upscale.png"
-  timeout 300 run_python "${AI_SCRIPTS}/upscale.py" "${input}" "${output}" '{"scale":2}' 2>/dev/null || true
-  [[ -f "${output}" && -s "${output}" ]] || fail "upscale output missing or empty" 3
-  run_python -c "
+  local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/upscale.py" "${input}" "${output}" '{"scale":2}' 2>"${err_file}" || true
+  if [[ ! -f "${output}" || ! -s "${output}" ]]; then
+    dump_err "${err_file}" 40
+    fail "upscale output missing or empty" 3
+  fi
+  if ! run_python -c "
 from PIL import Image
 inp = Image.open('${input}')
 out = Image.open('${output}')
@@ -273,7 +308,10 @@ if out.width <= inp.width or out.height <= inp.height:
     print(f'Output {out.size} not larger than input {inp.size}')
     exit(1)
 print(f'  Upscale: {inp.size} -> {out.size}')
-" || fail "upscale output dimensions not larger than input" 3
+"; then
+    dump_err "${err_file}" 40
+    fail "upscale output dimensions not larger than input" 3
+  fi
   pass "upscale produced larger output"
 }
 
@@ -281,8 +319,12 @@ smoke_photo_restoration() {
   local input="/fixtures/image/valid/test-100x100.jpg"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-restore.png"
-  timeout 300 run_python "${AI_SCRIPTS}/restore.py" "${input}" "${output}" 2>/dev/null || true
-  [[ -f "${output}" && -s "${output}" ]] || fail "restore output missing or empty" 3
+  local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/restore.py" "${input}" "${output}" 2>"${err_file}" || true
+  if [[ ! -f "${output}" || ! -s "${output}" ]]; then
+    dump_err "${err_file}" 40
+    fail "restore output missing or empty" 3
+  fi
   pass "restore produced output"
 }
 
@@ -301,9 +343,10 @@ draw.text((20, 20), 'Hello SnapOtter', fill='black', font=font)
 img.save('${input}')
 " 2>/dev/null
   local result
-  result="$(timeout 300 run_python "${AI_SCRIPTS}/ocr.py" "${input}" '{"quality":"balanced","enhance":false}' 2>/dev/null)" || result=""
+  local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
+  result="$(timeout 300 "${PYTHON}" "${AI_SCRIPTS}/ocr.py" "${input}" '{"quality":"balanced","enhance":false}' 2>"${err_file}")" || result=""
   # Check stdout JSON has success=true and non-empty text
-  echo "${result}" | run_python -c "
+  if ! echo "${result}" | run_python -c "
 import json, sys
 data = json.load(sys.stdin)
 if not data.get('success'):
@@ -314,7 +357,10 @@ if not text.strip():
     print('OCR returned empty text', file=sys.stderr)
     sys.exit(1)
 print(f'  OCR text: {text[:80]}')
-" || fail "OCR smoke test assertion failed" 3
+"; then
+    dump_err "${err_file}" 40
+    fail "OCR smoke test assertion failed" 3
+  fi
   pass "ocr returned valid result"
 }
 
@@ -322,9 +368,10 @@ smoke_transcription() {
   local input="/fixtures/audio/valid/speech-10s.wav"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local result
-  result="$(timeout 300 run_python "${AI_SCRIPTS}/transcribe.py" "${input}" 2>/dev/null)" || result=""
+  local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
+  result="$(timeout 300 "${PYTHON}" "${AI_SCRIPTS}/transcribe.py" "${input}" 2>"${err_file}")" || result=""
   # Check stdout JSON has success=true and non-empty segments
-  echo "${result}" | run_python -c "
+  if ! echo "${result}" | run_python -c "
 import json, sys
 data = json.load(sys.stdin)
 if not data.get('success'):
@@ -335,7 +382,10 @@ if not segments:
     print('Transcription returned empty segments', file=sys.stderr)
     sys.exit(1)
 print(f'  Transcription segments: {len(segments)}')
-" || fail "Transcription smoke test assertion failed" 3
+"; then
+    dump_err "${err_file}" 40
+    fail "Transcription smoke test assertion failed" 3
+  fi
   pass "transcribe returned valid result"
 }
 
