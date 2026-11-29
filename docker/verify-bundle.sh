@@ -13,7 +13,7 @@ set -euo pipefail
 # Expects:
 #   /bundles/<bundleId>-<arch>.tar.gz       (read-only mount)
 #   /bundles/<bundleId>-<arch>.tar.gz.sha256
-#   /fixtures/                              (test fixtures, read-only mount)
+#   /fixtures/                              (test fixtures: image/valid/, audio/valid/, read-only mount)
 #
 # Runs with --entrypoint bash (no entrypoint bootstrap), so uses /opt/venv
 # directly rather than /data/ai/venv.
@@ -30,7 +30,6 @@ STAGING="/tmp/verify-staging"
 
 VENV="/opt/venv"
 PYTHON="${VENV}/bin/python3"
-SITE_PACKAGES="${VENV}/lib/python3.11/site-packages"
 
 export MODELS_PATH="${MODELS_PATH:-/tmp/verify-models}"
 export U2NET_HOME="${MODELS_PATH}/rembg"
@@ -58,6 +57,9 @@ fail() {
 run_python() {
   "${PYTHON}" "$@"
 }
+
+SITE_PACKAGES="$(run_python -c "import sysconfig; print(sysconfig.get_path('purelib') or '')")"
+[[ -n "${SITE_PACKAGES}" && -d "${SITE_PACKAGES}" ]] || fail "Could not resolve valid site-packages directory: '${SITE_PACKAGES}'" 1
 
 check_imports() {
   local mods="$1"
@@ -194,7 +196,7 @@ log "Phase 4: Functional Smoke Tests"
 AI_SCRIPTS="/app/packages/ai/python"
 
 smoke_background_removal() {
-  local input="/fixtures/test-200x150.png"
+  local input="/fixtures/image/valid/test-200x150.png"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-rembg.png"
   timeout 300 run_python "${AI_SCRIPTS}/remove_bg.py" "${input}" "${output}" 2>/dev/null || true
@@ -211,7 +213,7 @@ if magic[:4] != b'\\x89PNG':
 }
 
 smoke_face_detection() {
-  local input="/fixtures/sample-photo.jpg"
+  local input="/fixtures/image/valid/sample-photo.jpg"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-faces.png"
   timeout 300 run_python "${AI_SCRIPTS}/detect_faces.py" "${input}" "${output}" 2>/dev/null || true
@@ -225,7 +227,7 @@ smoke_object_eraser_colorize() {
   run_python -c "
 import os
 from PIL import Image
-src = '/fixtures/sample-photo.jpg' if os.path.exists('/fixtures/sample-photo.jpg') else '/fixtures/test-100x100.jpg'
+src = '/fixtures/image/valid/sample-photo.jpg' if os.path.exists('/fixtures/image/valid/sample-photo.jpg') else '/fixtures/image/valid/test-100x100.jpg'
 if os.path.exists(src):
     img = Image.open(src).convert('L').resize((128, 128))
 else:
@@ -258,7 +260,7 @@ if mean_sat < 2.0:
 }
 
 smoke_upscale_enhance() {
-  local input="/fixtures/test-100x100.jpg"
+  local input="/fixtures/image/valid/test-100x100.jpg"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-upscale.png"
   timeout 300 run_python "${AI_SCRIPTS}/upscale.py" "${input}" "${output}" '{"scale":2}' 2>/dev/null || true
@@ -276,7 +278,7 @@ print(f'  Upscale: {inp.size} -> {out.size}')
 }
 
 smoke_photo_restoration() {
-  local input="/fixtures/test-100x100.jpg"
+  local input="/fixtures/image/valid/test-100x100.jpg"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-restore.png"
   timeout 300 run_python "${AI_SCRIPTS}/restore.py" "${input}" "${output}" 2>/dev/null || true
@@ -317,7 +319,7 @@ print(f'  OCR text: {text[:80]}')
 }
 
 smoke_transcription() {
-  local input="/fixtures/content/speech-10s.wav"
+  local input="/fixtures/audio/valid/speech-10s.wav"
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local result
   result="$(timeout 300 run_python "${AI_SCRIPTS}/transcribe.py" "${input}" 2>/dev/null)" || result=""
