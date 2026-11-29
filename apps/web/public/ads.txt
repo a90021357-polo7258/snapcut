@@ -1,0 +1,7 @@
+# SnapCut (스냅컷) ads.txt
+# Google AdSense 공식 승인 후 발급받은 ca-pub-XXXXXXXXXXXXXXXX 로 실제 Publisher ID를 교체하세요.
+# 규격: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# AdSense 승인 후 아래 행 활성화:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+

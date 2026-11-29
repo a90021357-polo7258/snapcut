@@ -1,0 +1,6 @@
+@import url('../../../../../../0_design_system/theme.css');
+@import "../../../web/src/styles/globals.css";
+@source "../../../web/src/**/*.tsx";
+@source "../../../web/src/**/*.ts";
+@source "../**/*.tsx";
+@source "../**/*.ts";

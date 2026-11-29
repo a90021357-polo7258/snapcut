@@ -1,0 +1,286 @@
+[
+  {
+    "id": "preset-ecom-rocket-01",
+    "title": "[쿠팡 로켓등록 원클릭 콤보]",
+    "description": "쿠팡 상품 등록용 1000x1000px 순백색 배경 규격을 빠르게 완성합니다. 누끼따기 후 정방형 캔버스 배치 및 WebP 용량 압축.",
+    "category": "ecommerce",
+    "author": {
+      "id": "author-ecom-pro",
+      "name": "SNAP CUT 공식 프리셋",
+      "badge": "OFFICIAL"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 1420,
+      "nodes": [
+        { "step": 1, "toolId": "remove-background", "toolNameKo": "AI 배경 투명화", "settings": {} },
+        { "step": 2, "toolId": "resize", "toolNameKo": "1000x1000 정방형 리사이즈", "settings": { "width": 1000, "height": 1000, "fit": "contain", "background": "#FFFFFF" } },
+        { "step": 3, "toolId": "compress", "toolNameKo": "WebP 용량 압축", "settings": { "format": "webp", "quality": 85 } }
+      ]
+    },
+    "stats": { "runsCount": 1842, "likesCount": 349, "forksCount": 218 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=80&bg=white",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["쿠팡", "누끼", "스마트스토어", "WebP"],
+    "createdAt": "2026-09-20T10:00:00Z",
+    "isFeatured": true,
+    "isOfficial": true
+  },
+  {
+    "id": "preset-ecom-smartstore-01",
+    "title": "[스마트스토어 썸네일 정방형 누끼팩]",
+    "description": "네이버 쇼핑 상품 규격에 맞춘 스마트 크롭 후 1000x1000 캔버스 정렬 및 JPEG 고화질 압축.",
+    "category": "ecommerce",
+    "author": {
+      "id": "author-naver-guru",
+      "name": "네이버쇼핑랩",
+      "badge": "VERIFIED"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 1380,
+      "nodes": [
+        { "step": 1, "toolId": "crop", "toolNameKo": "피사체 중심 1:1 스마트 크롭", "settings": { "aspect": "1:1" } },
+        { "step": 2, "toolId": "resize", "toolNameKo": "1000x1000 캔버스 정렬", "settings": { "width": 1000, "height": 1000, "fit": "cover" } },
+        { "step": 3, "toolId": "compress", "toolNameKo": "용량 최적화 압축", "settings": { "format": "jpeg", "quality": 90 } }
+      ]
+    },
+    "stats": { "runsCount": 1420, "likesCount": 280, "forksCount": 175 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["네이버", "스마트스토어", "썸네일", "1:1"],
+    "createdAt": "2026-09-21T12:00:00Z",
+    "isFeatured": true
+  },
+  {
+    "id": "preset-video-shorts-01",
+    "title": "[쇼츠/릴스 1분 컷팩 (9:16 최적화)]",
+    "description": "유튜브 쇼츠, 틱톡, 릴스 규격에 맞춘 9:16(1080x1920) 세이프존 리사이즈 및 모바일 최적화 압축.",
+    "category": "video",
+    "author": {
+      "id": "author-shorts-king",
+      "name": "숏폼마스터",
+      "badge": "TOP CREATOR"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 1850,
+      "nodes": [
+        { "step": 1, "toolId": "crop", "toolNameKo": "9:16 세로형 비율 크롭", "settings": { "aspect": "9:16" } },
+        { "step": 2, "toolId": "resize", "toolNameKo": "1080x1920 세로 리사이즈", "settings": { "width": 1080, "height": 1920, "fit": "cover" } },
+        { "step": 3, "toolId": "compress", "toolNameKo": "모바일 스트리밍 압축", "settings": { "quality": 88 } }
+      ]
+    },
+    "stats": { "runsCount": 2310, "likesCount": 512, "forksCount": 380 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "9:16"
+    },
+    "tags": ["쇼츠", "릴스", "틱톡", "9:16"],
+    "createdAt": "2026-09-21T15:30:00Z",
+    "isFeatured": true
+  },
+  {
+    "id": "preset-video-yt-thumb-01",
+    "title": "[유튜브 4K 썸네일 디테일 복원팩]",
+    "description": "흐릿한 인물 표정과 캡처 사진을 AI 얼굴 복원 엔진으로 선명하게 살리고 4K 업스케일 후 1280x720 썸네일 규격으로 정돈.",
+    "category": "video",
+    "author": {
+      "id": "author-yt-editor",
+      "name": "백만유튜버PD",
+      "badge": "PRO"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 2100,
+      "nodes": [
+        { "step": 1, "toolId": "enhance-faces", "toolNameKo": "AI 얼굴 표정 복원", "settings": {} },
+        { "step": 2, "toolId": "upscale", "toolNameKo": "4K AI 초고화질 업스케일", "settings": { "scale": 4 } },
+        { "step": 3, "toolId": "resize", "toolNameKo": "1280x720 썸네일 정렬", "settings": { "width": 1280, "height": 720, "fit": "cover" } }
+      ]
+    },
+    "stats": { "runsCount": 984, "likesCount": 215, "forksCount": 130 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "16:9"
+    },
+    "tags": ["유튜브", "썸네일", "얼굴복원", "4K"],
+    "createdAt": "2026-09-22T08:20:00Z"
+  },
+  {
+    "id": "preset-doc-security-01",
+    "title": "[공공기관 제출용 300DPI 서명 암호화]",
+    "description": "공공기관 및 법원 제출 시 민감한 위치/기기 EXIF 메타데이터를 제거하고 300DPI 선명도로 서류 규격을 정리합니다.",
+    "category": "document",
+    "author": {
+      "id": "author-legal-tech",
+      "name": "행정비즈니스랩",
+      "badge": "LEGAL PRO"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 1150,
+      "nodes": [
+        { "step": 1, "toolId": "strip-metadata", "toolNameKo": "EXIF 개인정보 완전 파기", "settings": {} },
+        { "step": 2, "toolId": "resize", "toolNameKo": "300DPI A4 규격 정렬", "settings": { "width": 2480, "height": 3508, "fit": "contain", "background": "#FFFFFF" } },
+        { "step": 3, "toolId": "compress", "toolNameKo": "문서 최적화 압축", "settings": { "format": "jpeg", "quality": 95 } }
+      ]
+    },
+    "stats": { "runsCount": 756, "likesCount": 189, "forksCount": 94 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1568667256549-094345857637?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1568667256549-094345857637?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["공공기관", "EXIF삭제", "보안", "300DPI"],
+    "createdAt": "2026-09-22T11:00:00Z"
+  },
+  {
+    "id": "preset-doc-receipt-01",
+    "title": "[견적서/영수증 초경량 일괄 압축팩]",
+    "description": "용량이 큰 영수증/세금계산서 스캔본의 노이즈를 정리하고, 1MB 미만 초경량 WebP/PDF로 압축하여 이메일 첨부 제한을 통과시킵니다.",
+    "category": "document",
+    "author": {
+      "id": "author-office-ninja",
+      "name": "총무의달인",
+      "badge": "VERIFIED"
+    },
+    "pipeline": {
+      "totalSteps": 2,
+      "estimatedRuntimeMs": 950,
+      "nodes": [
+        { "step": 1, "toolId": "resize", "toolNameKo": "문서 가독 해상도 리사이즈", "settings": { "width": 1600, "height": 2200, "fit": "contain" } },
+        { "step": 2, "toolId": "compress", "toolNameKo": "초경량 WebP 압축", "settings": { "format": "webp", "quality": 75 } }
+      ]
+    },
+    "stats": { "runsCount": 630, "likesCount": 142, "forksCount": 88 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["영수증", "견적서", "초경량", "이메일"],
+    "createdAt": "2026-09-22T14:10:00Z"
+  },
+  {
+    "id": "preset-design-lookbook-01",
+    "title": "[인스타 감성 룩북 4K 업스케일]",
+    "description": "인플루언서 및 패션 브랜드 전용. 인스타 피드 4:5(1080x1350) 비율 크롭 후 4K 업스케일로 원단 디테일과 질감을 극대화.",
+    "category": "design",
+    "author": {
+      "id": "author-fashion-dir",
+      "name": "성수동포토그래퍼",
+      "badge": "DIRECTOR"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 1920,
+      "nodes": [
+        { "step": 1, "toolId": "crop", "toolNameKo": "인스타 4:5 세로 비율 크롭", "settings": { "aspect": "4:5" } },
+        { "step": 2, "toolId": "upscale", "toolNameKo": "원단 질감 4K 업스케일", "settings": { "scale": 2 } },
+        { "step": 3, "toolId": "compress", "toolNameKo": "고화질 인스타 압축", "settings": { "format": "jpeg", "quality": 92 } }
+      ]
+    },
+    "stats": { "runsCount": 1540, "likesCount": 420, "forksCount": 265 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["인스타그램", "룩북", "4:5", "업스케일"],
+    "createdAt": "2026-09-23T09:40:00Z",
+    "isFeatured": true
+  },
+  {
+    "id": "preset-design-cardnews-01",
+    "title": "[카드뉴스 화이트 보더 정방형팩]",
+    "description": "인스타 캐러셀 카드뉴스 전용. 1:1 정방형 크롭 후 40px 깔끔한 여백 보더를 둘러 전시회 갤러리 액자 같은 고급스러운 피드 연출.",
+    "category": "design",
+    "author": {
+      "id": "author-branding-lab",
+      "name": "미니멀디자이너",
+      "badge": "DESIGNER"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 1280,
+      "nodes": [
+        { "step": 1, "toolId": "crop", "toolNameKo": "1:1 스마트 크롭", "settings": { "aspect": "1:1" } },
+        { "step": 2, "toolId": "border", "toolNameKo": "40px 퓨어 화이트 보더", "settings": { "borderWidth": 40, "borderColor": "#FFFFFF" } },
+        { "step": 3, "toolId": "resize", "toolNameKo": "1080x1080 규격화", "settings": { "width": 1080, "height": 1080, "fit": "cover" } }
+      ]
+    },
+    "stats": { "runsCount": 890, "likesCount": 234, "forksCount": 145 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["카드뉴스", "보더", "인스타", "정방형"],
+    "createdAt": "2026-09-23T13:15:00Z"
+  },
+  {
+    "id": "preset-batch-heic-01",
+    "title": "[아이폰 HEIC 일괄 JPG 변환 & EXIF 삭제]",
+    "description": "아이폰 HEIC 사진을 범용 JPG로 일괄 변환하고 EXIF·GPS 메타데이터를 제거합니다.",
+    "category": "batch",
+    "author": {
+      "id": "author-dev-ops",
+      "name": "맥유저필수템",
+      "badge": "DEV"
+    },
+    "pipeline": {
+      "totalSteps": 3,
+      "estimatedRuntimeMs": 1350,
+      "nodes": [
+        { "step": 1, "toolId": "strip-metadata", "toolNameKo": "EXIF·GPS 메타데이터 제거", "settings": {} },
+        { "step": 2, "toolId": "convert", "toolNameKo": "HEIC ➔ JPG 고속 변환", "settings": { "format": "jpg" } },
+        { "step": 3, "toolId": "compress", "toolNameKo": "웹 호환 90% 압축", "settings": { "format": "jpeg", "quality": 90 } }
+      ]
+    },
+    "stats": { "runsCount": 2840, "likesCount": 690, "forksCount": 490 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["아이폰", "HEIC", "JPG변환", "배치"],
+    "createdAt": "2026-09-23T16:00:00Z",
+    "isFeatured": true
+  },
+  {
+    "id": "preset-batch-webp-01",
+    "title": "[웹 업로드용 초경량 WebP 일괄 압축]",
+    "description": "블로그나 웹사이트 로딩 속도 최적화를 위해 PNG/JPG 파일들을 경량 WebP 포맷으로 일괄 전환해 용량을 줄입니다.",
+    "category": "batch",
+    "author": {
+      "id": "author-seo-master",
+      "name": "속도최적화장인",
+      "badge": "SPEED PRO"
+    },
+    "pipeline": {
+      "totalSteps": 2,
+      "estimatedRuntimeMs": 1100,
+      "nodes": [
+        { "step": 1, "toolId": "convert", "toolNameKo": "WebP 포맷 일괄 변환", "settings": { "format": "webp" } },
+        { "step": 2, "toolId": "compress", "toolNameKo": "WebP 용량 최적화 압축", "settings": { "format": "webp", "quality": 80 } }
+      ]
+    },
+    "stats": { "runsCount": 1780, "likesCount": 388, "forksCount": 240 },
+    "media": {
+      "beforeThumb": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+      "afterThumb": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+      "aspectRatio": "1:1"
+    },
+    "tags": ["WebP", "용량절감", "속도최적화", "배치"],
+    "createdAt": "2026-09-23T18:20:00Z"
+  }
+]

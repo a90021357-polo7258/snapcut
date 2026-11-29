@@ -1,0 +1,114 @@
+###############################################################################
+# Test infrastructure - run with:
+#   docker compose -f docker/docker-compose.test.yml up --build --abort-on-container-exit
+###############################################################################
+name: snapotter-test
+services:
+  # ── Unit + Integration tests ─────────────────────────────────────────────
+  test-unit:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.test
+    container_name: SnapOtter-test-unit
+    # Functional gate: run the suite without --coverage. The lean test image
+    # skips binary-gated tools (AI models need on-demand bundles, etc.), so it
+    # cannot meet the host-calibrated coverage thresholds; coverage stays
+    # enforced on host CI where every tool is present.
+    command: ["pnpm", "vitest", "run", "--reporter=verbose"]
+    environment:
+      - NODE_ENV=test
+      - AUTH_ENABLED=true
+      - DEFAULT_USERNAME=admin
+      - DEFAULT_PASSWORD=admin
+      - DATABASE_URL=postgres://snapotter:snapotter@postgres:5432/snapotter_test
+      # Tells tests/global-setup.ts to use these servers instead of spawning
+      # testcontainers (no docker daemon inside the test container).
+      - TEST_DATABASE_URL=postgres://snapotter:snapotter@postgres:5432/snapotter_test
+      - TEST_REDIS_URL=redis://redis:6379
+      - REDIS_URL=redis://redis:6379
+      - WORKSPACE_PATH=/tmp/test-workspace
+      - MAX_MEGAPIXELS=100
+      - RATE_LIMIT_PER_MIN=1000
+      # The macOS Docker VM runs Sharp/FFmpeg ~2-3x slower than the host and
+      # oversubscribes CPU across parallel vitest forks, so heavy ops (e.g. a
+      # 12MP stress-image enhance) blow past the 30s test sync window and fall
+      # back to a 202 that sync-asserting tests reject. Give the sync window
+      # generous headroom (honored by tests/setup/per-fork-env.ts) and keep the
+      # framework test/hook timeouts above it so a slow-but-correct job returns
+      # 200 instead of tripping a vitest timeout. Host/CI keep the 30s defaults.
+      - SYNC_WAIT_MS=120000
+      - VITEST_TEST_TIMEOUT=180000
+      - VITEST_HOOK_TIMEOUT=120000
+    tmpfs:
+      - /tmp/test-workspace
+      - /tmp
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  # ── E2E tests (Playwright against full app) ─────────────────────────────
+  test-e2e:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.test
+    container_name: SnapOtter-test-e2e
+    # Visual project is excluded: linux baselines are managed by the
+    # update-visual-baselines workflow, not generated inside the container.
+    command:
+      [
+        "sh",
+        "-c",
+        "npx playwright install --with-deps chromium && pnpm playwright test --project=chromium && pnpm playwright test --project=chromium-serial --workers=1",
+      ]
+    environment:
+      - NODE_ENV=test
+      - AUTH_ENABLED=true
+      - DEFAULT_USERNAME=admin
+      - DEFAULT_PASSWORD=admin
+      - DATABASE_URL=postgres://snapotter:snapotter@postgres:5432/snapotter_test
+      - REDIS_URL=redis://redis:6379
+      - WORKSPACE_PATH=/tmp/test-workspace
+      - MAX_MEGAPIXELS=100
+      - RATE_LIMIT_PER_MIN=1000
+      - CI=true
+    tmpfs:
+      - /tmp/test-workspace
+      - /tmp
+    depends_on:
+      test-unit:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:17-alpine
+    container_name: SnapOtter-test-postgres
+    environment:
+      POSTGRES_USER: snapotter
+      POSTGRES_PASSWORD: snapotter
+      POSTGRES_DB: snapotter_test
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U snapotter"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+    tmpfs:
+      - /var/lib/postgresql/data
+
+  redis:
+    image: redis:8-alpine
+    container_name: SnapOtter-test-redis
+    command: ["redis-server", "--maxmemory-policy", "noeviction", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+    tmpfs:
+      - /data

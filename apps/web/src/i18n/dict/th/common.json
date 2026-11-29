@@ -1,0 +1,4369 @@
+{
+  "locale": "th",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "สตูดิโอสวีท",
+    "onDeviceSecurity": "ความปลอดภัย HTTPS",
+    "about": "เกี่ยวกับ SNAP CUT",
+    "pricing": "ราคา",
+    "getPro": "เริ่มต้นกับ PRO",
+    "privacy": "นโยบายความเป็นส่วนตัว",
+    "terms": "ข้อกำหนดการให้บริการ",
+    "cookies": "นโยบายคุกกี้"
+  },
+  "sidebar": {
+    "categories": "หมวดหมู่เครื่องมือ",
+    "toolsCount": "{count} เครื่องมือ",
+    "catAll": "เครื่องมือทั้งหมด",
+    "catAllSub": "All Hub",
+    "catImage": "รูปภาพ",
+    "catImageSub": "AI Image",
+    "catPdf": "เอกสาร PDF",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "วิดีโอ",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "เสียง",
+    "catAudioSub": "High Audio",
+    "catFiles": "ไฟล์/การบีบอัด",
+    "catFilesSub": "File System",
+    "studioSuites": "สตูดิโอสวีท",
+    "pipeline": "การทำงานอัตโนมัติของไปป์ไลน์",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "โปรแกรมแก้ไขรูปภาพแคนวาส",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "ห้องเก็บไฟล์ออฟไลน์",
+    "vaultSub": "Local Vault",
+    "community": "ศูนย์กลางผู้สร้าง",
+    "communitySub": "C2C Pipeline",
+    "favorites": "รายการโปรดของฉัน",
+    "pinnedCount": "บันทึก {count} เครื่องมือแล้ว",
+    "folderVault": "ห้องเก็บโฟลเดอร์แบบกำหนดเอง",
+    "privacyTitle": "ส่งผ่าน HTTPS · ลบอัตโนมัติหลัง ~1 ชม.",
+    "privacyDesc": "Files are processed on our server and automatically deleted after about 1 hour."
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Online Media Converter & AI Background Remover",
+    "description": "Use 254+ online media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Online Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "ส่งผ่าน HTTPS · ลบอัตโนมัติ (~1 ชม.)",
+    "secCardDesc": "ไฟล์ถูกประมวลผลผ่าน HTTPS และลบอัตโนมัติหลังผ่านไปประมาณ 1 ชั่วโมง",
+    "secArchTitle": "สถาปัตยกรรมการประมวลผลบนเว็บ",
+    "secArchDesc": "ประมวลผลผ่าน HTTPS · ลบอัตโนมัติหลังประมาณ 1 ชั่วโมง",
+    "secWasmTitle": "การประมวลผลบนเว็บที่ปรับแต่งแล้ว",
+    "secWasmDesc": "ประมวลผลรวดเร็วบนเบราว์เซอร์พร้อมแสดงตัวอย่างโดยไม่ต้องติดตั้ง",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "มีตัวเลือกติดตั้งภายในองค์กรเมื่อสอบถาม",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Processing Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "ข้อมูลบัตรผ่าน PRO",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "29 PDF tools for converting, merging and editing — right in your web browser.",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Web Tool",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "Web Processing Architecture",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "งานเดี่ยวใช้งานได้ฟรีตามโควตารายวัน หรือเลือกพาสเมื่อต้องการประมวลผลหลายไฟล์พร้อมกัน",
+    "monthly": "Monthly",
+    "yearly": "รายปี (เร็วๆ นี้)",
+    "discountBadge": "เร็วๆ นี้",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "พาสใช้งาน 24 ชั่วโมงแบบครั้งเดียว ไม่จำกัดจำนวนครั้งรายวัน พร้อมประมวลผลชุดและดาวน์โหลดทันที",
+        "features": [
+          "ปลดล็อกโควตาจำนวนครั้งรายวันตลอด 24 ชั่วโมง",
+          "ประมวลผลหลายไฟล์พร้อมกันและดาวน์โหลดเป็น ZIP",
+          "ดาวน์โหลดไฟล์ผลลัพธ์ได้ทันทีโดยไม่ต้องรอโฆษณา",
+          "ไม่ต้องสมัครสมาชิก · ไม่มีต่ออายุอัตโนมัติ",
+          "ชำระครั้งเดียว ₩990 (รวม VAT)"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "พาส 30 วันสำหรับผู้ที่ต้องประมวลผลไฟล์จำนวนมากเป็นประจำ",
+        "features": [
+          "ปลดล็อกโควตาจำนวนครั้งรายวัน",
+          "ประมวลผลหลายไฟล์พร้อมกันและดาวน์โหลดเป็น ZIP",
+          "ดาวน์โหลดได้ทันทีโดยไม่ต้องรอโฆษณา",
+          "ใช้งานเครื่องมือรูปภาพ, PDF, วิดีโอ และเสียง"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "สำหรับทีมและเวิร์กโฟลว์จัดการสื่อและเอกสารจำนวนมาก",
+        "features": [
+          "ปลดล็อกโควตาจำนวนครั้งรายวัน",
+          "แปลงไฟล์หลายรายการพร้อมกันและดาวน์โหลดเป็น ZIP",
+          "ดาวน์โหลดได้ทันทีโดยไม่ต้องรอโฆษณา",
+          "ใช้งานไปป์ไลน์รูปภาพ, PDF, วิดีโอ และเสียง"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "คำปรึกษาการจัดวางเวิร์กโฟลว์เฉพาะสำหรับทีมและองค์กร",
+        "features": [
+          "รองรับการประมวลผลหลายไฟล์และเครื่องมือไปป์ไลน์",
+          "คำปรึกษาการตั้งค่าเวิร์กโฟลว์และพรีเซ็ตสำหรับทีม",
+          "ตกลงขอบเขตและเงื่อนไขการใช้งานตามความต้องการ",
+          "ติดต่อสอบถามผ่านหน้าติดต่อ (/contact)"
+        ]
+      }
+    },
+    "securityFooter": "ชำระเงินปลอดภัยผ่าน Toss Payments"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "Privacy-First Hybrid Security",
+      "headlinePrefix": "เร่งงานสื่อและเอกสารที่ต้องทำซ้ำด้วย",
+      "headlineHighlight": "PRO Pass",
+      "headlineSuffix": "สำหรับงานประมวลผลแบบกลุ่ม",
+      "subtext": "ตลอดอายุการใช้งานพาส ระบบจะปลดล็อกโควตารายวัน ให้คุณประมวลผลหลายไฟล์พร้อมกันและดาวน์โหลดได้ทันทีโดยไม่ต้องรอโฆษณา",
+      "benefits": [
+        {
+          "title": "ประมวลผลหลายไฟล์ & ดาวน์โหลด ZIP",
+          "desc": "แปลงหลายไฟล์พร้อมกันและบันทึกเป็นไฟล์ ZIP ในคลิกเดียว"
+        },
+        {
+          "title": "ดาวน์โหลดทันทีไม่ต้องรอโฆษณา",
+          "desc": "บันทึกไฟล์ผลลัพธ์ได้ทันทีเมื่อประมวลผลเสร็จ"
+        },
+        {
+          "title": "ปลดล็อกโควตาจำนวนครั้งรายวัน",
+          "desc": "ทำงานซ้ำได้โดยไม่ติดเพดานรายวันระหว่างที่พาสมีผล"
+        },
+        {
+          "title": "เครื่องมือรูปภาพ PDF เสียง และวิดีโอ",
+          "desc": "รองรับการแปลงฟอร์แมตและไปป์ไลน์หลายขั้นตอน"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "บัตรผ่าน PRO 30 วัน",
+      "monthly": "Monthly",
+      "yearly": "รายปี (เร็วๆ นี้)",
+      "save35": "เร็วๆ นี้",
+      "perMonth": "/30 วัน",
+      "yearlyNote": "แผนรายปีกำลังจะมาเร็วๆ นี้ · ขณะนี้ชำระได้เฉพาะบัตรผ่าน 30 วัน",
+      "monthlyNote": "บัตรผ่าน 30 วัน · ไม่ต่ออายุอัตโนมัติ · รวม VAT",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "บัตรผ่าน 1 วัน ₩990",
+      "stripeOneClick": "ชำระผ่าน Toss",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "คืนเงินเต็มจำนวนภายใน 7 วันหากยังไม่ใช้งาน หากใช้งานประมวลผลแล้วไม่สามารถคืนเงินได้"
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "บัตรผ่านไม่ต้องสมัคร SNAP CUT",
+      "localBadge": "Web Workspace",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "ปลดล็อกโควตารายวันและดาวน์โหลดได้ทันทีโดยไม่ต้องรอโฆษณาตลอดอายุพาส",
+      "emailLabel": "อีเมลรับใบเสร็จ",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com (ไม่บังคับ · รับใบเสร็จ)",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "ชำระเงินต่างประเทศ (เร็วๆ นี้)",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[Dev] เปิดหน้าชำระเงินทดสอบ Toss"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "รีเซ็ตทุกเที่ยงคืนเวลาเกาหลี: ผู้เยี่ยมชม 10 ครั้ง สมาชิก 25 ครั้ง",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24 ชม.",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "บัตรผ่าน 1 วัน ₩990",
+      "midnightNote": "รีเซ็ตทุกเที่ยงคืนเวลาเกาหลี: ผู้เยี่ยมชม 10 ครั้ง สมาชิก 25 ครั้ง",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "Web Processing Architecture",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Your sensitive documents are never stored on servers and are processed safely in your browser.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Stored in Browser IndexedDB Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Automated Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Automated Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "All-in-One Online Media Suite",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Complete Guide — 254+ Online Media Tools",
+      "badge": "SNAP CUT Web Processing Guide",
+      "h1": "254+ Ultra-Fast Media Tools with no permanent server storage",
+      "lead": "From AI background removal and 4K upscaling to video trimming, audio denoising, and PDF security — every task runs locally inside your browser.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or choose a pass for batch processing."
+        },
+        {
+          "title": "Fast Web Processing Engine",
+          "desc": "Uses optimized server and browser engines depending on each tool's processing path."
+        },
+        {
+          "title": "1-Click Tool Chaining",
+          "desc": "Chain cutout → resize → watermark → WebP compression into automated web recipes."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works smoothly on desktop and mobile Safari/Chrome without installing any software."
+        }
+      ],
+      "matrixTitle": "Traditional Tools vs. SNAP CUT Web Suite",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT Web Suite",
+      "matrixRows": [
+        [
+          "Data Transfer",
+          "Mandatory upload to external servers",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Transfer & Retention Policy",
+          "Stored on cloud disks / AI training risk",
+          "Processed in memory and immediately unlinked"
+        ],
+        [
+          "Quality & Resolution",
+          "Free tier capped at 500px downscale",
+          "Preserves aspect ratio and chosen format options"
+        ],
+        [
+          "Wait Time",
+          "10-20s queue + upload/download latency",
+          "HTTPS server & browser hybrid processing"
+        ],
+        [
+          "Commercial Use & Cost",
+          "Monthly subscriptions or credit limits",
+          "Daily free quota (optional pass available)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Are all 254+ tools free for commercial use?",
+          "a": "Single tasks are available within the daily free quota, and optional passes remove daily count limits."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the free tier downscale image or video quality?",
+          "a": "Results are exported according to your selected format and quality options."
+        },
+        {
+          "q": "Are there daily usage or file size caps?",
+          "a": "Free usage includes a daily quota; active passes remove the daily count limit."
+        },
+        {
+          "q": "Does it work on mobile browsers like iPhone Safari or Android Chrome?",
+          "a": "Yes, all editors and converters are responsive for touch screens with no app install."
+        },
+        {
+          "q": "Can I chain multiple tools in one workflow?",
+          "a": "Yes, use the Automation Builder (/automate) to chain steps and run them together."
+        },
+        {
+          "q": "Can I remove paper backgrounds from stamps or handwritten signatures?",
+          "a": "Yes, snap a photo of a stamp or signature and export a crisp transparent PNG for PDFs."
+        },
+        {
+          "q": "How do I quickly find a specific tool among 254+ utilities?",
+          "a": "Type any keyword (cutout, compress, PDF, GIF) in the top fuzzy search bar to jump instantly."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Browser IndexedDB Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Member Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Credits & Pass Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web batch mode",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Member Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+    "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป",
+    "badgeLabel": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+    "ctaDefault": "ใช้งานทันทีในเบราว์เซอร์",
+    "beforeBadge": "ก่อน",
+    "afterBadge": "หลัง",
+    "beforeLabel": "ไฟล์ต้นฉบับ",
+    "afterLabel": "ผลลัพธ์ที่ปรับแต่งแล้ว",
+    "metricTag": "HTTPS · ลบอัตโนมัติ (~1 ชม.)",
+    "colLegacy": "เครื่องมือคลาวด์ทั่วไป",
+    "colSnapcut": "SnapCut โลคัล",
+    "pipelineEyebrow": "สถาปัตยกรรมโลคัล",
+    "pipelineTitle": "ไปป์ไลน์ประมวลผลโลคัล 5 ขั้นตอน",
+    "faqEyebrow": "คำถามที่พบบ่อย (FAQ)",
+    "faqTitle": "{toolName} — คำถามและคำตอบสำคัญ"
+  },
+  "categories": {
+    "essentials": "พื้นฐาน",
+    "adjustments": "การปรับแต่ง",
+    "enhance": "ปรับปรุงและ AI",
+    "watermark": "ลายน้ำและการซ้อนทับ",
+    "layout": "เค้าโครงและการจัดองค์ประกอบ",
+    "utilities": "เครื่องมือเสริม",
+    "optimization": "การเพิ่มประสิทธิภาพ",
+    "format": "รูปแบบและการแปลง",
+    "video-edit": "Video",
+    "video-convert": "แปลง",
+    "video-effects": "เอฟเฟกต์และคอมโพส",
+    "video-subtitles": "คำบรรยาย",
+    "video-metadata": "ข้อมูลเมตา",
+    "audio-edit": "แก้ไข",
+    "audio-convert": "แปลง",
+    "audio-effects": "เอฟเฟกต์และคอมโพส",
+    "audio-metadata": "ข้อมูลเมตา",
+    "pdf-organize": "จัดระเบียบ",
+    "pdf-edit": "แก้ไขและใส่คำอธิบาย",
+    "pdf-security": "ความปลอดภัย",
+    "pdf-optimize": "ปรับแต่ง",
+    "doc-convert": "แปลง",
+    "data": "ไฟล์",
+    "archives": "ไฟล์บีบอัด"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC เป็น FLAC",
+      "title": "AAC เป็น FLAC",
+      "subtitle": "แปลง AAC เป็น FLAC ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC เป็น MP3",
+      "title": "AAC เป็น MP3",
+      "subtitle": "แปลง AAC เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC เป็น WAV",
+      "title": "AAC เป็น WAV",
+      "subtitle": "แปลง AAC เป็น WAV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "ปรับสี",
+      "title": "ปรับสี",
+      "subtitle": "ความสว่าง คอนทราสต์ ค่าแสง ความอิ่มตัวของสี อุณหภูมิสี ความคมชัด และเอฟเฟกต์",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "ขยายแคนวาส AI",
+      "title": "ขยายแคนวาส AI",
+      "subtitle": "ขยายแคนวาสด้วยการเติมเต็ม AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "เพิ่มขอบอัตราส่วน",
+      "title": "เพิ่มขอบอัตราส่วน",
+      "subtitle": "เพิ่มแถบสีพื้นให้พอดีอัตราส่วนที่ต้องการ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "ช่องสัญญาณเสียง",
+      "title": "ช่องสัญญาณเสียง",
+      "subtitle": "แปลงระหว่างโมโน สเตอริโอ หรือสลับช่องซ้ายขวา",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "ข้อมูลเมตาเสียง",
+      "title": "ข้อมูลเมตาเสียง",
+      "subtitle": "ดู แก้ไข หรือลบแท็กเสียง (ID3)",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "ความเร็วเสียง",
+      "title": "ความเร็วเสียง",
+      "subtitle": "เร่งหรือชะลอความเร็วการเล่นเสียง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "คำบรรยายอัตโนมัติ",
+      "title": "คำบรรยายอัตโนมัติ",
+      "subtitle": "สร้างไฟล์คำบรรยายจากแทร็กเสียงของวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI เป็น GIF",
+      "title": "AVI เป็น GIF",
+      "subtitle": "แปลง AVI เป็น GIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI เป็น MKV",
+      "title": "AVI เป็น MKV",
+      "subtitle": "แปลง AVI เป็น MKV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI เป็น MOV",
+      "title": "AVI เป็น MOV",
+      "subtitle": "แปลง AVI เป็น MOV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI เป็น MP3",
+      "title": "AVI เป็น MP3",
+      "subtitle": "แปลง AVI เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI เป็น MP4",
+      "title": "AVI เป็น MP4",
+      "subtitle": "แปลง AVI เป็น MP4 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "เปลี่ยนพื้นหลัง",
+      "title": "เปลี่ยนพื้นหลัง",
+      "subtitle": "เปลี่ยนพื้นหลังของภาพเป็นสีพื้น",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "สร้างบาร์โค้ด",
+      "title": "สร้างบาร์โค้ด",
+      "subtitle": "สร้างบาร์โค้ดแบบ Code 128, EAN-13, UPC-A, Code 39, ITF-14 และ Data Matrix",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "อ่านบาร์โค้ด",
+      "title": "อ่านบาร์โค้ด",
+      "subtitle": "สแกนภาพเพื่อหาคิวอาร์โค้ด บาร์โค้ด และโค้ด 2D",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "ตกแต่งสกรีนช็อต",
+      "title": "ตกแต่งสกรีนช็อต",
+      "subtitle": "เพิ่มพื้นหลังไล่สี กรอบอุปกรณ์ เงา และขนาดสื่อสังคมให้สกรีนช็อต",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "เบลอพื้นหลัง",
+      "title": "เบลอพื้นหลัง",
+      "subtitle": "เบลอพื้นหลังโดยยังคงความชัดของวัตถุ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "เบลอใบหน้า / ข้อมูลส่วนตัว",
+      "title": "เบลอใบหน้า / ข้อมูลส่วนตัว",
+      "subtitle": "ตรวจจับอัตโนมัติและเบลอใบหน้าและข้อมูลที่ละเอียดอ่อน",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "ขอบเบลอ",
+      "title": "ขอบเบลอ",
+      "subtitle": "เติมแถบขอบด้วยวิดีโอเบลอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF แบบหนังสือ",
+      "title": "PDF แบบหนังสือ",
+      "subtitle": "จัดวางหน้าสำหรับพับเป็นหนังสือเล่มเล็ก",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "กรอบและขอบ",
+      "title": "กรอบและขอบ",
+      "subtitle": "เพิ่มกรอบ ระยะห่างภายใน มุมโค้ง และเงาด้วยพรีเซ็ตคลิกเดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop border to add",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "เปลี่ยนชื่อเป็นชุด",
+      "title": "เปลี่ยนชื่อเป็นชุด",
+      "subtitle": "เปลี่ยนชื่อหลายไฟล์ด้วยรูปแบบ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "เบิร์นคำบรรยาย",
+      "title": "เบิร์นคำบรรยาย",
+      "subtitle": "เบิร์นคำบรรยายลงบนเฟรมวิดีโออย่างถาวร",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "เปลี่ยน FPS",
+      "title": "เปลี่ยน FPS",
+      "subtitle": "เปลี่ยนอัตราเฟรมของวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "สร้างแผนภูมิ",
+      "title": "สร้างแผนภูมิ",
+      "subtitle": "สร้างแผนภูมิแท่ง เส้น หรือวงกลมจากข้อมูล CSV หรือ JSON",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "ครอปวงกลม",
+      "title": "ครอปวงกลม",
+      "subtitle": "ครอปรูปภาพเป็นวงกลมกึ่งกลางพร้อมมุมโปร่งใส",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "คอลลาจ / กริด",
+      "title": "คอลลาจ / กริด",
+      "subtitle": "รวมภาพเป็นคอลลาจกริดสวยงามด้วยเทมเพลตกว่า 25 แบบ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop collage to create",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "จำลองตาบอดสี",
+      "title": "จำลองตาบอดสี",
+      "subtitle": "จำลองการมองเห็นภาพของผู้มีภาวะบกพร่องทางการมองเห็นสีแบบต่างๆ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "จานสี",
+      "title": "จานสี",
+      "subtitle": "แยกสีหลักจากภาพ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "ลงสี AI",
+      "title": "ลงสี AI",
+      "subtitle": "แปลงภาพขาวดำเป็นภาพสีด้วยโมเดลเรียนรู้เชิงลึก AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "เปรียบเทียบภาพ",
+      "title": "เปรียบเทียบภาพ",
+      "subtitle": "เปรียบเทียบสองภาพแบบเคียงข้างกัน",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop images to compare",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "Compare PDF Documents",
+      "title": "Compare PDF Documents",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "จัดองค์ประกอบภาพ",
+      "title": "จัดองค์ประกอบภาพ",
+      "subtitle": "ซ้อนเลเยอร์ภาพด้วยตำแหน่งและความทึบ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "บีบอัด",
+      "title": "บีบอัด",
+      "subtitle": "ลดขนาดไฟล์ตามคุณภาพหรือขนาดเป้าหมาย",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop images to compress",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "บีบอัด PDF",
+      "title": "บีบอัด PDF",
+      "subtitle": "ลดขนาดไฟล์ PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "บีบอัดวิดีโอ",
+      "title": "บีบอัดวิดีโอ",
+      "subtitle": "ลดขนาดไฟล์วิดีโอพร้อมควบคุมคุณภาพ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "ปรับขนาดแบบรับรู้เนื้อหา",
+      "title": "ปรับขนาดแบบรับรู้เนื้อหา",
+      "subtitle": "ปรับขนาดภาพอย่างชาญฉลาดโดยรักษาเนื้อหาสำคัญ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "แปลงไฟล์",
+      "title": "แปลงไฟล์",
+      "subtitle": "แปลงระหว่างรูปแบบภาพต่างๆ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "แปลงเสียง",
+      "title": "แปลงเสียง",
+      "subtitle": "แปลงเสียงระหว่าง MP3, WAV, OGG และอื่นๆ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "แปลงเอกสาร",
+      "title": "แปลงเอกสาร",
+      "subtitle": "แปลงระหว่าง Word, OpenDocument, RTF และข้อความธรรมดา",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "แปลงงานนำเสนอ",
+      "title": "แปลงงานนำเสนอ",
+      "subtitle": "แปลงระหว่างรูปแบบ PowerPoint และ OpenDocument",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "แปลงสเปรดชีต",
+      "title": "แปลงสเปรดชีต",
+      "subtitle": "แปลงระหว่าง Excel, OpenDocument และ CSV สมุดงานหลายชีตจะส่งออกชีตแรกเป็น CSV",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "แปลงวิดีโอ",
+      "title": "แปลงวิดีโอ",
+      "subtitle": "แปลงวิดีโอระหว่าง MP4, MOV และ WebM",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "สร้าง ZIP",
+      "title": "สร้าง ZIP",
+      "subtitle": "รวมหลายไฟล์เป็นไฟล์ ZIP เดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "ครอป",
+      "title": "ครอป",
+      "subtitle": "ครอปอิสระ พรีเซ็ตอัตราส่วนภาพ ครอปตามรูปทรง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop image to crop",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "ครอป PDF",
+      "title": "ครอป PDF",
+      "subtitle": "ครอปทุกหน้าด้วยขอบเท่ากัน",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "ครอปวิดีโอ",
+      "title": "ครอปวิดีโอ",
+      "subtitle": "ครอปบริเวณที่เลือกออกจากวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV เป็น Excel",
+      "title": "CSV เป็น Excel",
+      "subtitle": "แปลงระหว่าง CSV และ Excel (XLSX) ทั้งสองทิศทาง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV เป็น JSON",
+      "title": "CSV เป็น JSON",
+      "subtitle": "แปลงระหว่าง CSV และ JSON ทั้งสองทิศทาง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "ดูโอโทน",
+      "title": "ดูโอโทน",
+      "subtitle": "ใส่เอฟเฟกต์ดูโอโทนสองสีพร้อมกำหนดสีเงาและสีไฮไลต์เอง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "แก้ไขข้อมูลเมตา",
+      "title": "แก้ไขข้อมูลเมตา",
+      "subtitle": "แก้ไข EXIF, IPTC, XMP, GPS, คำสำคัญ และวันที่",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "ฝังคำบรรยาย",
+      "title": "ฝังคำบรรยาย",
+      "subtitle": "ฝังแทร็กคำบรรยายลงในไฟล์วิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "ปรับปรุงใบหน้า",
+      "title": "ปรับปรุงใบหน้า",
+      "subtitle": "กู้คืนและปรับปรุงใบหน้าด้วย AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS เป็น JPG",
+      "title": "EPS เป็น JPG",
+      "subtitle": "แปลง EPS เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS เป็น PDF",
+      "title": "EPS เป็น PDF",
+      "subtitle": "แปลง EPS เป็น PDF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS เป็น PNG",
+      "title": "EPS เป็น PNG",
+      "subtitle": "แปลง EPS เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS เป็น SVG",
+      "title": "EPS เป็น SVG",
+      "subtitle": "แปลง EPS เป็น SVG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "แปลง EPUB",
+      "title": "แปลง EPUB",
+      "subtitle": "แปลง EPUB เป็น PDF, DOCX, HTML หรือ Markdown ทรัพยากรภายนอกในหนังสือจะไม่ถูกดึงมา",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "ลบวัตถุ",
+      "title": "ลบวัตถุ",
+      "subtitle": "ลบวัตถุที่ไม่ต้องการด้วย AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel เป็น CSV",
+      "title": "Excel เป็น CSV",
+      "subtitle": "แปลง Excel เป็น CSV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel เป็น PDF",
+      "title": "Excel เป็น PDF",
+      "subtitle": "แปลงสเปรดชีตเป็น PDF ชีตกว้างอาจแบ่งเป็นหลายหน้า",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "แยกเสียง",
+      "title": "แยกเสียง",
+      "subtitle": "แยกแทร็กเสียงออกจากวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "แยกหน้า",
+      "title": "แยกหน้า",
+      "subtitle": "ดึงหน้าที่เลือกไปเป็น PDF ใหม่",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "แยกคำบรรยาย",
+      "title": "แยกคำบรรยาย",
+      "subtitle": "แยกแทร็กคำบรรยายจากวิดีโอเป็นไฟล์ SRT",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "แตก ZIP",
+      "title": "แตก ZIP",
+      "subtitle": "แตกไฟล์จาก ZIP อย่างปลอดภัยพร้อมป้องกัน ZIP bomb ไฟล์เก็บถาวรไฟล์เดียวจะส่งคืนไฟล์โดยตรง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "เฟดเสียง",
+      "title": "เฟดเสียง",
+      "subtitle": "เพิ่มเอฟเฟกต์เฟดอินและเฟดเอาต์ให้เสียง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "สร้าง Favicon",
+      "title": "สร้าง Favicon",
+      "subtitle": "สร้าง Favicon และไอคอนแอปทุกขนาด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "ค้นหาภาพซ้ำ",
+      "title": "ค้นหาภาพซ้ำ",
+      "subtitle": "ตรวจหาภาพซ้ำและภาพที่คล้ายกัน",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC เป็น MP3",
+      "title": "FLAC เป็น MP3",
+      "subtitle": "แปลง FLAC เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "แฟลตเทน PDF",
+      "title": "แฟลตเทน PDF",
+      "subtitle": "ผนวกฟอร์มและคำอธิบายประกอบลงในเนื้อหาหน้า",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF เป็น JPG",
+      "title": "GIF เป็น JPG",
+      "subtitle": "แปลง GIF เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF เป็น MOV",
+      "title": "GIF เป็น MOV",
+      "subtitle": "แปลง GIF เป็น MOV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF เป็น MP4",
+      "title": "GIF เป็น MP4",
+      "subtitle": "แปลง GIF เป็น MP4 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF เป็น PDF",
+      "title": "GIF เป็น PDF",
+      "subtitle": "แปลง GIF เป็น PDF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF เป็น PNG",
+      "title": "GIF เป็น PNG",
+      "subtitle": "แปลง GIF เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF เป็นวิดีโอ",
+      "title": "GIF เป็นวิดีโอ",
+      "subtitle": "แปลง GIF แอนิเมชันเป็นวิดีโอ MP4 หรือ WebM",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF เป็น WEBM",
+      "title": "GIF เป็น WEBM",
+      "subtitle": "แปลง GIF เป็น WEBM ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "เครื่องมือ GIF",
+      "title": "เครื่องมือ GIF",
+      "subtitle": "ปรับขนาด เพิ่มประสิทธิภาพ เปลี่ยนความเร็ว กลับด้าน แยกเฟรม และหมุน GIF เคลื่อนไหว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "ตัวแปลง GIF/WebP",
+      "title": "ตัวแปลง GIF/WebP",
+      "subtitle": "แปลง GIF แอนิเมชันเป็น WebP และกลับกัน โดยรักษาทุกเฟรม",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF ขาวดำ",
+      "title": "PDF ขาวดำ",
+      "subtitle": "แปลงสีทั้งหมดเป็นโทนสีเทา",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC เป็น AVIF",
+      "title": "HEIC เป็น AVIF",
+      "subtitle": "แปลง HEIC เป็น AVIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC เป็น JPG",
+      "title": "HEIC เป็น JPG",
+      "subtitle": "แปลง HEIC เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC เป็น PDF",
+      "title": "HEIC เป็น PDF",
+      "subtitle": "แปลง HEIC เป็น PDF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC เป็น PNG",
+      "title": "HEIC เป็น PNG",
+      "subtitle": "แปลง HEIC เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "ฮิสโตแกรม",
+      "title": "ฮิสโตแกรม",
+      "subtitle": "สร้างแผนภูมิฮิสโตแกรม RGB จากรูปภาพ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML เป็นรูปภาพ",
+      "title": "HTML เป็นรูปภาพ",
+      "subtitle": "จับภาพหน้าเว็บเป็นรูปภาพคุณภาพสูง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML เป็น PDF",
+      "title": "HTML เป็น PDF",
+      "subtitle": "แปลงไฟล์ HTML เป็น PDF ทรัพยากรภายนอกถูกปิดเพื่อความเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "ปรับปรุงภาพ",
+      "title": "ปรับปรุงภาพ",
+      "subtitle": "ปรับปรุงอัตโนมัติด้วยการแก้ไขค่าแสง คอนทราสต์ สี และความคมชัดอย่างชาญฉลาด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "เพิ่มขอบรูปภาพ",
+      "title": "เพิ่มขอบรูปภาพ",
+      "subtitle": "เพิ่มขอบรูปภาพให้ได้อัตราส่วนที่ต้องการด้วยพื้นหลังสีพื้น",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "ภาพเป็น Base64",
+      "title": "ภาพเป็น Base64",
+      "subtitle": "แปลงภาพเป็นสตริง Base64 สำหรับฝังใน HTML, CSS และอื่นๆ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop image to encode",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "ภาพเป็น PDF",
+      "title": "ภาพเป็น PDF",
+      "subtitle": "รวมภาพเป็นเอกสาร PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop images to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "รูปภาพเป็นวิดีโอ",
+      "title": "รูปภาพเป็นวิดีโอ",
+      "subtitle": "เปลี่ยนชุดรูปภาพเป็นวิดีโอสไลด์โชว์",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "ข้อมูลภาพ",
+      "title": "ข้อมูลภาพ",
+      "subtitle": "ดูข้อมูลเมตาและคุณสมบัติภาพทั้งหมด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG เป็น AVIF",
+      "title": "JPG เป็น AVIF",
+      "subtitle": "แปลง JPG เป็น AVIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG เป็น EPS",
+      "title": "JPG เป็น EPS",
+      "subtitle": "แปลง JPG เป็น EPS ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG เป็น GIF",
+      "title": "JPG เป็น GIF",
+      "subtitle": "แปลง JPG เป็น GIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG เป็น PDF",
+      "title": "JPG เป็น PDF",
+      "subtitle": "แปลง JPG เป็น PDF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG เป็น PNG",
+      "title": "JPG เป็น PNG",
+      "subtitle": "แปลง JPG เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG เป็น SVG",
+      "title": "JPG เป็น SVG",
+      "subtitle": "แปลง JPG เป็น SVG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG เป็น TIFF",
+      "title": "JPG เป็น TIFF",
+      "subtitle": "แปลง JPG เป็น TIFF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG เป็น WebP",
+      "title": "JPG เป็น WebP",
+      "subtitle": "แปลง JPG เป็น WebP ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON เป็น XML",
+      "title": "JSON เป็น XML",
+      "subtitle": "แปลงระหว่าง JSON และ XML ทั้งสองทิศทาง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "ปรับแต่ง PDF สำหรับเว็บ",
+      "title": "ปรับแต่ง PDF สำหรับเว็บ",
+      "subtitle": "ปรับ PDF ให้เป็นแบบเชิงเส้นเพื่อเปิดดูบนเว็บได้เร็วขึ้น",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "Loop Video",
+      "title": "Loop Video",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "ตัวยึดตำแหน่ง LQIP",
+      "title": "ตัวยึดตำแหน่ง LQIP",
+      "subtitle": "สร้างรูปภาพตัวแทนขนาดเล็กคุณภาพต่ำพร้อม base64 data URI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A เป็น MP3",
+      "title": "M4A เป็น MP3",
+      "subtitle": "แปลง M4A เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A เป็น WAV",
+      "title": "M4A เป็น WAV",
+      "subtitle": "แปลง M4A เป็น WAV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown เป็น Word",
+      "title": "Markdown เป็น Word",
+      "subtitle": "แปลงไฟล์ Markdown เป็นเอกสาร Word (DOCX)",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown เป็น HTML",
+      "title": "Markdown เป็น HTML",
+      "subtitle": "แปลงไฟล์ Markdown เป็นหน้า HTML แบบสแตนด์อโลน รูปภาพจากภายนอกในต้นฉบับจะคงอยู่ในผลลัพธ์",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop MD to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown เป็น PDF",
+      "title": "Markdown เป็น PDF",
+      "subtitle": "แปลงไฟล์ Markdown เป็น PDF ที่จัดรูปแบบแล้ว ทรัพยากรภายนอกถูกปิดเพื่อความเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "สร้าง Meme",
+      "title": "สร้าง Meme",
+      "subtitle": "สร้าง Meme ด้วยเทมเพลตยอดนิยมหรือภาพของคุณเอง ข้อความสไตล์ Impact คลาสสิกพร้อมฟอนต์ สี และตำแหน่งที่ปรับแต่งได้",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop meme to create",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "รวมเสียง",
+      "title": "รวมเสียง",
+      "subtitle": "รวมไฟล์เสียงหลายไฟล์เป็นไฟล์เดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "รวม CSV",
+      "title": "รวม CSV",
+      "subtitle": "รวมไฟล์ CSV หรือ TSV หลายไฟล์ที่มีคอลัมน์ตรงกันเป็นไฟล์เดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "รวม PDF",
+      "title": "รวม PDF",
+      "subtitle": "รวมไฟล์ PDF หลายไฟล์เป็นไฟล์เดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "รวมวิดีโอ",
+      "title": "รวมวิดีโอ",
+      "subtitle": "รวมคลิปวิดีโอหลายไฟล์เป็นไฟล์เดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV เป็น AVI",
+      "title": "MKV เป็น AVI",
+      "subtitle": "แปลง MKV เป็น AVI ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV เป็น GIF",
+      "title": "MKV เป็น GIF",
+      "subtitle": "แปลง MKV เป็น GIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV เป็น MOV",
+      "title": "MKV เป็น MOV",
+      "subtitle": "แปลง MKV เป็น MOV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV เป็น MP3",
+      "title": "MKV เป็น MP3",
+      "subtitle": "แปลง MKV เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV เป็น MP4",
+      "title": "MKV เป็น MP4",
+      "subtitle": "แปลง MKV เป็น MP4 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV เป็น AVI",
+      "title": "MOV เป็น AVI",
+      "subtitle": "แปลง MOV เป็น AVI ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV เป็น GIF",
+      "title": "MOV เป็น GIF",
+      "subtitle": "แปลง MOV เป็น GIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV เป็น MP3",
+      "title": "MOV เป็น MP3",
+      "subtitle": "แปลง MOV เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV เป็น MP4",
+      "title": "MOV เป็น MP4",
+      "subtitle": "แปลง MOV เป็น MP4 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV เป็น WAV",
+      "title": "MOV เป็น WAV",
+      "subtitle": "แปลง MOV เป็น WAV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 เป็น WAV",
+      "title": "MP3 เป็น WAV",
+      "subtitle": "แปลง MP3 เป็น WAV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 เป็น AVI",
+      "title": "MP4 เป็น AVI",
+      "subtitle": "แปลง MP4 เป็น AVI ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 เป็น GIF",
+      "title": "MP4 เป็น GIF",
+      "subtitle": "แปลง MP4 เป็น GIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 เป็น MOV",
+      "title": "MP4 เป็น MOV",
+      "subtitle": "แปลง MP4 เป็น MOV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 เป็น MP3",
+      "title": "MP4 เป็น MP3",
+      "subtitle": "แปลง MP4 เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 เป็น OGG",
+      "title": "MP4 เป็น OGG",
+      "subtitle": "แปลง MP4 เป็น OGG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 เป็น WAV",
+      "title": "MP4 เป็น WAV",
+      "subtitle": "แปลง MP4 เป็น WAV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 เป็น WEBM",
+      "title": "MP4 เป็น WEBM",
+      "subtitle": "แปลง MP4 เป็น WEBM ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "ปิดเสียงวิดีโอ",
+      "title": "ปิดเสียงวิดีโอ",
+      "subtitle": "ลบแทร็กเสียงออกจากวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "ลดสัญญาณรบกวน",
+      "title": "ลดสัญญาณรบกวน",
+      "subtitle": "ลดเสียงรบกวนพื้นหลังด้วยการกรองสัญญาณแบบ FFT",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "ลดสัญญาณรบกวน",
+      "title": "ลดสัญญาณรบกวน",
+      "subtitle": "ลดสัญญาณรบกวนและเกรนด้วย AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "นอร์มอลไลซ์เสียง",
+      "title": "นอร์มอลไลซ์เสียง",
+      "subtitle": "ปรับความดังเสียงให้สม่ำเสมอตามมาตรฐานการออกอากาศ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF หลายหน้าต่อแผ่น",
+      "title": "PDF หลายหน้าต่อแผ่น",
+      "subtitle": "จัดวางหลายหน้าในแผ่นเดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "แยกข้อความจากรูปภาพ (OCR)",
+      "title": "แยกข้อความจากรูปภาพ (OCR)",
+      "subtitle": "แยกข้อความจากภาพด้วยความแม่นยำของ AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop text to extract",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "แยกข้อความจาก PDF (OCR)",
+      "title": "แยกข้อความจาก PDF (OCR)",
+      "subtitle": "แยกข้อความจากเอกสาร PDF ด้วย OCR ที่ขับเคลื่อนด้วย AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG เป็น MP3",
+      "title": "OGG เป็น MP3",
+      "subtitle": "แปลง OGG เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG เป็น WAV",
+      "title": "OGG เป็น WAV",
+      "subtitle": "แปลง OGG เป็น WAV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "เพิ่มประสิทธิภาพสำหรับเว็บ",
+      "title": "เพิ่มประสิทธิภาพสำหรับเว็บ",
+      "subtitle": "เพิ่มประสิทธิภาพภาพสำหรับเว็บด้วยการแปลงรูปแบบ ควบคุมคุณภาพ และแสดงตัวอย่างแบบสด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "จัดระเบียบ PDF",
+      "title": "จัดระเบียบ PDF",
+      "subtitle": "จัดเรียงหน้าใหม่ตามลำดับที่กำหนด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "ภาพหนังสือเดินทาง",
+      "title": "ภาพหนังสือเดินทาง",
+      "subtitle": "สร้างภาพหนังสือเดินทาง วีซ่า และบัตรประชาชนตามมาตรฐานราชการด้วยการตรวจจับใบหน้าอัตโนมัติ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop passport to crop",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "ข้อมูลเมตา PDF",
+      "title": "ข้อมูลเมตา PDF",
+      "subtitle": "อ่านและแก้ไขข้อมูลเมตาของเอกสาร PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "เลขหน้า PDF",
+      "title": "เลขหน้า PDF",
+      "subtitle": "เพิ่มเลขหน้าในทุกหน้า",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF to Excel",
+      "title": "PDF to Excel",
+      "subtitle": "Online PDF to Excel converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop tables to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF to HTML",
+      "title": "PDF to HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF เป็นภาพ",
+      "title": "PDF เป็นภาพ",
+      "subtitle": "แปลงหน้า PDF เป็นภาพ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop pages to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF เป็น JPG",
+      "title": "PDF เป็น JPG",
+      "subtitle": "แปลง PDF เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF เป็น PNG",
+      "title": "PDF เป็น PNG",
+      "subtitle": "แปลง PDF เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF to PowerPoint",
+      "title": "PDF to PowerPoint",
+      "subtitle": "Online PDF to PPT converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop slides to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF เป็นข้อความ",
+      "title": "PDF เป็นข้อความ",
+      "subtitle": "แยกข้อความธรรมดาจาก PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF เป็น TIFF",
+      "title": "PDF เป็น TIFF",
+      "subtitle": "แปลง PDF เป็น TIFF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF เป็น Word",
+      "title": "PDF เป็น Word",
+      "subtitle": "เหมาะกับ PDF ที่มีข้อความ หน้าสแกนต้องใช้ OCR",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF to XML",
+      "title": "PDF to XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "แปลงเป็น PDF/A",
+      "title": "แปลงเป็น PDF/A",
+      "subtitle": "แปลงเป็น PDF/A-2 สำหรับจัดเก็บถาวร",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "Perspective Crop",
+      "title": "Perspective Crop",
+      "subtitle": "4-point perspective warp and document scanner for askew photos",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "วางรูปถ่ายเอกสารที่ต้องการดึงตรงที่นี่",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "ปรับพิทช์",
+      "title": "ปรับพิทช์",
+      "subtitle": "เพิ่มหรือลดพิทช์ทีละครึ่งเสียงโดยไม่เปลี่ยนความเร็ว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "พิกเซลเลต",
+      "title": "พิกเซลเลต",
+      "subtitle": "ใส่เอฟเฟกต์พิกเซลเลตทั้งรูปหรือเฉพาะบริเวณที่เลือก",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG เป็น AVIF",
+      "title": "PNG เป็น AVIF",
+      "subtitle": "แปลง PNG เป็น AVIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG เป็น EPS",
+      "title": "PNG เป็น EPS",
+      "subtitle": "แปลง PNG เป็น EPS ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG เป็น GIF",
+      "title": "PNG เป็น GIF",
+      "subtitle": "แปลง PNG เป็น GIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG เป็น JPG",
+      "title": "PNG เป็น JPG",
+      "subtitle": "แปลง PNG เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG เป็น PDF",
+      "title": "PNG เป็น PDF",
+      "subtitle": "แปลง PNG เป็น PDF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG เป็น SVG",
+      "title": "PNG เป็น SVG",
+      "subtitle": "แปลง PNG เป็น SVG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG เป็น TIFF",
+      "title": "PNG เป็น TIFF",
+      "subtitle": "แปลง PNG เป็น TIFF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG เป็น WebP",
+      "title": "PNG เป็น WebP",
+      "subtitle": "แปลง PNG เป็น WebP ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint เป็น PDF",
+      "title": "PowerPoint เป็น PDF",
+      "subtitle": "แปลงงานนำเสนอเป็น PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Online PPTX to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "ป้องกัน PDF",
+      "title": "ป้องกัน PDF",
+      "subtitle": "เพิ่มการป้องกันด้วยรหัสผ่าน (เข้ารหัส AES-256)",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD เป็น JPG",
+      "title": "PSD เป็น JPG",
+      "subtitle": "แปลง PSD เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD เป็น PNG",
+      "title": "PSD เป็น PNG",
+      "subtitle": "แปลง PSD เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD เป็น SVG",
+      "title": "PSD เป็น SVG",
+      "subtitle": "แปลง PSD เป็น SVG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "สร้างคิวอาร์โค้ด",
+      "title": "สร้างคิวอาร์โค้ด",
+      "subtitle": "สร้างคิวอาร์โค้ดพร้อมสไตล์ สี ลวดลาย และโลโก้ที่กำหนดเอง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "ลบตาแดง",
+      "title": "ลบตาแดง",
+      "subtitle": "ตรวจจับและแก้ไขตาแดงด้วย AI สำหรับภาพถ่ายแฟลช",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "ปกปิดข้อมูล PDF",
+      "title": "ปกปิดข้อมูล PDF",
+      "subtitle": "ลบข้อความที่ระบุออกอย่างถาวร (ปกปิดข้อมูลจริง)",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "ลบพื้นหลัง",
+      "title": "ลบพื้นหลัง",
+      "subtitle": "ลบพื้นหลังด้วย AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "ลบหน้า",
+      "title": "ลบหน้า",
+      "subtitle": "ลบหน้าที่ระบุออกจาก PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "ซ่อม PDF",
+      "title": "ซ่อม PDF",
+      "subtitle": "พยายามซ่อมไฟล์ PDF ที่เสียหาย",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "แทนที่เสียง",
+      "title": "แทนที่เสียง",
+      "subtitle": "สลับแทร็กเสียงของวิดีโอด้วยไฟล์อื่น",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "แทนที่และกลับสี",
+      "title": "แทนที่และกลับสี",
+      "subtitle": "แทนที่สีเฉพาะหรือกลับสี",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "ปรับขนาด",
+      "title": "ปรับขนาด",
+      "subtitle": "ปรับขนาดตามพิกเซล เปอร์เซ็นต์ หรือพรีเซ็ตสื่อสังคม",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop image to resize",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "ปรับขนาดวิดีโอ",
+      "title": "ปรับขนาดวิดีโอ",
+      "subtitle": "ปรับขนาดวิดีโอเป็นความละเอียดใหม่หรือขนาดที่ตั้งไว้",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "กู้คืนภาพถ่าย",
+      "title": "กู้คืนภาพถ่าย",
+      "subtitle": "ซ่อมรอยขีดข่วน รอยฉีกขาด และความเสียหายในภาพเก่าด้วย AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "กลับเสียง",
+      "title": "กลับเสียง",
+      "subtitle": "เล่นเสียงย้อนกลับ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "กลับวิดีโอ",
+      "title": "กลับวิดีโอ",
+      "subtitle": "เล่นคลิปวิดีโอย้อนกลับ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "สร้างริงโทน",
+      "title": "สร้างริงโทน",
+      "subtitle": "สร้างคลิปริงโทนจากไฟล์เสียงใดก็ได้",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "หมุนและพลิก",
+      "title": "หมุนและพลิก",
+      "subtitle": "หมุน พลิก และปรับให้ตรงของภาพ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop image to rotate",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "หมุน PDF",
+      "title": "หมุน PDF",
+      "subtitle": "หมุนหน้าใน PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "หมุนวิดีโอ",
+      "title": "หมุนวิดีโอ",
+      "subtitle": "หมุนหรือพลิกวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "เพิ่มความคมชัด",
+      "title": "เพิ่มความคมชัด",
+      "subtitle": "เพิ่มความคมชัดแบบปรับตัว อันชาร์ปมาสก์ และไฮพาสพร้อมพรีเซ็ต",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "ลบช่วงเงียบ",
+      "title": "ลบช่วงเงียบ",
+      "subtitle": "ตัดส่วนที่เงียบออกจากเสียง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "ครอปอัจฉริยะ",
+      "title": "ครอปอัจฉริยะ",
+      "subtitle": "ครอปอัจฉริยะตามตัวแบบ ใบหน้า หรือตัดขอบ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "แบ่งภาพ",
+      "title": "แบ่งภาพ",
+      "subtitle": "แบ่งภาพเป็นช่องกริดหรือตามขนาดพิกเซลพร้อมแสดงตัวอย่างสด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "แยกเสียง",
+      "title": "แยกเสียง",
+      "subtitle": "แยกเสียงตามเวลา ส่วนเท่าๆ กัน หรือตรวจจับช่วงเงียบ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "แยก CSV",
+      "title": "แยก CSV",
+      "subtitle": "แยก CSV เป็นไฟล์ย่อยตามจำนวนแถว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "แยก PDF",
+      "title": "แยก PDF",
+      "subtitle": "แยกหน้าหรือแบ่งเป็นส่วนย่อย",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "สไปรต์ชีต",
+      "title": "สไปรต์ชีต",
+      "subtitle": "รวมหลายรูปภาพเป็นตารางสไปรต์ชีตเดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "กันสั่นวิดีโอ",
+      "title": "กันสั่นวิดีโอ",
+      "subtitle": "ลดการสั่นของกล้องด้วยการกันสั่นแบบสองรอบ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "ต่อภาพ / รวมภาพ",
+      "title": "ต่อภาพ / รวมภาพ",
+      "subtitle": "ต่อภาพเรียงข้าง ซ้อนกัน หรือเป็นกริด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "ลบข้อมูลเมตา",
+      "title": "ลบข้อมูลเมตา",
+      "subtitle": "ลบ EXIF, GPS และข้อมูลกล้อง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG เป็น JPG",
+      "title": "SVG เป็น JPG",
+      "subtitle": "แปลง SVG เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG เป็น PNG",
+      "title": "SVG เป็น PNG",
+      "subtitle": "แปลง SVG เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop SVG to render",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG เป็นภาพแรสเตอร์",
+      "title": "SVG เป็นภาพแรสเตอร์",
+      "subtitle": "แปลง SVG เป็น PNG, JPEG, WebP, AVIF, TIFF, GIF หรือ HEIF ด้วยสเกลและ DPI ที่กำหนดเอง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "ซ้อนข้อความ",
+      "title": "ซ้อนข้อความ",
+      "subtitle": "เพิ่มข้อความพร้อมสไตล์ลงบนภาพ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF เป็น JPG",
+      "title": "TIFF เป็น JPG",
+      "subtitle": "แปลง TIFF เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF เป็น PDF",
+      "title": "TIFF เป็น PDF",
+      "subtitle": "แปลง TIFF เป็น PDF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF เป็น PNG",
+      "title": "TIFF เป็น PNG",
+      "subtitle": "แปลง TIFF เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF เป็น SVG",
+      "title": "TIFF เป็น SVG",
+      "subtitle": "แปลง TIFF เป็น SVG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "แปลงเป็น EPUB",
+      "title": "แปลงเป็น EPUB",
+      "subtitle": "แปลงไฟล์ Word, Markdown, HTML หรือข้อความธรรมดาเป็น EPUB",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "ถอดเสียงเป็นข้อความ",
+      "title": "ถอดเสียงเป็นข้อความ",
+      "subtitle": "แปลงเสียงพูดเป็นข้อความด้วยการถอดเสียง AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "แก้ไขความโปร่งใส PNG",
+      "title": "แก้ไขความโปร่งใส PNG",
+      "subtitle": "แก้ไข PNG ที่มีพื้นหลังโปร่งใสปลอมในคลิกเดียว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "ตัดเสียง",
+      "title": "ตัดเสียง",
+      "subtitle": "ตัดส่วนที่ต้องการจากไฟล์เสียง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "ตัดวิดีโอ",
+      "title": "ตัดวิดีโอ",
+      "subtitle": "ตัดคลิปจากวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "Text to PDF",
+      "title": "Text to PDF",
+      "subtitle": "Online TXT to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "ปลดล็อก PDF",
+      "title": "ปลดล็อก PDF",
+      "subtitle": "ลบการป้องกันด้วยรหัสผ่านออกจาก PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "ขยายภาพ",
+      "title": "ขยายภาพ",
+      "subtitle": "เพิ่มความละเอียดภาพด้วย AI",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "ภาพเป็น SVG",
+      "title": "ภาพเป็น SVG",
+      "subtitle": "แปลงภาพเป็นกราฟิกเวกเตอร์ที่ปรับขนาดได้",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "สีวิดีโอ",
+      "title": "สีวิดีโอ",
+      "subtitle": "ปรับความสว่าง คอนทราสต์ ความอิ่มตัวของสี และแกมมา",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "นอร์มอลไลซ์เสียง",
+      "title": "นอร์มอลไลซ์เสียง",
+      "subtitle": "ปรับระดับเสียงวิดีโอให้ได้มาตรฐานการออกอากาศ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "ล้างข้อมูลเมตาวิดีโอ",
+      "title": "ล้างข้อมูลเมตาวิดีโอ",
+      "subtitle": "ลบข้อมูลเมตาจากวิดีโอและรายงานสิ่งที่พบ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "ความเร็ววิดีโอ",
+      "title": "ความเร็ววิดีโอ",
+      "subtitle": "เร่งหรือชะลอความเร็ววิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "วิดีโอเป็นเฟรม",
+      "title": "วิดีโอเป็นเฟรม",
+      "subtitle": "แยกเฟรมจากวิดีโอเป็น ZIP ของรูปภาพ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "วิดีโอเป็น GIF",
+      "title": "วิดีโอเป็น GIF",
+      "subtitle": "เปลี่ยนคลิปวิดีโอเป็น GIF แอนิเมชัน",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop video to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "วิดีโอเป็น WebP",
+      "title": "วิดีโอเป็น WebP",
+      "subtitle": "แปลงคลิปวิดีโอเป็นรูปภาพ WebP แอนิเมชัน",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "วิกเน็ตต์",
+      "title": "วิกเน็ตต์",
+      "subtitle": "เพิ่มเอฟเฟกต์วิกเน็ตต์พร้อมปรับความเข้มและสีได้",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "ปรับระดับเสียง",
+      "title": "ปรับระดับเสียง",
+      "subtitle": "เพิ่มหรือลดระดับเสียงตามค่าเกนที่กำหนด",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "ลายน้ำรูปภาพ",
+      "title": "ลายน้ำรูปภาพ",
+      "subtitle": "ซ้อนโลโก้เป็นลายน้ำ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "ลายน้ำ PDF",
+      "title": "ลายน้ำ PDF",
+      "subtitle": "เพิ่มลายน้ำข้อความในทุกหน้า",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "ลายน้ำข้อความ",
+      "title": "ลายน้ำข้อความ",
+      "subtitle": "เพิ่มลายน้ำข้อความซ้อนทับ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "ลายน้ำวิดีโอ",
+      "title": "ลายน้ำวิดีโอ",
+      "subtitle": "ประทับลายน้ำข้อความลงบนเฟรมวิดีโอ",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV เป็น MP3",
+      "title": "WAV เป็น MP3",
+      "subtitle": "แปลง WAV เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "รูปคลื่นเสียง",
+      "title": "รูปคลื่นเสียง",
+      "subtitle": "สร้างภาพคลื่นเสียงเป็นรูปภาพ PNG",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM เป็น MOV",
+      "title": "WEBM เป็น MOV",
+      "subtitle": "แปลง WEBM เป็น MOV ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM เป็น MP3",
+      "title": "WEBM เป็น MP3",
+      "subtitle": "แปลง WEBM เป็น MP3 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM เป็น MP4",
+      "title": "WEBM เป็น MP4",
+      "subtitle": "แปลง WEBM เป็น MP4 ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP เป็น AVIF",
+      "title": "WebP เป็น AVIF",
+      "subtitle": "แปลง WebP เป็น AVIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP เป็น GIF",
+      "title": "WebP เป็น GIF",
+      "subtitle": "แปลง WebP เป็น GIF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP เป็น JPG",
+      "title": "WebP เป็น JPG",
+      "subtitle": "แปลง WebP เป็น JPG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP เป็น PDF",
+      "title": "WebP เป็น PDF",
+      "subtitle": "แปลง WebP เป็น PDF ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP เป็น PNG",
+      "title": "WebP เป็น PNG",
+      "subtitle": "แปลง WebP เป็น PNG ออนไลน์ รวดเร็ว ฟรี และเป็นส่วนตัว",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word เป็น PDF",
+      "title": "Word เป็น PDF",
+      "subtitle": "แปลงเอกสาร Word เป็น PDF",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML เป็น CSV",
+      "title": "XML เป็น CSV",
+      "subtitle": "แยกองค์ประกอบที่ซ้ำจาก XML เป็นตาราง CSV",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "แปลงระหว่าง YAML และ JSON ทั้งสองทิศทาง",
+      "badge": "ไม่ต้องติดตั้ง · ไม่อัปโหลดขึ้นเซิร์ฟเวอร์",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "เอนจินบนเว็บ · ไม่ต้องติดตั้ง",
+      "differentiatorsHeadline": "ทำไม SnapCut แบบโลคัลจึงเหนือกว่าเครื่องมือคลาวด์ทั่วไป"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,569 @@
+import { ArrowLeftRight, Download, Grid3x3 } from "lucide-react";
+import { motion } from "framer-motion";
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { Crop } from "react-image-crop";
+import { ProgressCard } from "@/components/common/progress-card";
+import { useTranslation } from "@/contexts/i18n-context";
+import { useToolProcessor } from "@/hooks/use-tool-processor";
+import { format } from "@/lib/format";
+import { useFileStore } from "@/stores/file-store";
+
+const ASPECT_PRESETS = [
+  { label: "Free", value: undefined as number | undefined },
+  { label: "1:1", value: 1 },
+  { label: "4:3", value: 4 / 3 },
+  { label: "3:2", value: 3 / 2 },
+  { label: "16:9", value: 16 / 9 },
+  { label: "2:3", value: 2 / 3 },
+  { label: "4:5", value: 4 / 5 },
+  { label: "9:16", value: 9 / 16 },
+];
+
+export interface CropSettingsProps {
+  cropState: {
+    crop: Crop;
+    aspect: number | undefined;
+    showGrid: boolean;
+    imgDimensions: { width: number; height: number } | null;
+  };
+  onCropChange: (crop: Crop) => void;
+  onAspectChange: (aspect: number | undefined) => void;
+  onGridToggle: (show: boolean) => void;
+}
+
+export function CropSettings({
+  cropState,
+  onCropChange,
+  onAspectChange,
+  onGridToggle,
+}: CropSettingsProps) {
+  const { t } = useTranslation();
+  const { files } = useFileStore();
+  const { processFiles, processAllFiles, processing, error, downloadUrl, progress } =
+    useToolProcessor("crop");
+
+  const { crop, aspect, showGrid, imgDimensions } = cropState;
+
+  const [customMode, setCustomMode] = useState(false);
+  const [customW, setCustomW] = useState("3");
+  const [customH, setCustomH] = useState("2");
+
+  // Convert percentage crop to pixel values
+  const toPixels = useCallback(
+    (c: Crop) => {
+      if (!imgDimensions) return { left: 0, top: 0, width: 0, height: 0 };
+      return {
+        left: Math.round((c.x / 100) * imgDimensions.width),
+        top: Math.round((c.y / 100) * imgDimensions.height),
+        width: Math.round((c.width / 100) * imgDimensions.width),
+        height: Math.round((c.height / 100) * imgDimensions.height),
+      };
+    },
+    [imgDimensions],
+  );
+
+  // Convert pixel value change back to percentage crop
+  const handlePixelChange = useCallback(
+    (field: "left" | "top" | "width" | "height", value: number) => {
+      if (!imgDimensions) return;
+      const newCrop = { ...crop };
+      if (field === "left") {
+        newCrop.x = Math.max(0, Math.min((value / imgDimensions.width) * 100, 100 - newCrop.width));
+      } else if (field === "top") {
+        newCrop.y = Math.max(
+          0,
+          Math.min((value / imgDimensions.height) * 100, 100 - newCrop.height),
+        );
+      } else if (field === "width") {
+        const pct = Math.max(0, Math.min((value / imgDimensions.width) * 100, 100 - newCrop.x));
+        newCrop.width = pct;
+        if (aspect) {
+          newCrop.height = Math.min(
+            (pct / 100) * imgDimensions.width * (1 / aspect) * (100 / imgDimensions.height),
+            100 - newCrop.y,
+          );
+          newCrop.y = Math.max(0, Math.min(newCrop.y, 100 - newCrop.height));
+        }
+      } else if (field === "height") {
+        const pct = Math.max(0, Math.min((value / imgDimensions.height) * 100, 100 - newCrop.y));
+        newCrop.height = pct;
+        if (aspect) {
+          newCrop.width = Math.min(
+            (pct / 100) * imgDimensions.height * aspect * (100 / imgDimensions.width),
+            100 - newCrop.x,
+          );
+          newCrop.x = Math.max(0, Math.min(newCrop.x, 100 - newCrop.width));
+        }
+      }
+      onCropChange(newCrop);
+    },
+    [crop, imgDimensions, aspect, onCropChange],
+  );
+
+  const handleAspectSelect = useCallback(
+    (value: number | undefined) => {
+      setCustomMode(false);
+      onAspectChange(value);
+      // When selecting an aspect ratio, adjust the current crop to match
+      if (value && imgDimensions) {
+        const imgAspect = imgDimensions.width / imgDimensions.height;
+        let newWidth: number;
+        let newHeight: number;
+        if (value > imgAspect) {
+          // Desired ratio is wider than image — use full width, shrink height
+          newWidth = 100;
+          newHeight = (imgDimensions.width / value / imgDimensions.height) * 100;
+        } else {
+          // Desired ratio is taller than image — use full height, shrink width
+          newHeight = 100;
+          newWidth = ((imgDimensions.height * value) / imgDimensions.width) * 100;
+        }
+        onCropChange({
+          unit: "%",
+          x: (100 - newWidth) / 2,
+          y: (100 - newHeight) / 2,
+          width: newWidth,
+          height: newHeight,
+        });
+      }
+    },
+    [onAspectChange, onCropChange, imgDimensions],
+  );
+
+  const applyCustomAspect = useCallback(
+    (w: number, h: number) => {
+      if (w > 0 && h > 0) {
+        const value = w / h;
+        onAspectChange(value);
+        if (imgDimensions) {
+          const imgAspect = imgDimensions.width / imgDimensions.height;
+          let newWidth: number;
+          let newHeight: number;
+          if (value > imgAspect) {
+            newWidth = 100;
+            newHeight = (imgDimensions.width / value / imgDimensions.height) * 100;
+          } else {
+            newHeight = 100;
+            newWidth = ((imgDimensions.height * value) / imgDimensions.width) * 100;
+          }
+          onCropChange({
+            unit: "%",
+            x: (100 - newWidth) / 2,
+            y: (100 - newHeight) / 2,
+            width: newWidth,
+            height: newHeight,
+          });
+        }
+      }
+    },
+    [onAspectChange, onCropChange, imgDimensions],
+  );
+
+  const handleCustomSelect = useCallback(() => {
+    setCustomMode(true);
+    const w = Number(customW);
+    const h = Number(customH);
+    applyCustomAspect(w, h);
+  }, [customW, customH, applyCustomAspect]);
+
+  const handleSwapAspect = useCallback(() => {
+    if (aspect) {
+      handleAspectSelect(1 / aspect);
+    }
+  }, [aspect, handleAspectSelect]);
+
+  const pixels = toPixels(crop);
+
+  const handleProcess = () => {
+    if (files.length > 1) {
+      // Determine percentage accurately regardless of whether crop has unit '%' or 'px'
+      let leftPct = crop.x;
+      let topPct = crop.y;
+      let widthPct = crop.width;
+      let heightPct = crop.height;
+
+      if (crop.unit === "px" && imgDimensions && imgDimensions.width > 0 && imgDimensions.height > 0) {
+        leftPct = (crop.x / imgDimensions.width) * 100;
+        topPct = (crop.y / imgDimensions.height) * 100;
+        widthPct = (crop.width / imgDimensions.width) * 100;
+        heightPct = (crop.height / imgDimensions.height) * 100;
+      } else if (imgDimensions && (widthPct > 100 || heightPct > 100)) {
+        // Fallback: If width or height exceeds 100, it was stored in pixels
+        leftPct = (crop.x / imgDimensions.width) * 100;
+        topPct = (crop.y / imgDimensions.height) * 100;
+        widthPct = (crop.width / imgDimensions.width) * 100;
+        heightPct = (crop.height / imgDimensions.height) * 100;
+      }
+
+      const clampedX = Math.max(0, Math.min(99.9, leftPct));
+      const clampedY = Math.max(0, Math.min(99.9, topPct));
+      const clampedW = Math.max(0.1, Math.min(100 - clampedX, widthPct));
+      const clampedH = Math.max(0.1, Math.min(100 - clampedY, heightPct));
+
+      const settings = {
+        left: Number(clampedX.toFixed(2)),
+        top: Number(clampedY.toFixed(2)),
+        width: Number(clampedW.toFixed(2)),
+        height: Number(clampedH.toFixed(2)),
+        unit: "percent" as const,
+      };
+      processAllFiles(files, settings);
+    } else {
+      const settings = {
+        left: Math.max(0, pixels.left),
+        top: Math.max(0, pixels.top),
+        width: Math.max(1, pixels.width),
+        height: Math.max(1, pixels.height),
+        unit: "px" as const,
+      };
+      processFiles(files, settings);
+    }
+  };
+
+  const hasFile = files.length > 0;
+  const hasSize = pixels.width > 0 && pixels.height > 0;
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (hasFile && hasSize && !processing) handleProcess();
+  };
+
+  // Find which preset label matches the current aspect
+  const activePresetLabel = ASPECT_PRESETS.find((p) => {
+    if (p.value === undefined && aspect === undefined) return true;
+    if (p.value !== undefined && aspect !== undefined) {
+      return Math.abs(p.value - aspect) < 0.01;
+    }
+    return false;
+  })?.label;
+
+  const canSubmit = hasFile && hasSize && !processing;
+
+  return (
+    <form onSubmit={handleSubmit} className="space-y-4" data-crop-form>
+      {/* Aspect Ratio */}
+      <div>
+        <div className="flex items-center justify-between mb-1">
+          <p className="text-xs text-muted-foreground">{t.toolSettings.crop.aspectRatio}</p>
+          {aspect !== undefined && (
+            <motion.button
+              type="button"
+              onClick={handleSwapAspect}
+              whileHover={{ scale: 1.15, rotate: 180 }}
+              whileTap={{ scale: 0.9 }}
+              transition={{ type: "spring", stiffness: 450, damping: 25 }}
+              className="p-1 rounded hover:bg-muted text-muted-foreground hover:text-[#FF4200]"
+              title="Swap width/height"
+            >
+              <ArrowLeftRight className="h-3.5 w-3.5" />
+            </motion.button>
+          )}
+        </div>
+        <div className="flex flex-wrap gap-1">
+          {ASPECT_PRESETS.map(({ label, value }) => {
+            const isSelected = !customMode && activePresetLabel === label;
+            return (
+              <motion.button
+                type="button"
+                key={label}
+                onClick={() => handleAspectSelect(value)}
+                whileHover={{ scale: 1.03, y: -1 }}
+                whileTap={{ scale: 0.96 }}
+                transition={{ type: "spring", stiffness: 450, damping: 28 }}
+                className={`px-2.5 py-1.5 rounded-md text-[11.5px] font-medium transition-all border select-none ${
+                  isSelected
+                    ? "bg-slate-800 text-white dark:bg-slate-100 dark:text-slate-900 border-slate-700/80 dark:border-slate-300 font-semibold shadow-[0_1px_2px_rgba(0,0,0,0.08),inset_0_1px_0_rgba(255,255,255,0.12)]"
+                    : "bg-slate-100/80 dark:bg-slate-800/60 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-slate-700/60 border-slate-200/60 dark:border-slate-700/40"
+                }`}
+              >
+                {label}
+              </motion.button>
+            );
+          })}
+          <motion.button
+            type="button"
+            onClick={handleCustomSelect}
+            whileHover={{ scale: 1.03, y: -1 }}
+            whileTap={{ scale: 0.96 }}
+            transition={{ type: "spring", stiffness: 450, damping: 28 }}
+            className={`px-2.5 py-1.5 rounded-md text-[11.5px] font-medium transition-all border select-none ${
+              customMode
+                ? "bg-slate-800 text-white dark:bg-slate-100 dark:text-slate-900 border-slate-700/80 dark:border-slate-300 font-semibold shadow-[0_1px_2px_rgba(0,0,0,0.08),inset_0_1px_0_rgba(255,255,255,0.12)]"
+                : "bg-slate-100/80 dark:bg-slate-800/60 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/70 dark:hover:bg-slate-700/60 border-slate-200/60 dark:border-slate-700/40"
+            }`}
+          >
+            Custom
+          </motion.button>
+        </div>
+        {customMode && (
+          <div className="flex items-center gap-1.5 mt-2">
+            <input
+              type="number"
+              value={customW}
+              onChange={(e) => {
+                setCustomW(e.target.value);
+                const w = Number(e.target.value);
+                const h = Number(customH);
+                if (w > 0 && h > 0) applyCustomAspect(w, h);
+              }}
+              min={1}
+              className="w-16 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground tabular-nums text-center"
+            />
+            <span className="text-xs text-muted-foreground">:</span>
+            <input
+              type="number"
+              value={customH}
+              onChange={(e) => {
+                setCustomH(e.target.value);
+                const w = Number(customW);
+                const h = Number(e.target.value);
+                if (w > 0 && h > 0) applyCustomAspect(w, h);
+              }}
+              min={1}
+              className="w-16 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground tabular-nums text-center"
+            />
+          </div>
+        )}
+      </div>
+
+      {/* Position & Size */}
+      <div>
+        <p className="text-xs text-muted-foreground">{t.toolSettings.crop.positionAndSize}</p>
+        <div className="grid grid-cols-2 gap-2 mt-1">
+          <div>
+            <label htmlFor="crop-x" className="text-[10px] text-muted-foreground">
+              X{imgDimensions ? ` (of ${imgDimensions.width})` : ""}
+            </label>
+            <input
+              id="crop-x"
+              type="number"
+              value={pixels.left}
+              onChange={(e) => handlePixelChange("left", Number(e.target.value))}
+              min={0}
+              max={imgDimensions ? imgDimensions.width - 1 : undefined}
+              className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground tabular-nums"
+            />
+          </div>
+          <div>
+            <label htmlFor="crop-y" className="text-[10px] text-muted-foreground">
+              Y{imgDimensions ? ` (of ${imgDimensions.height})` : ""}
+            </label>
+            <input
+              id="crop-y"
+              type="number"
+              value={pixels.top}
+              onChange={(e) => handlePixelChange("top", Number(e.target.value))}
+              min={0}
+              max={imgDimensions ? imgDimensions.height - 1 : undefined}
+              className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground tabular-nums"
+            />
+          </div>
+          <div>
+            <label htmlFor="crop-width" className="text-[10px] text-muted-foreground">
+              Width{imgDimensions ? ` (of ${imgDimensions.width})` : ""}
+            </label>
+            <input
+              id="crop-width"
+              type="number"
+              value={pixels.width}
+              onChange={(e) => handlePixelChange("width", Number(e.target.value))}
+              min={1}
+              max={imgDimensions ? imgDimensions.width : undefined}
+              className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground tabular-nums"
+            />
+          </div>
+          <div>
+            <label htmlFor="crop-height" className="text-[10px] text-muted-foreground">
+              Height{imgDimensions ? ` (of ${imgDimensions.height})` : ""}
+            </label>
+            <input
+              id="crop-height"
+              type="number"
+              value={pixels.height}
+              onChange={(e) => handlePixelChange("height", Number(e.target.value))}
+              min={1}
+              max={imgDimensions ? imgDimensions.height : undefined}
+              className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground tabular-nums"
+            />
+          </div>
+        </div>
+      </div>
+
+      {/* Grid overlay toggle */}
+      <label className="flex items-center gap-2 w-full px-2 py-1.5 rounded text-xs cursor-pointer select-none text-muted-foreground hover:text-foreground transition-colors">
+        <input
+          type="checkbox"
+          checked={showGrid}
+          onChange={(e) => onGridToggle(e.target.checked)}
+          className="accent-primary h-3.5 w-3.5"
+        />
+        <Grid3x3 className="h-3.5 w-3.5" />
+        {t.toolSettings.crop.ruleOfThirds}
+      </label>
+
+      {/* Error */}
+      {error && <p className="text-xs text-red-500">{error}</p>}
+
+      {/* Process */}
+      {processing ? (
+        <ProgressCard
+          active={processing}
+          phase={progress.phase === "idle" ? "uploading" : progress.phase}
+          label={t.toolSettings.crop.progressLabel}
+          stage={progress.stage}
+          percent={progress.percent}
+          elapsed={progress.elapsed}
+        />
+      ) : (
+        <motion.button
+          type="submit"
+          data-testid="crop-submit"
+          disabled={!canSubmit}
+          whileHover={canSubmit ? { y: -1 } : undefined}
+          whileTap={canSubmit ? { scale: 0.99 } : undefined}
+          transition={{ type: "spring", stiffness: 450, damping: 25 }}
+          className="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-slate-100 bg-gradient-to-b from-slate-800 to-slate-900 hover:from-slate-750 hover:to-slate-850 active:from-slate-900 active:to-slate-950 border border-slate-700/80 dark:border-slate-700 shadow-[0_1px_3px_rgba(0,0,0,0.12),inset_0_1px_0_rgba(255,255,255,0.12)] disabled:opacity-40 disabled:cursor-not-allowed disabled:shadow-none flex items-center justify-center gap-2 cursor-pointer transition-all"
+        >
+          <span className="tracking-tight">
+            {files.length > 1
+              ? format(t.toolSettings.crop.submitBatch, { count: files.length })
+              : t.toolSettings.crop.submit}
+          </span>
+        </motion.button>
+      )}
+
+      {/* Download is handled by ReviewPanel below for unified action dock & ad modal */}
+    </form>
+  );
+}
+
+// ── Pipeline-only crop controls (numeric inputs, no canvas) ──────────
+
+export interface CropControlsProps {
+  settings?: Record<string, unknown>;
+  onChange?: (settings: Record<string, unknown>) => void;
+}
+
+export function CropControls({ settings: initialSettings, onChange }: CropControlsProps) {
+  const { t } = useTranslation();
+  const [left, setLeft] = useState(0);
+  const [top, setTop] = useState(0);
+  const [width, setWidth] = useState("");
+  const [height, setHeight] = useState("");
+
+  const initializedRef = useRef(false);
+  useEffect(() => {
+    if (!initialSettings || initializedRef.current) return;
+    initializedRef.current = true;
+    if (initialSettings.left != null) setLeft(Number(initialSettings.left));
+    if (initialSettings.top != null) setTop(Number(initialSettings.top));
+    if (initialSettings.width != null) setWidth(String(initialSettings.width));
+    if (initialSettings.height != null) setHeight(String(initialSettings.height));
+  }, [initialSettings]);
+
+  const onChangeRef = useRef(onChange);
+  useEffect(() => {
+    onChangeRef.current = onChange;
+  });
+
+  useEffect(() => {
+    onChangeRef.current?.({
+      left,
+      top,
+      width: width ? Number(width) : undefined,
+      height: height ? Number(height) : undefined,
+    });
+  }, [left, top, width, height]);
+
+  const applyQuickRatio = (ratioW: number, ratioH: number) => {
+    const currentW = width ? Number(width) : 1080;
+    const computedH = Math.round((currentW * ratioH) / ratioW);
+    setWidth(String(currentW));
+    setHeight(String(computedH));
+  };
+
+  return (
+    <div className="space-y-3">
+      <div>
+        <p className="text-xs text-muted-foreground mb-1.5">Quick Ratio Presets</p>
+        <div className="grid grid-cols-4 gap-1">
+          {[
+            { label: "1:1", w: 1, h: 1 },
+            { label: "16:9", w: 16, h: 9 },
+            { label: "4:3", w: 4, h: 3 },
+            { label: "9:16", w: 9, h: 16 },
+          ].map((preset) => (
+            <motion.button
+              key={preset.label}
+              type="button"
+              onClick={() => applyQuickRatio(preset.w, preset.h)}
+              whileHover={{ scale: 1.03, y: -1 }}
+              whileTap={{ scale: 0.96 }}
+              transition={{ type: "spring", stiffness: 450, damping: 28 }}
+              className="py-1 text-xs font-medium rounded-md bg-muted/70 text-muted-foreground hover:text-[#FF4200] hover:bg-background border border-transparent hover:border-[#FF4200]/25 transition-colors select-none"
+            >
+              {preset.label}
+            </motion.button>
+          ))}
+        </div>
+      </div>
+
+      <div className="grid grid-cols-2 gap-2">
+        <div>
+          <label htmlFor="pipeline-crop-left" className="text-xs text-muted-foreground">
+            {t.toolSettings.crop.leftOffsetPx}
+          </label>
+          <input
+            id="pipeline-crop-left"
+            type="number"
+            value={left}
+            onChange={(e) => setLeft(Number(e.target.value))}
+            min={0}
+            className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground focus:border-[#FF4200]/50 focus:outline-hidden"
+          />
+        </div>
+        <div>
+          <label htmlFor="pipeline-crop-top" className="text-xs text-muted-foreground">
+            {t.toolSettings.crop.topOffsetPx}
+          </label>
+          <input
+            id="pipeline-crop-top"
+            type="number"
+            value={top}
+            onChange={(e) => setTop(Number(e.target.value))}
+            min={0}
+            className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground focus:border-[#FF4200]/50 focus:outline-hidden"
+          />
+        </div>
+        <div>
+          <label htmlFor="pipeline-crop-width" className="text-xs text-muted-foreground">
+            Width (px)
+          </label>
+          <input
+            id="pipeline-crop-width"
+            type="number"
+            value={width}
+            onChange={(e) => setWidth(e.target.value)}
+            min={1}
+            placeholder="Required"
+            className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground focus:border-[#FF4200]/50 focus:outline-hidden"
+          />
+        </div>
+        <div>
+          <label htmlFor="pipeline-crop-height" className="text-xs text-muted-foreground">
+            Height (px)
+          </label>
+          <input
+            id="pipeline-crop-height"
+            type="number"
+            value={height}
+            onChange={(e) => setHeight(e.target.value)}
+            min={1}
+            placeholder="Required"
+            className="w-full mt-0.5 px-2 py-1.5 rounded border border-border bg-background text-sm text-foreground focus:border-[#FF4200]/50 focus:outline-hidden"
+          />
+        </div>
+      </div>
+    </div>
+  );
+}

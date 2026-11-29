@@ -1,0 +1,4369 @@
+{
+  "locale": "zh-CN",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "工作室套件",
+    "onDeviceSecurity": "HTTPS 安全",
+    "about": "关于 SNAP CUT",
+    "pricing": "价格方案",
+    "getPro": "开始使用 PRO",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "cookies": "Cookie 政策"
+  },
+  "sidebar": {
+    "categories": "工具分类",
+    "toolsCount": "{count}个工具",
+    "catAll": "全部工具",
+    "catAllSub": "All Hub",
+    "catImage": "图像",
+    "catImageSub": "AI Image",
+    "catPdf": "PDF 文档",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "视频",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "音频",
+    "catAudioSub": "High Audio",
+    "catFiles": "文件/归档",
+    "catFilesSub": "File System",
+    "studioSuites": "工作室套件",
+    "pipeline": "流水线自动化",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "画布图片编辑器",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "离线文件保险库",
+    "vaultSub": "Local Vault",
+    "community": "创作者广场",
+    "communitySub": "C2C Pipeline",
+    "favorites": "我的收藏",
+    "pinnedCount": "{count}个工具存储中",
+    "folderVault": "自定义文件夹保管箱",
+    "privacyTitle": "HTTPS 传输 · 约1小时后自动删除",
+    "privacyDesc": "HTTPS 加密传输，上传和结果文件保存约 1 小时后按顺序自动删除"
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Online Media Converter & AI Background Remover",
+    "description": "Use 254+ online media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Online Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "HTTPS 加密传输 · 约1小时后自动删除",
+    "secCardDesc": "文件通过 HTTPS 传输处理，上传与结果文件约 1 小时后按顺序自动删除。",
+    "secArchTitle": "网页端处理架构",
+    "secArchDesc": "HTTPS 加密处理 · 约 1 小时后自动删除",
+    "secWasmTitle": "优化网页处理引擎",
+    "secWasmDesc": "免安装网页快速处理与实时预览体验",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "支持按需咨询企业私有化部署方案",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Processing Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "PRO 通行证说明",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "可在网页浏览器中轻松使用的 29 款 PDF 转换与编辑工具",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Web Tool",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "Web Processing Architecture",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "单次基础操作可在每日免费额度内使用，需要批量处理时可选择通行证方案。",
+    "monthly": "Monthly",
+    "yearly": "年付（即将推出）",
+    "discountBadge": "即将推出",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "24小时内解除每日次数限制、支持批量处理与立即下载的单次通行证",
+        "features": [
+          "24小时内解除每日处理次数限制",
+          "支持多文件批量处理与一键 ZIP 下载",
+          "无需广告等待即可立即下载结果文件",
+          "无需注册账号 · 到期后不自动续费",
+          "₩990 一次性支付（含税）"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "适合高频个人用户的30天批量处理通行证",
+        "features": [
+          "解除每日处理次数限制",
+          "多文件批量处理与 ZIP 下载",
+          "无需广告等待即可立即下载",
+          "支持图像、PDF、视频与音频转换工具"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "适合团队与大批量媒体、文档处理流程的通行证",
+        "features": [
+          "解除每日处理次数限制",
+          "多文件批量转换与 ZIP 下载",
+          "无需广告等待即可立即下载",
+          "支持图像、PDF、视频与音频流水线工具"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "团队批量工作流与定制接入咨询",
+        "features": [
+          "支持多文件批量处理与流水线功能",
+          "团队工作流与预设配置咨询",
+          "按需协商使用规模与条款",
+          "通过联系页面 (/contact) 进行咨询"
+        ]
+      }
+    },
+    "securityFooter": "Toss Payments 安全支付"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "Privacy-First Hybrid Security",
+      "headlinePrefix": "使用",
+      "headlineHighlight": "PRO 通行证",
+      "headlineSuffix": "高效完成批量媒体与文档处理",
+      "subtext": "在通行证有效期内，每日处理次数限制将被解除，并可使用多文件批量处理与免广告等待立即下载。",
+      "benefits": [
+        {
+          "title": "多文件批量处理 · ZIP 下载",
+          "desc": "一次转换多个文件并打包为 ZIP 下载"
+        },
+        {
+          "title": "免广告等待立即下载",
+          "desc": "处理完成后无需等待即可保存结果文件"
+        },
+        {
+          "title": "解除每日处理次数限制",
+          "desc": "有效期内不受每日免费次数上限限制"
+        },
+        {
+          "title": "图像、PDF、音频与视频工具",
+          "desc": "支持多种格式转换与多步流水线处理"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "PRO 30天通行证",
+      "monthly": "Monthly",
+      "yearly": "年付（即将推出）",
+      "save35": "即将推出",
+      "perMonth": "/30天",
+      "yearlyNote": "年付方案即将推出 · 当前仅支持购买30天通行证",
+      "monthlyNote": "30天通行证 · 不自动续费 · 含税",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "1日通行证 ₩990",
+      "stripeOneClick": "Toss 快捷支付",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "付款后7天内且未使用通行证处理文件可全额退款；一经使用恕不退款。"
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "SNAP CUT 免注册通行证",
+      "localBadge": "Web Workspace",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "通行证有效期内解除每日次数限制，无需广告等待即可立即下载。",
+      "emailLabel": "接收收据的电子邮箱",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com（选填 · 仅用于收据）",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "海外支付（即将推出）",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[开发用] 打开 Toss 测试支付窗口"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "每日韩国时间午夜重置：游客10次、会员25次。",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24小时",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "购买 ₩990 1日通行证",
+      "midnightNote": "每日韩国时间午夜重置：游客10次、会员25次。",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "Web Processing Architecture",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Your sensitive documents are never stored on servers and are processed safely in your browser.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Stored in Browser IndexedDB Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Automated Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Automated Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "All-in-One Online Media Suite",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Complete Guide — 254+ Online Media Tools",
+      "badge": "SNAP CUT Web Processing Guide",
+      "h1": "254+ Ultra-Fast Media Tools with no permanent server storage",
+      "lead": "From AI background removal and 4K upscaling to video trimming, audio denoising, and PDF security — every task runs locally inside your browser.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or choose a pass for batch processing."
+        },
+        {
+          "title": "Fast Web Processing Engine",
+          "desc": "Uses optimized server and browser engines depending on each tool's processing path."
+        },
+        {
+          "title": "1-Click Tool Chaining",
+          "desc": "Chain cutout → resize → watermark → WebP compression into automated web recipes."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works smoothly on desktop and mobile Safari/Chrome without installing any software."
+        }
+      ],
+      "matrixTitle": "Traditional Tools vs. SNAP CUT Web Suite",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT Web Suite",
+      "matrixRows": [
+        [
+          "Data Transfer",
+          "Mandatory upload to external servers",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Transfer & Retention Policy",
+          "Stored on cloud disks / AI training risk",
+          "Processed in memory and immediately unlinked"
+        ],
+        [
+          "Quality & Resolution",
+          "Free tier capped at 500px downscale",
+          "Preserves aspect ratio and chosen format options"
+        ],
+        [
+          "Wait Time",
+          "10-20s queue + upload/download latency",
+          "HTTPS server & browser hybrid processing"
+        ],
+        [
+          "Commercial Use & Cost",
+          "Monthly subscriptions or credit limits",
+          "Daily free quota (optional pass available)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Are all 254+ tools free for commercial use?",
+          "a": "Single tasks are available within the daily free quota, and optional passes remove daily count limits."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the free tier downscale image or video quality?",
+          "a": "Results are exported according to your selected format and quality options."
+        },
+        {
+          "q": "Are there daily usage or file size caps?",
+          "a": "Free usage includes a daily quota; active passes remove the daily count limit."
+        },
+        {
+          "q": "Does it work on mobile browsers like iPhone Safari or Android Chrome?",
+          "a": "Yes, all editors and converters are responsive for touch screens with no app install."
+        },
+        {
+          "q": "Can I chain multiple tools in one workflow?",
+          "a": "Yes, use the Automation Builder (/automate) to chain steps and run them together."
+        },
+        {
+          "q": "Can I remove paper backgrounds from stamps or handwritten signatures?",
+          "a": "Yes, snap a photo of a stamp or signature and export a crisp transparent PNG for PDFs."
+        },
+        {
+          "q": "How do I quickly find a specific tool among 254+ utilities?",
+          "a": "Type any keyword (cutout, compress, PDF, GIF) in the top fuzzy search bar to jump instantly."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Browser IndexedDB Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Member Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Credits & Pass Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web batch mode",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Member Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "网页端引擎 · 免安装使用",
+    "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效",
+    "badgeLabel": "免安装 · 约1小时自动删除",
+    "ctaDefault": "在浏览器中立即运行",
+    "beforeBadge": "处理前",
+    "afterBadge": "处理后",
+    "beforeLabel": "原始文件",
+    "afterLabel": "优化结果",
+    "metricTag": "HTTPS · 约1小时后自动删除",
+    "colLegacy": "传统云端工具",
+    "colSnapcut": "SnapCut 网页版",
+    "pipelineEyebrow": "网页架构",
+    "pipelineTitle": "5阶段网页处理流水线",
+    "faqEyebrow": "常见问题 (FAQ)",
+    "faqTitle": "{toolName} 常见问题解答"
+  },
+  "categories": {
+    "essentials": "基础工具",
+    "adjustments": "调整",
+    "enhance": "增强与 AI",
+    "watermark": "水印与叠加",
+    "layout": "布局与排版",
+    "utilities": "实用工具",
+    "optimization": "优化",
+    "format": "格式与转换",
+    "video-edit": "Video",
+    "video-convert": "转换",
+    "video-effects": "特效与合成",
+    "video-subtitles": "字幕",
+    "video-metadata": "元数据",
+    "audio-edit": "编辑",
+    "audio-convert": "转换",
+    "audio-effects": "特效与合成",
+    "audio-metadata": "元数据",
+    "pdf-organize": "整理",
+    "pdf-edit": "编辑与注释",
+    "pdf-security": "安全",
+    "pdf-optimize": "优化",
+    "doc-convert": "转换",
+    "data": "文件",
+    "archives": "压缩包"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC 转 FLAC",
+      "title": "AAC 转 FLAC",
+      "subtitle": "在线将 AAC 转换为 FLAC。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC 转 MP3",
+      "title": "AAC 转 MP3",
+      "subtitle": "在线将 AAC 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC 转 WAV",
+      "title": "AAC 转 WAV",
+      "subtitle": "在线将 AAC 转换为 WAV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "调整颜色",
+      "title": "调整颜色",
+      "subtitle": "亮度、对比度、曝光度、饱和度、色温、锐度和效果",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "AI 画布扩展",
+      "title": "AI 画布扩展",
+      "subtitle": "AI 智能填充扩展画布",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "比例填充",
+      "title": "比例填充",
+      "subtitle": "添加纯色边框以适配目标宽高比",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "音频声道",
+      "title": "音频声道",
+      "subtitle": "在单声道和立体声之间转换，或交换左右声道",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "音频元数据",
+      "title": "音频元数据",
+      "subtitle": "查看、编辑或清除音频标签 (ID3)",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "音频速度",
+      "title": "音频速度",
+      "subtitle": "加速或减速音频播放",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "自动字幕",
+      "title": "自动字幕",
+      "subtitle": "从视频音轨生成字幕文件",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI 转 GIF",
+      "title": "AVI 转 GIF",
+      "subtitle": "在线将 AVI 转换为 GIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI 转 MKV",
+      "title": "AVI 转 MKV",
+      "subtitle": "在线将 AVI 转换为 MKV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI 转 MOV",
+      "title": "AVI 转 MOV",
+      "subtitle": "在线将 AVI 转换为 MOV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI 转 MP3",
+      "title": "AVI 转 MP3",
+      "subtitle": "在线将 AVI 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI 转 MP4",
+      "title": "AVI 转 MP4",
+      "subtitle": "在线将 AVI 转换为 MP4。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "替换背景",
+      "title": "替换背景",
+      "subtitle": "将图像背景替换为纯色",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "条形码生成器",
+      "title": "条形码生成器",
+      "subtitle": "生成 Code 128、EAN-13、UPC-A、Code 39、ITF-14 和 Data Matrix 条形码",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "条码识别",
+      "title": "条码识别",
+      "subtitle": "扫描图片中的 QR 码、条形码和二维码",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "截图美化",
+      "title": "截图美化",
+      "subtitle": "为截图添加渐变背景、设备外框、阴影和社交媒体尺寸",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "模糊背景",
+      "title": "模糊背景",
+      "subtitle": "模糊背景同时保持主体清晰",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "人脸 / 隐私模糊",
+      "title": "人脸 / 隐私模糊",
+      "subtitle": "自动检测并模糊人脸和敏感信息",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "模糊填充",
+      "title": "模糊填充",
+      "subtitle": "用视频的模糊副本填充边框",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "小册子 PDF",
+      "title": "小册子 PDF",
+      "subtitle": "排列页面以折叠成小册子",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "边框与相框",
+      "title": "边框与相框",
+      "subtitle": "添加边框、内边距、圆角和阴影，支持一键预设",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop border to add",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "批量重命名",
+      "title": "批量重命名",
+      "subtitle": "使用模式批量重命名多个文件",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "烧录字幕",
+      "title": "烧录字幕",
+      "subtitle": "将字幕永久渲染到视频帧上",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "更改帧率",
+      "title": "更改帧率",
+      "subtitle": "更改视频的帧率",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "图表制作器",
+      "title": "图表制作器",
+      "subtitle": "从 CSV 或 JSON 数据创建柱状图、折线图或饼图",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "圆形裁剪",
+      "title": "圆形裁剪",
+      "subtitle": "将图片裁剪为居中圆形，四角透明",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "拼贴 / 网格",
+      "title": "拼贴 / 网格",
+      "subtitle": "使用 25+ 模板将图片拼成精美网格拼贴",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop collage to create",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "色盲模拟",
+      "title": "色盲模拟",
+      "subtitle": "模拟不同类型色觉缺陷下图片的显示效果",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "色彩提取",
+      "title": "色彩提取",
+      "subtitle": "从图片中提取主色调",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "AI 上色",
+      "title": "AI 上色",
+      "subtitle": "利用 AI 深度学习模型将黑白照片转为彩色",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "图片对比",
+      "title": "图片对比",
+      "subtitle": "两张图片并排对比",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop images to compare",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "PDF文档对比",
+      "title": "PDF文档对比",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "图片合成",
+      "title": "图片合成",
+      "subtitle": "通过位置和透明度叠加图层",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "压缩",
+      "title": "压缩",
+      "subtitle": "通过质量或目标大小缩减文件体积",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop images to compress",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "压缩 PDF",
+      "title": "压缩 PDF",
+      "subtitle": "缩小 PDF 文件大小",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "压缩视频",
+      "title": "压缩视频",
+      "subtitle": "在控制质量的同时缩小视频文件大小",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "内容感知缩放",
+      "title": "内容感知缩放",
+      "subtitle": "智能调整图片大小，同时保留重要内容",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "转换",
+      "title": "转换",
+      "subtitle": "在图片格式之间转换",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "转换音频",
+      "title": "转换音频",
+      "subtitle": "在 MP3、WAV、OGG 等格式之间转换音频",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "转换文档",
+      "title": "转换文档",
+      "subtitle": "在 Word、OpenDocument、RTF 和纯文本格式之间转换",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "转换演示文稿",
+      "title": "转换演示文稿",
+      "subtitle": "在 PowerPoint 和 OpenDocument 演示文稿格式之间转换",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "转换电子表格",
+      "title": "转换电子表格",
+      "subtitle": "在 Excel、OpenDocument 和 CSV 格式之间转换。多工作表工作簿导出第一个工作表为 CSV。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "转换视频",
+      "title": "转换视频",
+      "subtitle": "在 MP4、MOV 和 WebM 格式之间转换视频",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "创建 ZIP",
+      "title": "创建 ZIP",
+      "subtitle": "将多个文件打包为一个 ZIP 压缩包",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "裁剪",
+      "title": "裁剪",
+      "subtitle": "自由裁剪、预设比例、形状裁剪",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop image to crop",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "裁剪 PDF",
+      "title": "裁剪 PDF",
+      "subtitle": "按统一边距裁剪所有页面",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "裁剪视频",
+      "title": "裁剪视频",
+      "subtitle": "裁剪视频中的指定区域",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV 转 Excel",
+      "title": "CSV 转 Excel",
+      "subtitle": "在 CSV 和 Excel (XLSX) 之间双向转换",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV 转 JSON",
+      "title": "CSV 转 JSON",
+      "subtitle": "在 CSV 和 JSON 之间双向转换",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "双色调",
+      "title": "双色调",
+      "subtitle": "应用双色调效果，自定义阴影和高光颜色",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "编辑元数据",
+      "title": "编辑元数据",
+      "subtitle": "编辑 EXIF、IPTC、XMP、GPS、关键词和日期",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "内嵌字幕",
+      "title": "内嵌字幕",
+      "subtitle": "将字幕轨道封装到视频容器中",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "人脸增强",
+      "title": "人脸增强",
+      "subtitle": "AI 修复和增强人脸",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS 转 JPG",
+      "title": "EPS 转 JPG",
+      "subtitle": "在线将 EPS 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS 转 PDF",
+      "title": "EPS 转 PDF",
+      "subtitle": "在线将 EPS 转换为 PDF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS 转 PNG",
+      "title": "EPS 转 PNG",
+      "subtitle": "在线将 EPS 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS 转 SVG",
+      "title": "EPS 转 SVG",
+      "subtitle": "在线将 EPS 转换为 SVG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "转换 EPUB",
+      "title": "转换 EPUB",
+      "subtitle": "将 EPUB 转换为 PDF、DOCX、HTML 或 Markdown。书中的远程资源不会被获取。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "物体擦除",
+      "title": "物体擦除",
+      "subtitle": "AI 智能移除不需要的物体",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel 转 CSV",
+      "title": "Excel 转 CSV",
+      "subtitle": "在线将 Excel 转换为 CSV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel 转 PDF",
+      "title": "Excel 转 PDF",
+      "subtitle": "将电子表格转换为 PDF。较宽的表格可能分页显示。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "提取音频",
+      "title": "提取音频",
+      "subtitle": "从视频中提取音频轨道",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "提取页面",
+      "title": "提取页面",
+      "subtitle": "将选定页面提取为新的 PDF",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "提取字幕",
+      "title": "提取字幕",
+      "subtitle": "从视频中提取字幕轨道为 SRT 文件",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "解压 ZIP",
+      "title": "解压 ZIP",
+      "subtitle": "安全解压 ZIP 文件并防御压缩炸弹。单文件压缩包直接返回文件。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "音频淡入淡出",
+      "title": "音频淡入淡出",
+      "subtitle": "为音频添加淡入和淡出效果",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "Favicon 生成器",
+      "title": "Favicon 生成器",
+      "subtitle": "生成所有 Favicon 和应用图标尺寸",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "查找重复",
+      "title": "查找重复",
+      "subtitle": "检测重复和近似重复的图片",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC 转 MP3",
+      "title": "FLAC 转 MP3",
+      "subtitle": "在线将 FLAC 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "扁平化 PDF",
+      "title": "扁平化 PDF",
+      "subtitle": "将表单和注释合并到页面内容中",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF 转 JPG",
+      "title": "GIF 转 JPG",
+      "subtitle": "在线将 GIF 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF 转 MOV",
+      "title": "GIF 转 MOV",
+      "subtitle": "在线将 GIF 转换为 MOV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF 转 MP4",
+      "title": "GIF 转 MP4",
+      "subtitle": "在线将 GIF 转换为 MP4。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF 转 PDF",
+      "title": "GIF 转 PDF",
+      "subtitle": "在线将 GIF 转换为 PDF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF 转 PNG",
+      "title": "GIF 转 PNG",
+      "subtitle": "在线将 GIF 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF 转视频",
+      "title": "GIF 转视频",
+      "subtitle": "将 GIF 动图转换为 MP4 或 WebM 视频",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF 转 WEBM",
+      "title": "GIF 转 WEBM",
+      "subtitle": "在线将 GIF 转换为 WEBM。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "GIF 工具",
+      "title": "GIF 工具",
+      "subtitle": "调整大小、优化、变速、倒放、提取帧和旋转动画 GIF",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "GIF/WebP 转换器",
+      "title": "GIF/WebP 转换器",
+      "subtitle": "在 GIF 和 WebP 动画之间互转，保留所有帧",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF 灰度化",
+      "title": "PDF 灰度化",
+      "subtitle": "将所有颜色转换为灰度",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC 转 AVIF",
+      "title": "HEIC 转 AVIF",
+      "subtitle": "在线将 HEIC 转换为 AVIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC 转 JPG",
+      "title": "HEIC 转 JPG",
+      "subtitle": "在线将 HEIC 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC 转 PDF",
+      "title": "HEIC 转 PDF",
+      "subtitle": "在线将 HEIC 转换为 PDF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC 转 PNG",
+      "title": "HEIC 转 PNG",
+      "subtitle": "在线将 HEIC 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "直方图",
+      "title": "直方图",
+      "subtitle": "从图片生成 RGB 直方图",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML 转图片",
+      "title": "HTML 转图片",
+      "subtitle": "将网页捕获为高质量图片",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML 转 PDF",
+      "title": "HTML 转 PDF",
+      "subtitle": "将 HTML 文件转换为 PDF。出于隐私考虑，远程资源已禁用。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "图片增强",
+      "title": "图片增强",
+      "subtitle": "一键自动优化曝光、对比度、色彩和锐度",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "图片填充",
+      "title": "图片填充",
+      "subtitle": "用纯色背景将图片填充至目标宽高比",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "图片转 Base64",
+      "title": "图片转 Base64",
+      "subtitle": "将图片转换为 Base64 字符串，可嵌入 HTML、CSS 等",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop image to encode",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "图片转 PDF",
+      "title": "图片转 PDF",
+      "subtitle": "将多张图片合并为 PDF 文档",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop images to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "图片转视频",
+      "title": "图片转视频",
+      "subtitle": "将一组图片制作成幻灯片视频",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "图片信息",
+      "title": "图片信息",
+      "subtitle": "查看所有元数据和图片属性",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG 转 AVIF",
+      "title": "JPG 转 AVIF",
+      "subtitle": "在线将 JPG 转换为 AVIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG 转 EPS",
+      "title": "JPG 转 EPS",
+      "subtitle": "在线将 JPG 转换为 EPS。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG 转 GIF",
+      "title": "JPG 转 GIF",
+      "subtitle": "在线将 JPG 转换为 GIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG 转 PDF",
+      "title": "JPG 转 PDF",
+      "subtitle": "在线将 JPG 转换为 PDF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG 转 PNG",
+      "title": "JPG 转 PNG",
+      "subtitle": "在线将 JPG 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG 转 SVG",
+      "title": "JPG 转 SVG",
+      "subtitle": "在线将 JPG 转换为 SVG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG 转 TIFF",
+      "title": "JPG 转 TIFF",
+      "subtitle": "在线将 JPG 转换为 TIFF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG 转 WebP",
+      "title": "JPG 转 WebP",
+      "subtitle": "在线将 JPG 转换为 WebP。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON 转 XML",
+      "title": "JSON 转 XML",
+      "subtitle": "在 JSON 和 XML 之间双向转换",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "Web 优化 PDF",
+      "title": "Web 优化 PDF",
+      "subtitle": "线性化 PDF 以便快速网页浏览",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "视频循环制作",
+      "title": "视频循环制作",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "LQIP 占位图",
+      "title": "LQIP 占位图",
+      "subtitle": "生成带 base64 数据 URI 的低质量缩略占位图",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A 转 MP3",
+      "title": "M4A 转 MP3",
+      "subtitle": "在线将 M4A 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A 转 WAV",
+      "title": "M4A 转 WAV",
+      "subtitle": "在线将 M4A 转换为 WAV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown 转 Word",
+      "title": "Markdown 转 Word",
+      "subtitle": "将 Markdown 文件转换为 Word 文档 (DOCX)",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown 转 HTML",
+      "title": "Markdown 转 HTML",
+      "subtitle": "将 Markdown 文件转换为独立的 HTML 页面。源文件中的远程图片在输出中保持原样。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop MD to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown 转 PDF",
+      "title": "Markdown 转 PDF",
+      "subtitle": "将 Markdown 文件转换为带样式的 PDF。出于隐私考虑，远程资源已禁用。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "Meme 生成器",
+      "title": "Meme 生成器",
+      "subtitle": "使用热门模板或自己的图片制作 Meme。经典 Impact 风格文字，可自定义字体、颜色和位置。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop meme to create",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "合并音频",
+      "title": "合并音频",
+      "subtitle": "将多个音频文件合并为一个",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "合并 CSV",
+      "title": "合并 CSV",
+      "subtitle": "将多个列匹配的 CSV 或 TSV 文件合并为一个",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "合并 PDF",
+      "title": "合并 PDF",
+      "subtitle": "将多个 PDF 合并为一个",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "合并视频",
+      "title": "合并视频",
+      "subtitle": "将多个视频片段合并为一个文件",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV 转 AVI",
+      "title": "MKV 转 AVI",
+      "subtitle": "在线将 MKV 转换为 AVI。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV 转 GIF",
+      "title": "MKV 转 GIF",
+      "subtitle": "在线将 MKV 转换为 GIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV 转 MOV",
+      "title": "MKV 转 MOV",
+      "subtitle": "在线将 MKV 转换为 MOV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV 转 MP3",
+      "title": "MKV 转 MP3",
+      "subtitle": "在线将 MKV 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV 转 MP4",
+      "title": "MKV 转 MP4",
+      "subtitle": "在线将 MKV 转换为 MP4。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV 转 AVI",
+      "title": "MOV 转 AVI",
+      "subtitle": "在线将 MOV 转换为 AVI。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV 转 GIF",
+      "title": "MOV 转 GIF",
+      "subtitle": "在线将 MOV 转换为 GIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV 转 MP3",
+      "title": "MOV 转 MP3",
+      "subtitle": "在线将 MOV 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV 转 MP4",
+      "title": "MOV 转 MP4",
+      "subtitle": "在线将 MOV 转换为 MP4。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV 转 WAV",
+      "title": "MOV 转 WAV",
+      "subtitle": "在线将 MOV 转换为 WAV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 转 WAV",
+      "title": "MP3 转 WAV",
+      "subtitle": "在线将 MP3 转换为 WAV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 转 AVI",
+      "title": "MP4 转 AVI",
+      "subtitle": "在线将 MP4 转换为 AVI。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 转 GIF",
+      "title": "MP4 转 GIF",
+      "subtitle": "在线将 MP4 转换为 GIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 转 MOV",
+      "title": "MP4 转 MOV",
+      "subtitle": "在线将 MP4 转换为 MOV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 转 MP3",
+      "title": "MP4 转 MP3",
+      "subtitle": "在线将 MP4 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 转 OGG",
+      "title": "MP4 转 OGG",
+      "subtitle": "在线将 MP4 转换为 OGG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 转 WAV",
+      "title": "MP4 转 WAV",
+      "subtitle": "在线将 MP4 转换为 WAV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 转 WEBM",
+      "title": "MP4 转 WEBM",
+      "subtitle": "在线将 MP4 转换为 WEBM。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "视频静音",
+      "title": "视频静音",
+      "subtitle": "移除视频中的音频轨道",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "降噪",
+      "title": "降噪",
+      "subtitle": "使用基于 FFT 的降噪减少背景噪音",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "降噪",
+      "title": "降噪",
+      "subtitle": "AI 智能降噪去颗粒",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "音频标准化",
+      "title": "音频标准化",
+      "subtitle": "将音量均衡至广播标准水平",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "多页合印 PDF",
+      "title": "多页合印 PDF",
+      "subtitle": "在每张纸上排列多个页面",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "从图片提取文字 (OCR)",
+      "title": "从图片提取文字 (OCR)",
+      "subtitle": "AI 高精度图片文字识别",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop text to extract",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "PDF 文字识别",
+      "title": "PDF 文字识别",
+      "subtitle": "使用AI驱动的OCR从PDF文档中提取文字",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG 转 MP3",
+      "title": "OGG 转 MP3",
+      "subtitle": "在线将 OGG 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG 转 WAV",
+      "title": "OGG 转 WAV",
+      "subtitle": "在线将 OGG 转换为 WAV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "网页优化",
+      "title": "网页优化",
+      "subtitle": "通过格式转换、质量控制和实时预览优化网页图片",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "整理 PDF",
+      "title": "整理 PDF",
+      "subtitle": "按指定顺序重新排列页面",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "证件照",
+      "title": "证件照",
+      "subtitle": "自动人脸检测，生成符合各国规格的护照、签证和证件照",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop passport to crop",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "PDF 元数据",
+      "title": "PDF 元数据",
+      "subtitle": "读取和写入 PDF 文档元数据",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "PDF 页码",
+      "title": "PDF 页码",
+      "subtitle": "为每一页添加页码",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF转Excel",
+      "title": "PDF转Excel",
+      "subtitle": "Online PDF to Excel converter for tables. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop tables to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF转HTML",
+      "title": "PDF转HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF 转图片",
+      "title": "PDF 转图片",
+      "subtitle": "将 PDF 页面转换为图片",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop pages to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF 转 JPG",
+      "title": "PDF 转 JPG",
+      "subtitle": "在线将 PDF 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF 转 PNG",
+      "title": "PDF 转 PNG",
+      "subtitle": "在线将 PDF 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF转PPT",
+      "title": "PDF转PPT",
+      "subtitle": "Online PDF to PowerPoint converter for slides. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop slides to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF 转文本",
+      "title": "PDF 转文本",
+      "subtitle": "从 PDF 中提取纯文本",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF 转 TIFF",
+      "title": "PDF 转 TIFF",
+      "subtitle": "在线将 PDF 转换为 TIFF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF 转 Word",
+      "title": "PDF 转 Word",
+      "subtitle": "适合文本型 PDF；扫描页面需要 OCR",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF转XML",
+      "title": "PDF转XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "PDF/A 转换",
+      "title": "PDF/A 转换",
+      "subtitle": "转换为存档格式 PDF/A-2",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "透视畸变校正",
+      "title": "透视畸变校正",
+      "subtitle": "通过4点定位将倾斜拍摄的收据和文档展平并清晰扫描",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "將斜拍文件拖放至此進行校正",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "变调",
+      "title": "变调",
+      "subtitle": "按半音升高或降低音调，不改变速度",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "像素化",
+      "title": "像素化",
+      "subtitle": "对整张图片或指定区域应用像素化效果",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG 转 AVIF",
+      "title": "PNG 转 AVIF",
+      "subtitle": "在线将 PNG 转换为 AVIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG 转 EPS",
+      "title": "PNG 转 EPS",
+      "subtitle": "在线将 PNG 转换为 EPS。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG 转 GIF",
+      "title": "PNG 转 GIF",
+      "subtitle": "在线将 PNG 转换为 GIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG 转 JPG",
+      "title": "PNG 转 JPG",
+      "subtitle": "在线将 PNG 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG 转 PDF",
+      "title": "PNG 转 PDF",
+      "subtitle": "在线将 PNG 转换为 PDF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG 转 SVG",
+      "title": "PNG 转 SVG",
+      "subtitle": "在线将 PNG 转换为 SVG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG 转 TIFF",
+      "title": "PNG 转 TIFF",
+      "subtitle": "在线将 PNG 转换为 TIFF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG 转 WebP",
+      "title": "PNG 转 WebP",
+      "subtitle": "在线将 PNG 转换为 WebP。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint 转 PDF",
+      "title": "PowerPoint 转 PDF",
+      "subtitle": "将演示文稿转换为 PDF",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PPT转PDF",
+      "title": "PPT转PDF",
+      "subtitle": "Online PPTX to PDF converter. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "保护 PDF",
+      "title": "保护 PDF",
+      "subtitle": "添加密码保护（AES-256 加密）",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD 转 JPG",
+      "title": "PSD 转 JPG",
+      "subtitle": "在线将 PSD 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD 转 PNG",
+      "title": "PSD 转 PNG",
+      "subtitle": "在线将 PSD 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD 转 SVG",
+      "title": "PSD 转 SVG",
+      "subtitle": "在线将 PSD 转换为 SVG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "QR 码生成器",
+      "title": "QR 码生成器",
+      "subtitle": "生成自定义颜色、图案和 Logo 的 QR 码",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "红眼消除",
+      "title": "红眼消除",
+      "subtitle": "AI 智能检测和修复闪光灯导致的红眼",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "PDF 涂黑",
+      "title": "PDF 涂黑",
+      "subtitle": "永久删除指定文本（经验证的真实涂黑）",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "移除背景",
+      "title": "移除背景",
+      "subtitle": "AI 智能抠图",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "删除页面",
+      "title": "删除页面",
+      "subtitle": "从 PDF 中删除指定页面",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "修复 PDF",
+      "title": "修复 PDF",
+      "subtitle": "尝试修复损坏的 PDF",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "替换音频",
+      "title": "替换音频",
+      "subtitle": "将视频的音频轨道替换为其他文件",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "替换和反转颜色",
+      "title": "替换和反转颜色",
+      "subtitle": "替换特定颜色或反转",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "调整大小",
+      "title": "调整大小",
+      "subtitle": "按像素、百分比或社交媒体预设调整大小",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop image to resize",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "调整视频尺寸",
+      "title": "调整视频尺寸",
+      "subtitle": "将视频缩放至新分辨率或预设尺寸",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "照片修复",
+      "title": "照片修复",
+      "subtitle": "AI 修复老照片的划痕、撕裂和损伤",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "倒放音频",
+      "title": "倒放音频",
+      "subtitle": "将音频倒序播放",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "倒放视频",
+      "title": "倒放视频",
+      "subtitle": "将视频倒序播放",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "铃声制作器",
+      "title": "铃声制作器",
+      "subtitle": "从任意音频文件创建铃声片段",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "旋转和翻转",
+      "title": "旋转和翻转",
+      "subtitle": "旋转、翻转和校正图片",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop image to rotate",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "旋转 PDF",
+      "title": "旋转 PDF",
+      "subtitle": "旋转 PDF 中的页面",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "旋转视频",
+      "title": "旋转视频",
+      "subtitle": "旋转或翻转视频",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "锐化",
+      "title": "锐化",
+      "subtitle": "自适应、USM 锐化和高通锐化，含预设",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "静音移除",
+      "title": "静音移除",
+      "subtitle": "删除音频中的静音片段",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "智能裁剪",
+      "title": "智能裁剪",
+      "subtitle": "基于主体、人脸或裁切的智能裁剪",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "图片分割",
+      "title": "图片分割",
+      "subtitle": "按网格或像素大小分割图片，支持实时预览",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "拆分音频",
+      "title": "拆分音频",
+      "subtitle": "按时间、等分或静音检测拆分音频",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "拆分 CSV",
+      "title": "拆分 CSV",
+      "subtitle": "按行数将 CSV 拆分为多个小文件",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "拆分 PDF",
+      "title": "拆分 PDF",
+      "subtitle": "提取页面或拆分为多个部分",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "精灵图",
+      "title": "精灵图",
+      "subtitle": "将多张图片合并为一张精灵图网格",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "视频防抖",
+      "title": "视频防抖",
+      "subtitle": "通过双通道防抖减少画面抖动",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "拼接 / 合并",
+      "title": "拼接 / 合并",
+      "subtitle": "将图片横向、纵向或网格排列拼接",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "移除元数据",
+      "title": "移除元数据",
+      "subtitle": "移除 EXIF、GPS 和相机信息",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG 转 JPG",
+      "title": "SVG 转 JPG",
+      "subtitle": "在线将 SVG 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG 转 PNG",
+      "title": "SVG 转 PNG",
+      "subtitle": "在线将 SVG 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop SVG to render",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG 转位图",
+      "title": "SVG 转位图",
+      "subtitle": "将 SVG 转换为 PNG、JPEG、WebP、AVIF、TIFF、GIF 或 HEIF，支持自定义缩放和 DPI",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "文字叠加",
+      "title": "文字叠加",
+      "subtitle": "在图片上添加样式化文字",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF 转 JPG",
+      "title": "TIFF 转 JPG",
+      "subtitle": "在线将 TIFF 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF 转 PDF",
+      "title": "TIFF 转 PDF",
+      "subtitle": "在线将 TIFF 转换为 PDF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF 转 PNG",
+      "title": "TIFF 转 PNG",
+      "subtitle": "在线将 TIFF 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF 转 SVG",
+      "title": "TIFF 转 SVG",
+      "subtitle": "在线将 TIFF 转换为 SVG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "转换为 EPUB",
+      "title": "转换为 EPUB",
+      "subtitle": "将 Word、Markdown、HTML 或纯文本文件转换为 EPUB",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "音频转文字",
+      "title": "音频转文字",
+      "subtitle": "使用AI转录将语音转换为文字",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "PNG 透明度修复",
+      "title": "PNG 透明度修复",
+      "subtitle": "一键修复伪透明 PNG 图片",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "修剪音频",
+      "title": "修剪音频",
+      "subtitle": "从音频文件中截取片段",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "修剪视频",
+      "title": "修剪视频",
+      "subtitle": "从视频中截取片段",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "TXT转PDF",
+      "title": "TXT转PDF",
+      "subtitle": "Online TXT to PDF converter. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "解锁 PDF",
+      "title": "解锁 PDF",
+      "subtitle": "移除 PDF 的密码保护",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "图片放大",
+      "title": "图片放大",
+      "subtitle": "AI 超分辨率增强",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "图片转 SVG",
+      "title": "图片转 SVG",
+      "subtitle": "将图片转换为可缩放矢量图形",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "视频色彩",
+      "title": "视频色彩",
+      "subtitle": "调整亮度、对比度、饱和度和伽马值",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "音频标准化",
+      "title": "音频标准化",
+      "subtitle": "将视频音频音量标准化至广播标准",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "清除视频元数据",
+      "title": "清除视频元数据",
+      "subtitle": "清除视频元数据并报告发现的内容",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "视频速度",
+      "title": "视频速度",
+      "subtitle": "加速或减速视频播放",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "视频提取帧",
+      "title": "视频提取帧",
+      "subtitle": "从视频中提取帧并打包为 ZIP 图片集",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "视频转 GIF",
+      "title": "视频转 GIF",
+      "subtitle": "将视频片段转换为 GIF 动图",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop video to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "视频转 WebP",
+      "title": "视频转 WebP",
+      "subtitle": "将视频片段转换为 WebP 动图",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "暗角",
+      "title": "暗角",
+      "subtitle": "添加可调节强度和颜色的暗角效果",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "音量调节",
+      "title": "音量调节",
+      "subtitle": "按固定增益增大或减小音频音量",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "图片水印",
+      "title": "图片水印",
+      "subtitle": "叠加 Logo 作为水印",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "PDF 水印",
+      "title": "PDF 水印",
+      "subtitle": "为每一页添加文字水印",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "文字水印",
+      "title": "文字水印",
+      "subtitle": "添加文字水印覆盖层",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "视频水印",
+      "title": "视频水印",
+      "subtitle": "在视频帧上烧录文字水印",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV 转 MP3",
+      "title": "WAV 转 MP3",
+      "subtitle": "在线将 WAV 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "波形图",
+      "title": "波形图",
+      "subtitle": "生成 PNG 格式的波形可视化图像",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM 转 MOV",
+      "title": "WEBM 转 MOV",
+      "subtitle": "在线将 WEBM 转换为 MOV。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM 转 MP3",
+      "title": "WEBM 转 MP3",
+      "subtitle": "在线将 WEBM 转换为 MP3。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM 转 MP4",
+      "title": "WEBM 转 MP4",
+      "subtitle": "在线将 WEBM 转换为 MP4。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP 转 AVIF",
+      "title": "WebP 转 AVIF",
+      "subtitle": "在线将 WebP 转换为 AVIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP 转 GIF",
+      "title": "WebP 转 GIF",
+      "subtitle": "在线将 WebP 转换为 GIF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP 转 JPG",
+      "title": "WebP 转 JPG",
+      "subtitle": "在线将 WebP 转换为 JPG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP 转 PDF",
+      "title": "WebP 转 PDF",
+      "subtitle": "在线将 WebP 转换为 PDF。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP 转 PNG",
+      "title": "WebP 转 PNG",
+      "subtitle": "在线将 WebP 转换为 PNG。快速、免费、私密。",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word 转 PDF",
+      "title": "Word 转 PDF",
+      "subtitle": "将 Word 文档转换为 PDF",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML 转 CSV",
+      "title": "XML 转 CSV",
+      "subtitle": "将 XML 中的重复元素提取为 CSV 表格",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "在 YAML 和 JSON 之间双向转换",
+      "badge": "免安装 · 约1小时自动删除",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "网页端引擎 · 免安装使用",
+      "differentiatorsHeadline": "为什么 SnapCut 让浏览器处理更高效"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}

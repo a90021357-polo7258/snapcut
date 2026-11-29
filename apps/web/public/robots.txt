@@ -1,0 +1,14 @@
+# SnapCut (스냅컷) robots.txt
+# 구글봇 및 모든 검색엔진 100% 크롤링 허용
+
+User-agent: *
+Allow: /
+
+# 서버 내부 및 관리자 경로 차단
+Disallow: /api/
+Disallow: /admin/
+Disallow: /settings/
+
+# 정적 사이트맵 색인 연결
+Sitemap: https://snapcut.io/sitemap_index.xml
+

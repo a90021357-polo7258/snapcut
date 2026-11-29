@@ -1,0 +1,4369 @@
+{
+  "locale": "nl",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "Studio-suites",
+    "onDeviceSecurity": "HTTPS-beveiliging",
+    "about": "Over SNAP CUT",
+    "pricing": "Prijzen",
+    "getPro": "Start met PRO",
+    "privacy": "Privacybeleid",
+    "terms": "Servicevoorwaarden",
+    "cookies": "Cookiebeleid"
+  },
+  "sidebar": {
+    "categories": "Toolcategorieën",
+    "toolsCount": "{count} Tools",
+    "catAll": "Alle tools",
+    "catAllSub": "All Hub",
+    "catImage": "Afbeelding",
+    "catImageSub": "AI Image",
+    "catPdf": "PDF-document",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "Video",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "Audio",
+    "catAudioSub": "High Audio",
+    "catFiles": "Bestanden/Archieven",
+    "catFilesSub": "File System",
+    "studioSuites": "Studio-suites",
+    "pipeline": "Pipeline-automatisering",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "Canvas fotobewerker",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "Browser-bestandskluis",
+    "vaultSub": "Local Vault",
+    "community": "Makershub",
+    "communitySub": "C2C Pipeline",
+    "favorites": "Mijn favorieten",
+    "pinnedCount": "{count} tools opgeslagen",
+    "folderVault": "Aangepaste mapkluis",
+    "privacyTitle": "HTTPS · Auto-verwijdering (~1u)",
+    "privacyDesc": "Files are processed on our server and automatically deleted after about 1 hour."
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Online Media Converter & AI Background Remover",
+    "description": "Use 254+ online media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Online Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "HTTPS-overdracht · Auto-verwijdering (~1u)",
+    "secCardDesc": "Bestanden worden via HTTPS verwerkt en na ongeveer 1 uur automatisch verwijderd.",
+    "secArchTitle": "Webverwerkingsarchitectuur",
+    "secArchDesc": "Verwerkt via HTTPS · automatisch verwijderd na ca. 1 uur",
+    "secWasmTitle": "Geoptimaliseerde webverwerking",
+    "secWasmDesc": "Snelle browserverwerking met directe voorvertoning zonder installatie",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "On-premise opties op aanvraag beschikbaar",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Processing Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "PRO-pas opties",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "29 PDF tools for converting, merging and editing — right in your web browser.",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Web Tool",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "Web Processing Architecture",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "Enkele taken zijn beschikbaar binnen het dagelijkse gratis quotum, of kies een pas voor batchverwerking van meerdere bestanden.",
+    "monthly": "Monthly",
+    "yearly": "Jaarlijks (Binnenkort)",
+    "discountBadge": "Binnenkort",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "Eenmalige 24-uurspas zonder daglimiet, met batchverwerking en directe download",
+        "features": [
+          "Dagelijkse gebruikslimiet 24 uur lang opgeheven",
+          "Batchverwerking van meerdere bestanden & ZIP-download",
+          "Direct downloaden zonder advertentiewachttijd",
+          "Geen account nodig · Geen automatische verlenging",
+          "Eenmalige betaling ₩990 (incl. btw)"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "30-dagenpas voor regelmatige workflows en batchverwerking",
+        "features": [
+          "Dagelijkse gebruikslimiet opgeheven",
+          "Batchverwerking van meerdere bestanden & ZIP-download",
+          "Direct downloaden zonder advertentiewachttijd",
+          "Toegang tot afbeeldings-, PDF-, video- en audiotools"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "Voor teams en workflows met veel media- en documentbestanden",
+        "features": [
+          "Dagelijkse gebruikslimiet opgeheven",
+          "Batchconversie van meerdere bestanden & ZIP-download",
+          "Direct downloaden zonder advertentiewachttijd",
+          "Toegang tot afbeeldings-, PDF-, video- en audiopipelines"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "Workflow-advies op maat voor teams en organisaties",
+        "features": [
+          "Batchverwerking van meerdere bestanden en pipelinetools",
+          "Advies bij het instellen van teamworkflows en presets",
+          "Afstemming van gebruiksomvang en voorwaarden",
+          "Aanvraag via de contactpagina (/contact)"
+        ]
+      }
+    },
+    "securityFooter": "Toss Payments Veilig betalen"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "Privacy-First Hybrid Security",
+      "headlinePrefix": "Versnel terugkerende taken met de",
+      "headlineHighlight": "PRO-pas",
+      "headlineSuffix": "voor batchverwerking",
+      "subtext": "Gedurende de looptijd van de pas vervalt de daglimiet en kunt u meerdere bestanden tegelijk verwerken en direct downloaden.",
+      "benefits": [
+        {
+          "title": "Batchverwerking & ZIP-download",
+          "desc": "Verwerk meerdere bestanden tegelijk en download ze als ZIP"
+        },
+        {
+          "title": "Direct downloaden zonder wachttijd",
+          "desc": "Sla resultaatbestanden meteen na voltooiing op"
+        },
+        {
+          "title": "Dagelijkse limiet opgeheven",
+          "desc": "Werk zonder dagelijks maximum zolang uw pas actief is"
+        },
+        {
+          "title": "Afbeelding, PDF, audio & video",
+          "desc": "Ondersteuning voor formaatconversie en meervoudige pipelines"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "PRO 30-dagenpas",
+      "monthly": "Monthly",
+      "yearly": "Jaarlijks (Binnenkort)",
+      "save35": "Binnenkort",
+      "perMonth": "/30 dagen",
+      "yearlyNote": "Jaarabonnement komt binnenkort · Momenteel is alleen de 30-dagenpas beschikbaar",
+      "monthlyNote": "30-dagenpas · Geen automatische verlenging · Incl. btw",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "1-dagspas ₩990",
+      "stripeOneClick": "Toss betalen",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "Volledige terugbetaling binnen 7 dagen indien ongebruikt. Niet restitueerbaar na eerste verwerking."
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "SNAP CUT Pas zonder account",
+      "localBadge": "Web Workspace",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "Heft de dagelijkse limiet op en maakt direct downloaden zonder advertentiewachttijd mogelijk zolang de pas actief is.",
+      "emailLabel": "E-mail voor bon",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com (Optioneel · bon)",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "Internationale betaling (Binnenkort)",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[Dev] Open Toss-testbetaling"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "Dagelijkse reset om 00:00 KST: 10 voor gasten, 25 voor leden.",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24u",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "₩990 1-dagspas",
+      "midnightNote": "Dagelijkse reset om 00:00 KST: 10 voor gasten, 25 voor leden.",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "Web Processing Architecture",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Your sensitive documents are never stored on servers and are processed safely in your browser.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Stored in Browser IndexedDB Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Automated Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Automated Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "All-in-One Online Media Suite",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Complete Guide — 254+ Online Media Tools",
+      "badge": "SNAP CUT Web Processing Guide",
+      "h1": "254+ Ultra-Fast Media Tools with no permanent server storage",
+      "lead": "From AI background removal and 4K upscaling to video trimming, audio denoising, and PDF security — every task runs locally inside your browser.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or choose a pass for batch processing."
+        },
+        {
+          "title": "Fast Web Processing Engine",
+          "desc": "Uses optimized server and browser engines depending on each tool's processing path."
+        },
+        {
+          "title": "1-Click Tool Chaining",
+          "desc": "Chain cutout → resize → watermark → WebP compression into automated web recipes."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works smoothly on desktop and mobile Safari/Chrome without installing any software."
+        }
+      ],
+      "matrixTitle": "Traditional Tools vs. SNAP CUT Web Suite",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT Web Suite",
+      "matrixRows": [
+        [
+          "Data Transfer",
+          "Mandatory upload to external servers",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Transfer & Retention Policy",
+          "Stored on cloud disks / AI training risk",
+          "Processed in memory and immediately unlinked"
+        ],
+        [
+          "Quality & Resolution",
+          "Free tier capped at 500px downscale",
+          "Preserves aspect ratio and chosen format options"
+        ],
+        [
+          "Wait Time",
+          "10-20s queue + upload/download latency",
+          "HTTPS server & browser hybrid processing"
+        ],
+        [
+          "Commercial Use & Cost",
+          "Monthly subscriptions or credit limits",
+          "Daily free quota (optional pass available)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Are all 254+ tools free for commercial use?",
+          "a": "Single tasks are available within the daily free quota, and optional passes remove daily count limits."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the free tier downscale image or video quality?",
+          "a": "Results are exported according to your selected format and quality options."
+        },
+        {
+          "q": "Are there daily usage or file size caps?",
+          "a": "Free usage includes a daily quota; active passes remove the daily count limit."
+        },
+        {
+          "q": "Does it work on mobile browsers like iPhone Safari or Android Chrome?",
+          "a": "Yes, all editors and converters are responsive for touch screens with no app install."
+        },
+        {
+          "q": "Can I chain multiple tools in one workflow?",
+          "a": "Yes, use the Automation Builder (/automate) to chain steps and run them together."
+        },
+        {
+          "q": "Can I remove paper backgrounds from stamps or handwritten signatures?",
+          "a": "Yes, snap a photo of a stamp or signature and export a crisp transparent PNG for PDFs."
+        },
+        {
+          "q": "How do I quickly find a specific tool among 254+ utilities?",
+          "a": "Type any keyword (cutout, compress, PDF, GIF) in the top fuzzy search bar to jump instantly."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Browser IndexedDB Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Member Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Credits & Pass Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web batch mode",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Member Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "Webgebaseerde engine · zonder install",
+    "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools",
+    "badgeLabel": "Geen installatie · 0 serveruploads",
+    "ctaDefault": "Direct uitvoeren in browser",
+    "beforeBadge": "VOOR",
+    "afterBadge": "NA",
+    "beforeLabel": "Origineel bestand",
+    "afterLabel": "Geoptimaliseerd resultaat",
+    "metricTag": "HTTPS · Auto-verwijdering (~1u)",
+    "colLegacy": "Standaard Cloudtools",
+    "colSnapcut": "SnapCut Lokaal",
+    "pipelineEyebrow": "WEBARCHITECTUUR",
+    "pipelineTitle": "5-staps webverwerkingspijplijn",
+    "faqEyebrow": "VEELGESTELDE VRAGEN",
+    "faqTitle": "{toolName} — Veelgestelde vragen"
+  },
+  "categories": {
+    "essentials": "Basistools",
+    "adjustments": "Aanpassingen",
+    "enhance": "Verbeteren & AI",
+    "watermark": "Watermerk & Overlay",
+    "layout": "Lay-out & Compositie",
+    "utilities": "Hulptools",
+    "optimization": "Optimalisatie",
+    "format": "Formaat & Conversie",
+    "video-edit": "Video",
+    "video-convert": "Converteren",
+    "video-effects": "Effecten & samenstellen",
+    "video-subtitles": "Ondertitels",
+    "video-metadata": "Metadata",
+    "audio-edit": "Bewerken",
+    "audio-convert": "Converteren",
+    "audio-effects": "Effecten & samenstellen",
+    "audio-metadata": "Metadata",
+    "pdf-organize": "Organiseren",
+    "pdf-edit": "Bewerken & annoteren",
+    "pdf-security": "Beveiliging",
+    "pdf-optimize": "Optimaliseren",
+    "doc-convert": "Converteren",
+    "data": "Bestanden",
+    "archives": "Archieven"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC naar FLAC",
+      "title": "AAC naar FLAC",
+      "subtitle": "Zet AAC online om naar FLAC. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC naar MP3",
+      "title": "AAC naar MP3",
+      "subtitle": "Zet AAC online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC naar WAV",
+      "title": "AAC naar WAV",
+      "subtitle": "Zet AAC online om naar WAV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "Kleuren aanpassen",
+      "title": "Kleuren aanpassen",
+      "subtitle": "Helderheid, contrast, belichting, verzadiging, temperatuur, scherpte en effecten",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "AI-canvas uitbreiden",
+      "title": "AI-canvas uitbreiden",
+      "subtitle": "Canvas uitbreiden met AI-aangedreven opvulling",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "Beeldverhouding opvullen",
+      "title": "Beeldverhouding opvullen",
+      "subtitle": "Voeg effen kleurbalken toe voor een gewenste beeldverhouding",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "Audiokanalen",
+      "title": "Audiokanalen",
+      "subtitle": "Converteer tussen mono en stereo of wissel linker- en rechterkanaal",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "Audiometadata",
+      "title": "Audiometadata",
+      "subtitle": "Bekijk, bewerk of verwijder audiotags (ID3)",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "Audiosnelheid",
+      "title": "Audiosnelheid",
+      "subtitle": "Versnel of vertraag het afspelen van audio",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "Automatische ondertiteling",
+      "title": "Automatische ondertiteling",
+      "subtitle": "Ondertitelingsbestanden genereren uit video-audiotracks",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI naar GIF",
+      "title": "AVI naar GIF",
+      "subtitle": "Zet AVI online om naar GIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI naar MKV",
+      "title": "AVI naar MKV",
+      "subtitle": "Zet AVI online om naar MKV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI naar MOV",
+      "title": "AVI naar MOV",
+      "subtitle": "Zet AVI online om naar MOV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI naar MP3",
+      "title": "AVI naar MP3",
+      "subtitle": "Zet AVI online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI naar MP4",
+      "title": "AVI naar MP4",
+      "subtitle": "Zet AVI online om naar MP4. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "Achtergrond vervangen",
+      "title": "Achtergrond vervangen",
+      "subtitle": "Afbeeldingsachtergrond vervangen door een effen kleur",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "Barcodegenerator",
+      "title": "Barcodegenerator",
+      "subtitle": "Genereer barcodes in Code 128, EAN-13, UPC-A, Code 39, ITF-14 en Data Matrix",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "Barcodelezer",
+      "title": "Barcodelezer",
+      "subtitle": "Afbeeldingen scannen op QR-codes, barcodes en 2D-codes",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "Screenshot verfraaien",
+      "title": "Screenshot verfraaien",
+      "subtitle": "Achtergrondverlopen, apparaatframes, schaduwen en social media-formaten voor screenshots",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "Achtergrond vervagen",
+      "title": "Achtergrond vervagen",
+      "subtitle": "Achtergrond vervagen terwijl het onderwerp scherp blijft",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "Gezichten / PII vervagen",
+      "title": "Gezichten / PII vervagen",
+      "subtitle": "Gezichten en gevoelige info automatisch detecteren en vervagen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "Wazige opvulling",
+      "title": "Wazige opvulling",
+      "subtitle": "Vul balken op met een onscherpe kopie van de video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "Boekje-PDF",
+      "title": "Boekje-PDF",
+      "subtitle": "Rangschik pagina's voor het vouwen tot een boekje",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "Rand & Kader",
+      "title": "Rand & Kader",
+      "subtitle": "Randen, opvulling, afgeronde hoeken en schaduwen toevoegen met eenklik-presets",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop border to add",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "Bulk hernoemen",
+      "title": "Bulk hernoemen",
+      "subtitle": "Meerdere bestanden hernoemen met patronen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "Ondertitels inbranden",
+      "title": "Ondertitels inbranden",
+      "subtitle": "Brand ondertitels permanent in op videoframes",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "FPS wijzigen",
+      "title": "FPS wijzigen",
+      "subtitle": "Wijzig de framesnelheid van een video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "Grafiekmaker",
+      "title": "Grafiekmaker",
+      "subtitle": "Maak staaf-, lijn- of cirkeldiagrammen van CSV- of JSON-gegevens",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "Cirkel bijsnijden",
+      "title": "Cirkel bijsnijden",
+      "subtitle": "Snijd afbeelding bij tot een gecentreerde cirkel met transparante hoeken",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "Collage / Raster",
+      "title": "Collage / Raster",
+      "subtitle": "Afbeeldingen samenvoegen in rastercollages met 25+ templates",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop collage to create",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "Kleurenblindheid-simulatie",
+      "title": "Kleurenblindheid-simulatie",
+      "subtitle": "Simuleer hoe afbeeldingen eruitzien bij verschillende vormen van kleurenblindheid",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "Kleurenpalet",
+      "title": "Kleurenpalet",
+      "subtitle": "Dominante kleuren uit afbeelding halen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "AI-inkleuren",
+      "title": "AI-inkleuren",
+      "subtitle": "Zwart-witfoto's omzetten naar kleur met AI-deep-learning-modellen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "Beeldvergelijking",
+      "title": "Beeldvergelijking",
+      "subtitle": "Twee afbeeldingen naast elkaar vergelijken",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop images to compare",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "Compare PDF Documents",
+      "title": "Compare PDF Documents",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "Beeldcompositie",
+      "title": "Beeldcompositie",
+      "subtitle": "Afbeeldingen stapelen met positie en dekking",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "Comprimeren",
+      "title": "Comprimeren",
+      "subtitle": "Bestandsgrootte verkleinen op kwaliteit of doelgrootte",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop images to compress",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF comprimeren",
+      "title": "PDF comprimeren",
+      "subtitle": "Verklein de bestandsgrootte van PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "Video comprimeren",
+      "title": "Video comprimeren",
+      "subtitle": "Verklein de bestandsgrootte van video's met kwaliteitsregeling",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "Inhoudsbewust schalen",
+      "title": "Inhoudsbewust schalen",
+      "subtitle": "Afbeeldingen intelligent schalen met behoud van belangrijke inhoud",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "Converteren",
+      "title": "Converteren",
+      "subtitle": "Tussen afbeeldingsformaten converteren",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "Audio converteren",
+      "title": "Audio converteren",
+      "subtitle": "Converteer audio tussen MP3, WAV, OGG en meer",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "Document converteren",
+      "title": "Document converteren",
+      "subtitle": "Converteer tussen Word, OpenDocument, RTF en platte-tekstformaten",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "Presentatie converteren",
+      "title": "Presentatie converteren",
+      "subtitle": "Converteer tussen PowerPoint- en OpenDocument-presentatieformaten",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "Spreadsheet converteren",
+      "title": "Spreadsheet converteren",
+      "subtitle": "Converteer tussen Excel, OpenDocument en CSV. Werkmappen met meerdere bladen exporteren het eerste blad naar CSV.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "Video converteren",
+      "title": "Video converteren",
+      "subtitle": "Converteer video's tussen MP4, MOV en WebM",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "ZIP maken",
+      "title": "ZIP maken",
+      "subtitle": "Bundel meerdere bestanden in een enkel ZIP-archief",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "Bijsnijden",
+      "title": "Bijsnijden",
+      "subtitle": "Vrij bijsnijden, beeldverhouding-presets, vormsnit",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop image to crop",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF bijsnijden",
+      "title": "PDF bijsnijden",
+      "subtitle": "Snijd alle pagina's bij met een uniforme marge",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "Video bijsnijden",
+      "title": "Video bijsnijden",
+      "subtitle": "Snijd een gebied uit een video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV naar Excel",
+      "title": "CSV naar Excel",
+      "subtitle": "Converteer tussen CSV en Excel (XLSX), beide richtingen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV naar JSON",
+      "title": "CSV naar JSON",
+      "subtitle": "Converteer tussen CSV en JSON, beide richtingen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "Duotoon",
+      "title": "Duotoon",
+      "subtitle": "Pas een tweekleurig duotoon-effect toe met eigen schaduw- en lichtkleur",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "Metadata bewerken",
+      "title": "Metadata bewerken",
+      "subtitle": "EXIF, IPTC, XMP, GPS, trefwoorden en datums bewerken",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "Ondertitels insluiten",
+      "title": "Ondertitels insluiten",
+      "subtitle": "Voeg een ondertitelspoor toe aan de videocontainer",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "Gezichtsverbetering",
+      "title": "Gezichtsverbetering",
+      "subtitle": "Gezichten herstellen en verbeteren met AI",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS naar JPG",
+      "title": "EPS naar JPG",
+      "subtitle": "Zet EPS online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS naar PDF",
+      "title": "EPS naar PDF",
+      "subtitle": "Zet EPS online om naar PDF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS naar PNG",
+      "title": "EPS naar PNG",
+      "subtitle": "Zet EPS online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS naar SVG",
+      "title": "EPS naar SVG",
+      "subtitle": "Zet EPS online om naar SVG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "EPUB converteren",
+      "title": "EPUB converteren",
+      "subtitle": "Converteer een EPUB naar PDF, DOCX, HTML of Markdown. Externe bronnen in het boek worden niet opgehaald.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "Object verwijderen",
+      "title": "Object verwijderen",
+      "subtitle": "Ongewenste objecten verwijderen met AI",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel naar CSV",
+      "title": "Excel naar CSV",
+      "subtitle": "Zet Excel online om naar CSV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel naar PDF",
+      "title": "Excel naar PDF",
+      "subtitle": "Converteer spreadsheets naar PDF. Brede bladen kunnen over meerdere pagina's worden verdeeld.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "Audio extraheren",
+      "title": "Audio extraheren",
+      "subtitle": "Haal het audiospoor uit een video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "Pagina's extraheren",
+      "title": "Pagina's extraheren",
+      "subtitle": "Extraheer geselecteerde pagina's naar een nieuwe PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "Ondertitels extraheren",
+      "title": "Ondertitels extraheren",
+      "subtitle": "Haal het ondertitelspoor uit een video als SRT-bestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "ZIP uitpakken",
+      "title": "ZIP uitpakken",
+      "subtitle": "Pak bestanden veilig uit een ZIP-archief met bescherming tegen zipbommen. Archieven met een enkel bestand geven het bestand direct terug.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "Audio faden",
+      "title": "Audio faden",
+      "subtitle": "Voeg fade-in- en fade-out-effecten toe aan audio",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "Favicon-generator",
+      "title": "Favicon-generator",
+      "subtitle": "Alle favicon- en app-pictogramformaten genereren",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "Duplicaten vinden",
+      "title": "Duplicaten vinden",
+      "subtitle": "Dubbele en bijna-identieke afbeeldingen detecteren",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC naar MP3",
+      "title": "FLAC naar MP3",
+      "subtitle": "Zet FLAC online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "PDF afvlakken",
+      "title": "PDF afvlakken",
+      "subtitle": "Verwerk formulieren en annotaties in de pagina-inhoud",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF naar JPG",
+      "title": "GIF naar JPG",
+      "subtitle": "Zet GIF online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF naar MOV",
+      "title": "GIF naar MOV",
+      "subtitle": "Zet GIF online om naar MOV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF naar MP4",
+      "title": "GIF naar MP4",
+      "subtitle": "Zet GIF online om naar MP4. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF naar PDF",
+      "title": "GIF naar PDF",
+      "subtitle": "Zet GIF online om naar PDF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF naar PNG",
+      "title": "GIF naar PNG",
+      "subtitle": "Zet GIF online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF naar video",
+      "title": "GIF naar video",
+      "subtitle": "Converteer een geanimeerde GIF naar een MP4- of WebM-video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF naar WEBM",
+      "title": "GIF naar WEBM",
+      "subtitle": "Zet GIF online om naar WEBM. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "GIF-tools",
+      "title": "GIF-tools",
+      "subtitle": "Geanimeerde GIFs schalen, optimaliseren, snelheid wijzigen, omkeren, frames extraheren en draaien",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "GIF/WebP-converter",
+      "title": "GIF/WebP-converter",
+      "subtitle": "Converteer geanimeerde GIF naar WebP en omgekeerd, met behoud van alle frames",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF grijswaarden",
+      "title": "PDF grijswaarden",
+      "subtitle": "Converteer alle kleuren naar grijswaarden",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC naar AVIF",
+      "title": "HEIC naar AVIF",
+      "subtitle": "Zet HEIC online om naar AVIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC naar JPG",
+      "title": "HEIC naar JPG",
+      "subtitle": "Zet HEIC online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC naar PDF",
+      "title": "HEIC naar PDF",
+      "subtitle": "Zet HEIC online om naar PDF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC naar PNG",
+      "title": "HEIC naar PNG",
+      "subtitle": "Zet HEIC online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "Histogram",
+      "title": "Histogram",
+      "subtitle": "Genereer een RGB-histogramgrafiek van een afbeelding",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML naar afbeelding",
+      "title": "HTML naar afbeelding",
+      "subtitle": "Leg webpagina's vast als afbeeldingen van hoge kwaliteit",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML naar PDF",
+      "title": "HTML naar PDF",
+      "subtitle": "Converteer een HTML-bestand naar PDF. Externe bronnen zijn uitgeschakeld voor privacy.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "Beeldverbetering",
+      "title": "Beeldverbetering",
+      "subtitle": "Eenkliksverbetering met slimme belichting, contrast, kleur en scherpte-correctie",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "Afbeelding opvullen",
+      "title": "Afbeelding opvullen",
+      "subtitle": "Vul een afbeelding op tot een gewenste beeldverhouding met een effen achtergrondkleur",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "Afbeelding naar Base64",
+      "title": "Afbeelding naar Base64",
+      "subtitle": "Afbeeldingen converteren naar Base64-strings voor gebruik in HTML, CSS en meer",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop image to encode",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "Afbeelding naar PDF",
+      "title": "Afbeelding naar PDF",
+      "subtitle": "Afbeeldingen samenvoegen tot een PDF-document",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop images to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "Afbeeldingen naar video",
+      "title": "Afbeeldingen naar video",
+      "subtitle": "Zet een set afbeeldingen om in een diavoorstellingvideo",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "Beeldinformatie",
+      "title": "Beeldinformatie",
+      "subtitle": "Alle metadata en beeldeigenschappen bekijken",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG naar AVIF",
+      "title": "JPG naar AVIF",
+      "subtitle": "Zet JPG online om naar AVIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG naar EPS",
+      "title": "JPG naar EPS",
+      "subtitle": "Zet JPG online om naar EPS. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG naar GIF",
+      "title": "JPG naar GIF",
+      "subtitle": "Zet JPG online om naar GIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG naar PDF",
+      "title": "JPG naar PDF",
+      "subtitle": "Zet JPG online om naar PDF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG naar PNG",
+      "title": "JPG naar PNG",
+      "subtitle": "Zet JPG online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG naar SVG",
+      "title": "JPG naar SVG",
+      "subtitle": "Zet JPG online om naar SVG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG naar TIFF",
+      "title": "JPG naar TIFF",
+      "subtitle": "Zet JPG online om naar TIFF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG naar WebP",
+      "title": "JPG naar WebP",
+      "subtitle": "Zet JPG online om naar WebP. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON naar XML",
+      "title": "JSON naar XML",
+      "subtitle": "Converteer tussen JSON en XML, beide richtingen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF weboptimaliseren",
+      "title": "PDF weboptimaliseren",
+      "subtitle": "Lineariseer een PDF voor snel bekijken op het web",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "Loop Video",
+      "title": "Loop Video",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "LQIP-plaatshouder",
+      "title": "LQIP-plaatshouder",
+      "subtitle": "Genereer een kleine plaatshouder met lage kwaliteit en base64 data-URI",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A naar MP3",
+      "title": "M4A naar MP3",
+      "subtitle": "Zet M4A online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A naar WAV",
+      "title": "M4A naar WAV",
+      "subtitle": "Zet M4A online om naar WAV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown naar Word",
+      "title": "Markdown naar Word",
+      "subtitle": "Converteer een Markdown-bestand naar een Word-document (DOCX)",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown naar HTML",
+      "title": "Markdown naar HTML",
+      "subtitle": "Converteer een Markdown-bestand naar een zelfstandige HTML-pagina. Externe afbeeldingen in de bron blijven ongewijzigd in de uitvoer.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop MD to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown naar PDF",
+      "title": "Markdown naar PDF",
+      "subtitle": "Converteer een Markdown-bestand naar een opgemaakte PDF. Externe bronnen zijn uitgeschakeld voor privacy.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "Meme-generator",
+      "title": "Meme-generator",
+      "subtitle": "Maak memes met populaire templates of je eigen afbeeldingen. Klassieke Impact-stijl tekst met aanpasbare lettertypen, kleuren en positionering.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop meme to create",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "Audio samenvoegen",
+      "title": "Audio samenvoegen",
+      "subtitle": "Combineer meerdere audiobestanden tot een bestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "CSV's samenvoegen",
+      "title": "CSV's samenvoegen",
+      "subtitle": "Combineer meerdere CSV- of TSV-bestanden met overeenkomende kolommen tot een bestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "PDF's samenvoegen",
+      "title": "PDF's samenvoegen",
+      "subtitle": "Combineer meerdere PDF's tot een bestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "Video's samenvoegen",
+      "title": "Video's samenvoegen",
+      "subtitle": "Voeg meerdere videoclips samen tot een bestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV naar AVI",
+      "title": "MKV naar AVI",
+      "subtitle": "Zet MKV online om naar AVI. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV naar GIF",
+      "title": "MKV naar GIF",
+      "subtitle": "Zet MKV online om naar GIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV naar MOV",
+      "title": "MKV naar MOV",
+      "subtitle": "Zet MKV online om naar MOV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV naar MP3",
+      "title": "MKV naar MP3",
+      "subtitle": "Zet MKV online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV naar MP4",
+      "title": "MKV naar MP4",
+      "subtitle": "Zet MKV online om naar MP4. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV naar AVI",
+      "title": "MOV naar AVI",
+      "subtitle": "Zet MOV online om naar AVI. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV naar GIF",
+      "title": "MOV naar GIF",
+      "subtitle": "Zet MOV online om naar GIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV naar MP3",
+      "title": "MOV naar MP3",
+      "subtitle": "Zet MOV online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV naar MP4",
+      "title": "MOV naar MP4",
+      "subtitle": "Zet MOV online om naar MP4. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV naar WAV",
+      "title": "MOV naar WAV",
+      "subtitle": "Zet MOV online om naar WAV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 naar WAV",
+      "title": "MP3 naar WAV",
+      "subtitle": "Zet MP3 online om naar WAV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 naar AVI",
+      "title": "MP4 naar AVI",
+      "subtitle": "Zet MP4 online om naar AVI. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 naar GIF",
+      "title": "MP4 naar GIF",
+      "subtitle": "Zet MP4 online om naar GIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 naar MOV",
+      "title": "MP4 naar MOV",
+      "subtitle": "Zet MP4 online om naar MOV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 naar MP3",
+      "title": "MP4 naar MP3",
+      "subtitle": "Zet MP4 online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 naar OGG",
+      "title": "MP4 naar OGG",
+      "subtitle": "Zet MP4 online om naar OGG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 naar WAV",
+      "title": "MP4 naar WAV",
+      "subtitle": "Zet MP4 online om naar WAV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 naar WEBM",
+      "title": "MP4 naar WEBM",
+      "subtitle": "Zet MP4 online om naar WEBM. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "Video dempen",
+      "title": "Video dempen",
+      "subtitle": "Verwijder het audiospoor uit een video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "Ruisonderdrukking",
+      "title": "Ruisonderdrukking",
+      "subtitle": "Verminder achtergrondgeluid met FFT-gebaseerde ruisonderdrukking",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "Ruisverwijdering",
+      "title": "Ruisverwijdering",
+      "subtitle": "AI-aangedreven ruis- en korrelverwijdering",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "Audio normaliseren",
+      "title": "Audio normaliseren",
+      "subtitle": "Egaliseer de luidheid naar uitzendstandaardniveaus",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "N-up PDF",
+      "title": "N-up PDF",
+      "subtitle": "Plaats meerdere pagina's per vel",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "Tekst uit afbeelding halen (OCR)",
+      "title": "Tekst uit afbeelding halen (OCR)",
+      "subtitle": "Tekst uit afbeeldingen halen met AI-nauwkeurigheid",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop text to extract",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "PDF OCR",
+      "title": "PDF OCR",
+      "subtitle": "Tekst uit PDF-documenten extraheren met AI-gestuurde OCR",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG naar MP3",
+      "title": "OGG naar MP3",
+      "subtitle": "Zet OGG online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG naar WAV",
+      "title": "OGG naar WAV",
+      "subtitle": "Zet OGG online om naar WAV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "Optimaliseren voor web",
+      "title": "Optimaliseren voor web",
+      "subtitle": "Afbeeldingen optimaliseren voor web met formaatconversie, kwaliteitsregeling en live preview",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "PDF organiseren",
+      "title": "PDF organiseren",
+      "subtitle": "Herorden pagina's met een expliciete paginavolgorde",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "Pasfoto",
+      "title": "Pasfoto",
+      "subtitle": "Officieel geldige pas-, visum- en ID-foto's maken met automatische gezichtsdetectie",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop passport to crop",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "PDF-metadata",
+      "title": "PDF-metadata",
+      "subtitle": "Lees en schrijf PDF-documentmetadata",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "PDF-paginanummers",
+      "title": "PDF-paginanummers",
+      "subtitle": "Voeg paginanummers toe aan elke pagina",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF to Excel",
+      "title": "PDF to Excel",
+      "subtitle": "Online PDF to Excel converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop tables to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF to HTML",
+      "title": "PDF to HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF naar afbeelding",
+      "title": "PDF naar afbeelding",
+      "subtitle": "PDF-pagina's converteren naar afbeeldingen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop pages to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF naar JPG",
+      "title": "PDF naar JPG",
+      "subtitle": "Zet PDF online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF naar PNG",
+      "title": "PDF naar PNG",
+      "subtitle": "Zet PDF online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF to PowerPoint",
+      "title": "PDF to PowerPoint",
+      "subtitle": "Online PDF to PPT converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop slides to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF naar tekst",
+      "title": "PDF naar tekst",
+      "subtitle": "Extraheer platte tekst uit een PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF naar TIFF",
+      "title": "PDF naar TIFF",
+      "subtitle": "Zet PDF online om naar TIFF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF naar Word",
+      "title": "PDF naar Word",
+      "subtitle": "Ideaal voor tekst-PDF's; gescande pagina's vereisen OCR",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF to XML",
+      "title": "PDF to XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "PDF/A converteren",
+      "title": "PDF/A converteren",
+      "subtitle": "Converteer naar archiveringsformaat PDF/A-2",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "Perspectiefcorrectie",
+      "title": "Perspectiefcorrectie",
+      "subtitle": "Maak scheve foto's van bonnen en documenten recht met 4-puntscorrectie",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Sleep scheef document hierheen",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "Toonhoogte verschuiven",
+      "title": "Toonhoogte verschuiven",
+      "subtitle": "Verhoog of verlaag de toonhoogte in halve tonen zonder de snelheid te wijzigen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "Pixeleren",
+      "title": "Pixeleren",
+      "subtitle": "Pas een pixeleffect toe op de volledige afbeelding of een specifiek gebied",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG naar AVIF",
+      "title": "PNG naar AVIF",
+      "subtitle": "Zet PNG online om naar AVIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG naar EPS",
+      "title": "PNG naar EPS",
+      "subtitle": "Zet PNG online om naar EPS. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG naar GIF",
+      "title": "PNG naar GIF",
+      "subtitle": "Zet PNG online om naar GIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG naar JPG",
+      "title": "PNG naar JPG",
+      "subtitle": "Zet PNG online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG naar PDF",
+      "title": "PNG naar PDF",
+      "subtitle": "Zet PNG online om naar PDF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG naar SVG",
+      "title": "PNG naar SVG",
+      "subtitle": "Zet PNG online om naar SVG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG naar TIFF",
+      "title": "PNG naar TIFF",
+      "subtitle": "Zet PNG online om naar TIFF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG naar WebP",
+      "title": "PNG naar WebP",
+      "subtitle": "Zet PNG online om naar WebP. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint naar PDF",
+      "title": "PowerPoint naar PDF",
+      "subtitle": "Converteer presentaties naar PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Online PPTX to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "PDF beveiligen",
+      "title": "PDF beveiligen",
+      "subtitle": "Voeg wachtwoordbeveiliging toe (AES-256-encryptie)",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD naar JPG",
+      "title": "PSD naar JPG",
+      "subtitle": "Zet PSD online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD naar PNG",
+      "title": "PSD naar PNG",
+      "subtitle": "Zet PSD online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD naar SVG",
+      "title": "PSD naar SVG",
+      "subtitle": "Zet PSD online om naar SVG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "QR-code generator",
+      "title": "QR-code generator",
+      "subtitle": "QR-codes maken met aangepaste kleuren, patronen en logo's",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "Rode-ogenverwijdering",
+      "title": "Rode-ogenverwijdering",
+      "subtitle": "AI-aangedreven rode-ogendetectie en -correctie voor flitsfoto's",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "PDF zwartlakken",
+      "title": "PDF zwartlakken",
+      "subtitle": "Verwijder tekst permanent (geverifieerde echte redactie)",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "Achtergrond verwijderen",
+      "title": "Achtergrond verwijderen",
+      "subtitle": "AI-aangedreven achtergrondverwijdering",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "Pagina's verwijderen",
+      "title": "Pagina's verwijderen",
+      "subtitle": "Verwijder specifieke pagina's uit een PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF repareren",
+      "title": "PDF repareren",
+      "subtitle": "Probeer een beschadigd of corrupt PDF-bestand te repareren",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "Audio vervangen",
+      "title": "Audio vervangen",
+      "subtitle": "Vervang het audiospoor van een video door een ander bestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "Kleur vervangen & inverteren",
+      "title": "Kleur vervangen & inverteren",
+      "subtitle": "Specifieke kleuren vervangen of inverteren",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "Formaat wijzigen",
+      "title": "Formaat wijzigen",
+      "subtitle": "Formaat wijzigen op pixels, percentage of social media-presets",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop image to resize",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "Video herschalen",
+      "title": "Video herschalen",
+      "subtitle": "Schaal een video naar een nieuwe resolutie of vooringesteld formaat",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "Foto restaureren",
+      "title": "Foto restaureren",
+      "subtitle": "Krassen, scheuren en schade op oude foto's repareren met AI",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "Audio omkeren",
+      "title": "Audio omkeren",
+      "subtitle": "Speel audio achterstevoren af",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "Video omkeren",
+      "title": "Video omkeren",
+      "subtitle": "Speel een videoclip achterstevoren af",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "Beltoonmaker",
+      "title": "Beltoonmaker",
+      "subtitle": "Maak een beltoonclip van elk audiobestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "Draaien & Spiegelen",
+      "title": "Draaien & Spiegelen",
+      "subtitle": "Afbeeldingen draaien, spiegelen en rechtzetten",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop image to rotate",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "PDF roteren",
+      "title": "PDF roteren",
+      "subtitle": "Roteer pagina's in een PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "Video roteren",
+      "title": "Video roteren",
+      "subtitle": "Roteer of spiegel een video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "Verscherpen",
+      "title": "Verscherpen",
+      "subtitle": "Adaptief, onscherpmasker en high-pass verscherpen met presets",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "Stilte verwijderen",
+      "title": "Stilte verwijderen",
+      "subtitle": "Verwijder stille secties uit audio",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "Slim bijsnijden",
+      "title": "Slim bijsnijden",
+      "subtitle": "Slim bijsnijden op onderwerp, gezicht of randen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "Afbeelding splitsen",
+      "title": "Afbeelding splitsen",
+      "subtitle": "Afbeeldingen opsplitsen in rastertegels of op pixelgrootte met live preview",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "Audio splitsen",
+      "title": "Audio splitsen",
+      "subtitle": "Splits audio op tijd, gelijke delen of stiltedetectie",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "CSV splitsen",
+      "title": "CSV splitsen",
+      "subtitle": "Splits een CSV in kleinere bestanden op basis van rijenaantal",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "PDF splitsen",
+      "title": "PDF splitsen",
+      "subtitle": "Extraheer pagina's of splits in delen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "Sprite-sheet",
+      "title": "Sprite-sheet",
+      "subtitle": "Combineer meerdere afbeeldingen in een sprite-sheetraster",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "Video stabiliseren",
+      "title": "Video stabiliseren",
+      "subtitle": "Verminder cameratrilling met tweestaps-stabilisatie",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "Samenvoegen / Combineren",
+      "title": "Samenvoegen / Combineren",
+      "subtitle": "Afbeeldingen naast elkaar, gestapeld of in een raster samenvoegen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "Metadata verwijderen",
+      "title": "Metadata verwijderen",
+      "subtitle": "EXIF-, GPS- en camera-info verwijderen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG naar JPG",
+      "title": "SVG naar JPG",
+      "subtitle": "Zet SVG online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG naar PNG",
+      "title": "SVG naar PNG",
+      "subtitle": "Zet SVG online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop SVG to render",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG naar raster",
+      "title": "SVG naar raster",
+      "subtitle": "SVG converteren naar PNG, JPEG, WebP, AVIF, TIFF, GIF of HEIF op aangepaste schaal en DPI",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "Tekstoverlay",
+      "title": "Tekstoverlay",
+      "subtitle": "Opgemaakte tekst op afbeeldingen plaatsen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF naar JPG",
+      "title": "TIFF naar JPG",
+      "subtitle": "Zet TIFF online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF naar PDF",
+      "title": "TIFF naar PDF",
+      "subtitle": "Zet TIFF online om naar PDF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF naar PNG",
+      "title": "TIFF naar PNG",
+      "subtitle": "Zet TIFF online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF naar SVG",
+      "title": "TIFF naar SVG",
+      "subtitle": "Zet TIFF online om naar SVG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "Converteren naar EPUB",
+      "title": "Converteren naar EPUB",
+      "subtitle": "Converteer Word-, Markdown-, HTML- of platte-tekstbestanden naar EPUB",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "Audio transcriberen",
+      "title": "Audio transcriberen",
+      "subtitle": "Spraak naar tekst omzetten met AI-aangedreven transcriptie",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "PNG-transparantie repareren",
+      "title": "PNG-transparantie repareren",
+      "subtitle": "Nep-transparante PNGs met een klik repareren",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "Audio bijknippen",
+      "title": "Audio bijknippen",
+      "subtitle": "Knip een fragment uit een audiobestand",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "Video bijknippen",
+      "title": "Video bijknippen",
+      "subtitle": "Knip een fragment uit een video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "Text to PDF",
+      "title": "Text to PDF",
+      "subtitle": "Online TXT to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "PDF ontgrendelen",
+      "title": "PDF ontgrendelen",
+      "subtitle": "Verwijder wachtwoordbeveiliging van een PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "Afbeelding opschalen",
+      "title": "Afbeelding opschalen",
+      "subtitle": "AI-superresolutie verbetering",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "Afbeelding naar SVG",
+      "title": "Afbeelding naar SVG",
+      "subtitle": "Afbeeldingen converteren naar schaalbare vectorafbeeldingen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "Videokleur",
+      "title": "Videokleur",
+      "subtitle": "Pas helderheid, contrast, verzadiging en gamma aan",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "Audio normaliseren",
+      "title": "Audio normaliseren",
+      "subtitle": "Normaliseer het audiovolume van video naar uitzendstandaard",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "Videometadata opschonen",
+      "title": "Videometadata opschonen",
+      "subtitle": "Verwijder metadata uit een video en toon wat er gevonden is",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "Videosnelheid",
+      "title": "Videosnelheid",
+      "subtitle": "Versnel of vertraag een video",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "Video naar frames",
+      "title": "Video naar frames",
+      "subtitle": "Extraheer frames uit een video als een ZIP met afbeeldingen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "Video naar GIF",
+      "title": "Video naar GIF",
+      "subtitle": "Zet een videoclip om in een geanimeerde GIF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop video to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "Video naar WebP",
+      "title": "Video naar WebP",
+      "subtitle": "Converteer een videoclip naar een geanimeerde WebP-afbeelding",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "Vignet",
+      "title": "Vignet",
+      "subtitle": "Voeg een vigneteffect toe met instelbare sterkte en kleur",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "Volume aanpassen",
+      "title": "Volume aanpassen",
+      "subtitle": "Verhoog of verlaag het audiovolume met een vaste versterking",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "Afbeelding-watermerk",
+      "title": "Afbeelding-watermerk",
+      "subtitle": "Logo als watermerk plaatsen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "PDF watermerken",
+      "title": "PDF watermerken",
+      "subtitle": "Voeg een tekstwatermerk toe aan elke pagina",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "Tekst-watermerk",
+      "title": "Tekst-watermerk",
+      "subtitle": "Tekst als watermerk toevoegen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "Video watermerken",
+      "title": "Video watermerken",
+      "subtitle": "Brand een tekstwatermerk in op videoframes",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV naar MP3",
+      "title": "WAV naar MP3",
+      "subtitle": "Zet WAV online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "Golfvormafbeelding",
+      "title": "Golfvormafbeelding",
+      "subtitle": "Genereer een golfvormvisualisatie als PNG-afbeelding",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM naar MOV",
+      "title": "WEBM naar MOV",
+      "subtitle": "Zet WEBM online om naar MOV. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM naar MP3",
+      "title": "WEBM naar MP3",
+      "subtitle": "Zet WEBM online om naar MP3. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM naar MP4",
+      "title": "WEBM naar MP4",
+      "subtitle": "Zet WEBM online om naar MP4. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP naar AVIF",
+      "title": "WebP naar AVIF",
+      "subtitle": "Zet WebP online om naar AVIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP naar GIF",
+      "title": "WebP naar GIF",
+      "subtitle": "Zet WebP online om naar GIF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP naar JPG",
+      "title": "WebP naar JPG",
+      "subtitle": "Zet WebP online om naar JPG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP naar PDF",
+      "title": "WebP naar PDF",
+      "subtitle": "Zet WebP online om naar PDF. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP naar PNG",
+      "title": "WebP naar PNG",
+      "subtitle": "Zet WebP online om naar PNG. Snel, gratis en privé.",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word naar PDF",
+      "title": "Word naar PDF",
+      "subtitle": "Converteer Word-documenten naar PDF",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML naar CSV",
+      "title": "XML naar CSV",
+      "subtitle": "Extraheer herhalende elementen uit XML naar een CSV-tabel",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "Converteer tussen YAML en JSON, beide richtingen",
+      "badge": "Geen installatie · 0 serveruploads",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "Webgebaseerde engine · zonder install",
+      "differentiatorsHeadline": "Waarom SnapCut Lokaal beter presteert dan cloudtools"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}

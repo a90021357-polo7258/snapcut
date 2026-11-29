@@ -1,0 +1,4369 @@
+{
+  "locale": "id",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "Rangkaian Studio",
+    "onDeviceSecurity": "Keamanan HTTPS",
+    "about": "Tentang SNAP CUT",
+    "pricing": "Harga",
+    "getPro": "Dapatkan PRO",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Layanan",
+    "cookies": "Kebijakan Cookie"
+  },
+  "sidebar": {
+    "categories": "Kategori Alat",
+    "toolsCount": "{count} Alat",
+    "catAll": "Semua Alat",
+    "catAllSub": "All Hub",
+    "catImage": "Gambar",
+    "catImageSub": "AI Image",
+    "catPdf": "Dokumen PDF",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "Video",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "Audio",
+    "catAudioSub": "High Audio",
+    "catFiles": "File/Arsip",
+    "catFilesSub": "File System",
+    "studioSuites": "Rangkaian Studio",
+    "pipeline": "Otomatisasi Alur Kerja",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "Editor Foto Canvas",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "Brankas File Browser",
+    "vaultSub": "Local Vault",
+    "community": "Pusat Kreator",
+    "communitySub": "C2C Pipeline",
+    "favorites": "Favorit Saya",
+    "pinnedCount": "{count} alat tersimpan",
+    "folderVault": "Brankas Folder Khusus",
+    "privacyTitle": "HTTPS · Hapus Otomatis (~1 jam)",
+    "privacyDesc": "Files are processed on our server and automatically deleted after about 1 hour."
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Online Media Converter & AI Background Remover",
+    "description": "Use 254+ online media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Online Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "Transfer HTTPS · Hapus Otomatis (~1 jam)",
+    "secCardDesc": "File diproses melalui HTTPS dan dihapus otomatis setelah sekitar 1 jam.",
+    "secArchTitle": "Arsitektur Pemrosesan Web",
+    "secArchDesc": "Diproses melalui HTTPS · hapus otomatis setelah ~1 jam",
+    "secWasmTitle": "Pemrosesan Web Teroptimasi",
+    "secWasmDesc": "Pemrosesan web cepat dengan pratinjau responsif tanpa instalasi",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "Opsi on-premise tersedia atas permintaan",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Processing Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "Info Paket PRO",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "29 PDF tools for converting, merging and editing — right in your web browser.",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Web Tool",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "Web Processing Architecture",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "Tugas tunggal tersedia dalam kuota gratis harian, atau pilih paket pas untuk pemrosesan massal banyak file.",
+    "monthly": "Monthly",
+    "yearly": "Tahunan (Segera hadir)",
+    "discountBadge": "Segera hadir",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "Pas sekali beli 24 jam tanpa batas harian dengan pemrosesan massal dan unduhan instan",
+        "features": [
+          "Batas jumlah pemrosesan harian dihapus selama 24 jam",
+          "Pemrosesan massal banyak file & unduhan ZIP",
+          "Unduh instan tanpa menunggu iklan",
+          "Tanpa perlu akun · Tanpa perpanjangan otomatis",
+          "Bayar sekali ₩990 (termasuk PPN)"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "Pas 30 hari untuk alur kerja rutin dan pemrosesan massal",
+        "features": [
+          "Batas jumlah pemrosesan harian dihapus",
+          "Pemrosesan massal banyak file & unduhan ZIP",
+          "Unduh instan tanpa menunggu iklan",
+          "Akses ke alat gambar, PDF, video, dan audio"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "Untuk tim dan alur kerja media serta dokumen bervolume tinggi",
+        "features": [
+          "Batas jumlah pemrosesan harian dihapus",
+          "Konversi massal banyak file & unduhan ZIP",
+          "Unduh instan tanpa menunggu iklan",
+          "Akses ke pipeline gambar, PDF, video, dan audio"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "Konsultasi alur kerja khusus untuk tim dan organisasi",
+        "features": [
+          "Pemrosesan massal banyak file dan fitur pipeline",
+          "Konsultasi penyiapan alur kerja dan preset tim",
+          "Kesepakatan khusus untuk cakupan dan ketentuan penggunaan",
+          "Hubungi kami melalui halaman kontak (/contact)"
+        ]
+      }
+    },
+    "securityFooter": "Pembayaran Aman Toss Payments"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "Privacy-First Hybrid Security",
+      "headlinePrefix": "Percepat pekerjaan berulang dengan",
+      "headlineHighlight": "Pas PRO",
+      "headlineSuffix": "Pemrosesan Massal",
+      "subtext": "Selama masa aktif pas, batas pemrosesan harian dihapus dan Anda dapat memproses banyak file sekaligus dengan unduhan instan.",
+      "benefits": [
+        {
+          "title": "Pemrosesan Massal & Unduh ZIP",
+          "desc": "Konversi banyak file sekaligus dan unduh sebagai arsip ZIP"
+        },
+        {
+          "title": "Unduh Instan Tanpa Menunggu",
+          "desc": "Simpan file hasil segera setelah selesai tanpa jeda iklan"
+        },
+        {
+          "title": "Tanpa Batas Kuota Harian",
+          "desc": "Jalankan tugas berulang tanpa batas harian selama pas aktif"
+        },
+        {
+          "title": "Alat Gambar, PDF, Audio & Video",
+          "desc": "Dukungan konversi format dan pipeline multi-langkah"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "Pass PRO 30 Hari",
+      "monthly": "Monthly",
+      "yearly": "Tahunan (Segera hadir)",
+      "save35": "Segera hadir",
+      "perMonth": "/30 hari",
+      "yearlyNote": "Paket tahunan segera hadir · Saat ini hanya tersedia pass 30 hari",
+      "monthlyNote": "Pass 30 hari · Tanpa perpanjangan otomatis · Termasuk PPN",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "Pass 1 Hari ₩990",
+      "stripeOneClick": "Bayar via Toss",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "Refund penuh dalam 7 hari jika belum dipakai. Tidak dapat di-refund setelah dipakai memproses file."
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "Pass Tanpa Daftar SNAP CUT",
+      "localBadge": "Web Workspace",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "Menghapus batas kuota harian dan mengaktifkan unduhan instan tanpa jeda iklan selama pas aktif.",
+      "emailLabel": "Email untuk struk",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com (Opsional · untuk struk)",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "Pembayaran Internasional (Segera hadir)",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[Dev] Buka Pembayaran Uji Toss"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "Direset tiap 00:00 KST: 10 kali tamu, 25 kali anggota.",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24 jam",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "Pass 1 Hari ₩990",
+      "midnightNote": "Direset tiap 00:00 KST: 10 kali tamu, 25 kali anggota.",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "Web Processing Architecture",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Your sensitive documents are never stored on servers and are processed safely in your browser.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Stored in Browser IndexedDB Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Automated Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Automated Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "All-in-One Online Media Suite",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Complete Guide — 254+ Online Media Tools",
+      "badge": "SNAP CUT Web Processing Guide",
+      "h1": "254+ Ultra-Fast Media Tools with no permanent server storage",
+      "lead": "From AI background removal and 4K upscaling to video trimming, audio denoising, and PDF security — every task runs locally inside your browser.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or choose a pass for batch processing."
+        },
+        {
+          "title": "Fast Web Processing Engine",
+          "desc": "Uses optimized server and browser engines depending on each tool's processing path."
+        },
+        {
+          "title": "1-Click Tool Chaining",
+          "desc": "Chain cutout → resize → watermark → WebP compression into automated web recipes."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works smoothly on desktop and mobile Safari/Chrome without installing any software."
+        }
+      ],
+      "matrixTitle": "Traditional Tools vs. SNAP CUT Web Suite",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT Web Suite",
+      "matrixRows": [
+        [
+          "Data Transfer",
+          "Mandatory upload to external servers",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Transfer & Retention Policy",
+          "Stored on cloud disks / AI training risk",
+          "Processed in memory and immediately unlinked"
+        ],
+        [
+          "Quality & Resolution",
+          "Free tier capped at 500px downscale",
+          "Preserves aspect ratio and chosen format options"
+        ],
+        [
+          "Wait Time",
+          "10-20s queue + upload/download latency",
+          "HTTPS server & browser hybrid processing"
+        ],
+        [
+          "Commercial Use & Cost",
+          "Monthly subscriptions or credit limits",
+          "Daily free quota (optional pass available)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Are all 254+ tools free for commercial use?",
+          "a": "Single tasks are available within the daily free quota, and optional passes remove daily count limits."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the free tier downscale image or video quality?",
+          "a": "Results are exported according to your selected format and quality options."
+        },
+        {
+          "q": "Are there daily usage or file size caps?",
+          "a": "Free usage includes a daily quota; active passes remove the daily count limit."
+        },
+        {
+          "q": "Does it work on mobile browsers like iPhone Safari or Android Chrome?",
+          "a": "Yes, all editors and converters are responsive for touch screens with no app install."
+        },
+        {
+          "q": "Can I chain multiple tools in one workflow?",
+          "a": "Yes, use the Automation Builder (/automate) to chain steps and run them together."
+        },
+        {
+          "q": "Can I remove paper backgrounds from stamps or handwritten signatures?",
+          "a": "Yes, snap a photo of a stamp or signature and export a crisp transparent PNG for PDFs."
+        },
+        {
+          "q": "How do I quickly find a specific tool among 254+ utilities?",
+          "a": "Type any keyword (cutout, compress, PDF, GIF) in the top fuzzy search bar to jump instantly."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Browser IndexedDB Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Member Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Credits & Pass Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web batch mode",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Member Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "Mesin berbasis web · tanpa instal",
+    "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser",
+    "badgeLabel": "Tanpa Instalasi · 0 Unggah ke Server",
+    "ctaDefault": "Jalankan Instan di Browser",
+    "beforeBadge": "SEBELUM",
+    "afterBadge": "SESUDAH",
+    "beforeLabel": "File Asli",
+    "afterLabel": "Hasil Optimal",
+    "metricTag": "HTTPS · Auto-Delete (~1h)",
+    "colLegacy": "Alat Cloud Biasa",
+    "colSnapcut": "SnapCut Web",
+    "pipelineEyebrow": "ARSITEKTUR WEB",
+    "pipelineTitle": "Pipeline Pemrosesan Web 5 Tahap",
+    "faqEyebrow": "PERTANYAAN UMUM (FAQ)",
+    "faqTitle": "{toolName} — Tanya Jawab Utama"
+  },
+  "categories": {
+    "essentials": "Dasar",
+    "adjustments": "Penyesuaian",
+    "enhance": "Penyempurnaan & AI",
+    "watermark": "Watermark & Hamparan",
+    "layout": "Tata Letak & Komposisi",
+    "utilities": "Utilitas",
+    "optimization": "Optimasi",
+    "format": "Format & Konversi",
+    "video-edit": "Video",
+    "video-convert": "Konversi",
+    "video-effects": "Efek & Komposisi",
+    "video-subtitles": "Subtitle",
+    "video-metadata": "Metadata",
+    "audio-edit": "Sunting",
+    "audio-convert": "Konversi",
+    "audio-effects": "Efek & Komposisi",
+    "audio-metadata": "Metadata",
+    "pdf-organize": "Atur",
+    "pdf-edit": "Edit & Anotasi",
+    "pdf-security": "Keamanan",
+    "pdf-optimize": "Optimasi",
+    "doc-convert": "Konversi",
+    "data": "File",
+    "archives": "Arsip"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC ke FLAC",
+      "title": "AAC ke FLAC",
+      "subtitle": "Konversi AAC ke FLAC online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC ke MP3",
+      "title": "AAC ke MP3",
+      "subtitle": "Konversi AAC ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC ke WAV",
+      "title": "AAC ke WAV",
+      "subtitle": "Konversi AAC ke WAV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "Sesuaikan Warna",
+      "title": "Sesuaikan Warna",
+      "subtitle": "Kecerahan, kontras, eksposur, saturasi, suhu warna, ketajaman, dan efek",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "Perluas Kanvas AI",
+      "title": "Perluas Kanvas AI",
+      "subtitle": "Perluas kanvas dengan pengisian AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "Padding Rasio Aspek",
+      "title": "Padding Rasio Aspek",
+      "subtitle": "Tambah bilah warna solid untuk menyesuaikan rasio aspek target",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "Kanal Audio",
+      "title": "Kanal Audio",
+      "subtitle": "Konversi antara mono, stereo, atau tukar kanal kiri dan kanan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "Metadata Audio",
+      "title": "Metadata Audio",
+      "subtitle": "Lihat, edit, atau hapus tag audio (ID3)",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "Kecepatan Audio",
+      "title": "Kecepatan Audio",
+      "subtitle": "Percepat atau perlambat pemutaran audio",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "Subtitle Otomatis",
+      "title": "Subtitle Otomatis",
+      "subtitle": "Buat file subtitle dari trek audio video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI ke GIF",
+      "title": "AVI ke GIF",
+      "subtitle": "Konversi AVI ke GIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI ke MKV",
+      "title": "AVI ke MKV",
+      "subtitle": "Konversi AVI ke MKV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI ke MOV",
+      "title": "AVI ke MOV",
+      "subtitle": "Konversi AVI ke MOV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI ke MP3",
+      "title": "AVI ke MP3",
+      "subtitle": "Konversi AVI ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI ke MP4",
+      "title": "AVI ke MP4",
+      "subtitle": "Konversi AVI ke MP4 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "Ganti Latar Belakang",
+      "title": "Ganti Latar Belakang",
+      "subtitle": "Ganti latar belakang gambar dengan warna solid",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "Generator Barcode",
+      "title": "Generator Barcode",
+      "subtitle": "Buat barcode dalam format Code 128, EAN-13, UPC-A, Code 39, ITF-14, dan Data Matrix",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "Pembaca Barcode",
+      "title": "Pembaca Barcode",
+      "subtitle": "Pindai gambar untuk kode QR, barcode, dan kode 2D",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "Percantik Screenshot",
+      "title": "Percantik Screenshot",
+      "subtitle": "Tambahkan latar gradien, bingkai perangkat, bayangan, dan ukuran media sosial ke screenshot",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "Buramkan Latar Belakang",
+      "title": "Buramkan Latar Belakang",
+      "subtitle": "Buramkan latar belakang sambil menjaga subjek tetap tajam",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "Blur Wajah / Info Pribadi",
+      "title": "Blur Wajah / Info Pribadi",
+      "subtitle": "Deteksi otomatis dan blur wajah serta informasi sensitif",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "Padding Blur",
+      "title": "Padding Blur",
+      "subtitle": "Isi bilah dengan salinan video yang diburamkan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "Buklet PDF",
+      "title": "Buklet PDF",
+      "subtitle": "Tata halaman untuk dilipat menjadi buklet",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "Border & Bingkai",
+      "title": "Border & Bingkai",
+      "subtitle": "Tambahkan border, padding, sudut membulat, dan bayangan dengan preset sekali klik",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop border to add",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "Ganti Nama Massal",
+      "title": "Ganti Nama Massal",
+      "subtitle": "Ganti nama banyak file dengan pola",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "Tanam Subtitle",
+      "title": "Tanam Subtitle",
+      "subtitle": "Render subtitle secara permanen pada frame video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "Ubah FPS",
+      "title": "Ubah FPS",
+      "subtitle": "Ubah frame rate video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "Pembuat Grafik",
+      "title": "Pembuat Grafik",
+      "subtitle": "Buat grafik batang, garis, atau lingkaran dari data CSV atau JSON",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "Potong Lingkaran",
+      "title": "Potong Lingkaran",
+      "subtitle": "Potong gambar menjadi lingkaran di tengah dengan sudut transparan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "Kolase / Grid",
+      "title": "Kolase / Grid",
+      "subtitle": "Gabungkan gambar menjadi kolase grid yang indah dengan 25+ template",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop collage to create",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "Simulasi Buta Warna",
+      "title": "Simulasi Buta Warna",
+      "subtitle": "Simulasikan tampilan gambar dengan berbagai jenis defisiensi penglihatan warna",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "Palet Warna",
+      "title": "Palet Warna",
+      "subtitle": "Ekstrak warna dominan dari gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "Pewarnaan AI",
+      "title": "Pewarnaan AI",
+      "subtitle": "Ubah foto hitam putih menjadi warna penuh menggunakan model deep learning AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "Bandingkan Gambar",
+      "title": "Bandingkan Gambar",
+      "subtitle": "Perbandingan dua gambar secara berdampingan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop images to compare",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "Compare PDF Documents",
+      "title": "Compare PDF Documents",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "Komposisi Gambar",
+      "title": "Komposisi Gambar",
+      "subtitle": "Lapisi gambar dengan posisi dan opasitas",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "Kompres",
+      "title": "Kompres",
+      "subtitle": "Kurangi ukuran file berdasarkan kualitas atau ukuran target",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop images to compress",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "Kompres PDF",
+      "title": "Kompres PDF",
+      "subtitle": "Perkecil ukuran file PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "Kompres Video",
+      "title": "Kompres Video",
+      "subtitle": "Perkecil ukuran file video dengan kontrol kualitas",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "Ubah Ukuran Content-Aware",
+      "title": "Ubah Ukuran Content-Aware",
+      "subtitle": "Ubah ukuran gambar secara cerdas dengan mempertahankan konten penting",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "Konversi",
+      "title": "Konversi",
+      "subtitle": "Konversi antar format gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "Konversi Audio",
+      "title": "Konversi Audio",
+      "subtitle": "Konversi audio antara MP3, WAV, OGG, dan lainnya",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "Konversi Dokumen",
+      "title": "Konversi Dokumen",
+      "subtitle": "Konversi antara format Word, OpenDocument, RTF, dan teks biasa",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "Konversi Presentasi",
+      "title": "Konversi Presentasi",
+      "subtitle": "Konversi antara format presentasi PowerPoint dan OpenDocument",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "Konversi Spreadsheet",
+      "title": "Konversi Spreadsheet",
+      "subtitle": "Konversi antara format Excel, OpenDocument, dan CSV. Workbook multi-sheet mengekspor sheet pertama ke CSV.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "Konversi Video",
+      "title": "Konversi Video",
+      "subtitle": "Konversi video antara format MP4, MOV, dan WebM",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "Buat ZIP",
+      "title": "Buat ZIP",
+      "subtitle": "Gabungkan beberapa file menjadi satu arsip ZIP",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "Potong",
+      "title": "Potong",
+      "subtitle": "Potong bebas, preset rasio aspek, potong bentuk",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop image to crop",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "Potong PDF",
+      "title": "Potong PDF",
+      "subtitle": "Potong semua halaman dengan margin seragam",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "Potong Area Video",
+      "title": "Potong Area Video",
+      "subtitle": "Potong area tertentu dari video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV ke Excel",
+      "title": "CSV ke Excel",
+      "subtitle": "Konversi antara CSV dan Excel (XLSX), dua arah",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV ke JSON",
+      "title": "CSV ke JSON",
+      "subtitle": "Konversi antara CSV dan JSON, dua arah",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "Duotone",
+      "title": "Duotone",
+      "subtitle": "Terapkan efek duotone dua warna dengan warna bayangan dan sorotan kustom",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "Sunting Metadata",
+      "title": "Sunting Metadata",
+      "subtitle": "Edit EXIF, IPTC, XMP, GPS, kata kunci, dan tanggal",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "Sisipkan Subtitle",
+      "title": "Sisipkan Subtitle",
+      "subtitle": "Sisipkan trek subtitle ke dalam kontainer video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "Peningkatan Wajah",
+      "title": "Peningkatan Wajah",
+      "subtitle": "Pulihkan dan tingkatkan wajah dengan AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS ke JPG",
+      "title": "EPS ke JPG",
+      "subtitle": "Konversi EPS ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS ke PDF",
+      "title": "EPS ke PDF",
+      "subtitle": "Konversi EPS ke PDF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS ke PNG",
+      "title": "EPS ke PNG",
+      "subtitle": "Konversi EPS ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS ke SVG",
+      "title": "EPS ke SVG",
+      "subtitle": "Konversi EPS ke SVG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "Konversi EPUB",
+      "title": "Konversi EPUB",
+      "subtitle": "Konversi EPUB ke PDF, DOCX, HTML, atau Markdown. Sumber daya jarak jauh di dalam buku tidak diambil.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "Penghapus Objek",
+      "title": "Penghapus Objek",
+      "subtitle": "Hapus objek yang tidak diinginkan dengan AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel ke CSV",
+      "title": "Excel ke CSV",
+      "subtitle": "Konversi Excel ke CSV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel ke PDF",
+      "title": "Excel ke PDF",
+      "subtitle": "Konversi spreadsheet ke PDF. Sheet lebar mungkin terbagi ke beberapa halaman.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "Ekstrak Audio",
+      "title": "Ekstrak Audio",
+      "subtitle": "Keluarkan trek audio dari video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "Ekstrak Halaman",
+      "title": "Ekstrak Halaman",
+      "subtitle": "Keluarkan halaman terpilih ke PDF baru",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "Ekstrak Subtitle",
+      "title": "Ekstrak Subtitle",
+      "subtitle": "Keluarkan trek subtitle dari video sebagai file SRT",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "Ekstrak ZIP",
+      "title": "Ekstrak ZIP",
+      "subtitle": "Ekstrak file dari arsip ZIP dengan aman dilengkapi proteksi bom. Arsip satu file mengembalikan file secara langsung.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "Fade Audio",
+      "title": "Fade Audio",
+      "subtitle": "Tambahkan efek fade-in dan fade-out pada audio",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "Generator Favicon",
+      "title": "Generator Favicon",
+      "subtitle": "Buat semua ukuran Favicon dan ikon aplikasi",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "Cari Duplikat",
+      "title": "Cari Duplikat",
+      "subtitle": "Deteksi gambar duplikat dan hampir duplikat",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC ke MP3",
+      "title": "FLAC ke MP3",
+      "subtitle": "Konversi FLAC ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "Ratakan PDF",
+      "title": "Ratakan PDF",
+      "subtitle": "Gabungkan formulir dan anotasi ke dalam konten halaman",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF ke JPG",
+      "title": "GIF ke JPG",
+      "subtitle": "Konversi GIF ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF ke MOV",
+      "title": "GIF ke MOV",
+      "subtitle": "Konversi GIF ke MOV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF ke MP4",
+      "title": "GIF ke MP4",
+      "subtitle": "Konversi GIF ke MP4 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF ke PDF",
+      "title": "GIF ke PDF",
+      "subtitle": "Konversi GIF ke PDF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF ke PNG",
+      "title": "GIF ke PNG",
+      "subtitle": "Konversi GIF ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF ke Video",
+      "title": "GIF ke Video",
+      "subtitle": "Konversi GIF animasi menjadi video MP4 atau WebM",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF ke WEBM",
+      "title": "GIF ke WEBM",
+      "subtitle": "Konversi GIF ke WEBM online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "Alat GIF",
+      "title": "Alat GIF",
+      "subtitle": "Ubah ukuran, optimasi, ubah kecepatan, balik, ekstrak frame, dan putar GIF animasi",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "Konverter GIF/WebP",
+      "title": "Konverter GIF/WebP",
+      "subtitle": "Konversi GIF animasi ke WebP dan sebaliknya, mempertahankan semua frame",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF Grayscale",
+      "title": "PDF Grayscale",
+      "subtitle": "Konversi semua warna ke grayscale",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC ke AVIF",
+      "title": "HEIC ke AVIF",
+      "subtitle": "Konversi HEIC ke AVIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC ke JPG",
+      "title": "HEIC ke JPG",
+      "subtitle": "Konversi HEIC ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC ke PDF",
+      "title": "HEIC ke PDF",
+      "subtitle": "Konversi HEIC ke PDF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC ke PNG",
+      "title": "HEIC ke PNG",
+      "subtitle": "Konversi HEIC ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "Histogram",
+      "title": "Histogram",
+      "subtitle": "Buat diagram histogram RGB dari gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML ke Gambar",
+      "title": "HTML ke Gambar",
+      "subtitle": "Tangkap halaman web sebagai gambar berkualitas tinggi",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML ke PDF",
+      "title": "HTML ke PDF",
+      "subtitle": "Konversi file HTML ke PDF. Sumber daya jarak jauh dinonaktifkan demi privasi.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "Peningkatan Gambar",
+      "title": "Peningkatan Gambar",
+      "subtitle": "Perbaikan otomatis sekali klik dengan koreksi eksposur, kontras, warna, dan ketajaman cerdas",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "Padding Gambar",
+      "title": "Padding Gambar",
+      "subtitle": "Tambah padding gambar ke rasio aspek target dengan latar warna solid",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "Gambar ke Base64",
+      "title": "Gambar ke Base64",
+      "subtitle": "Konversi gambar ke string Base64 untuk disematkan di HTML, CSS, dan lainnya",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop image to encode",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "Gambar ke PDF",
+      "title": "Gambar ke PDF",
+      "subtitle": "Gabungkan gambar menjadi dokumen PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop images to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "Gambar ke Video",
+      "title": "Gambar ke Video",
+      "subtitle": "Ubah kumpulan gambar menjadi video slideshow",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "Info Gambar",
+      "title": "Info Gambar",
+      "subtitle": "Lihat semua metadata dan properti gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG ke AVIF",
+      "title": "JPG ke AVIF",
+      "subtitle": "Konversi JPG ke AVIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG ke EPS",
+      "title": "JPG ke EPS",
+      "subtitle": "Konversi JPG ke EPS online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG ke GIF",
+      "title": "JPG ke GIF",
+      "subtitle": "Konversi JPG ke GIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG ke PDF",
+      "title": "JPG ke PDF",
+      "subtitle": "Konversi JPG ke PDF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG ke PNG",
+      "title": "JPG ke PNG",
+      "subtitle": "Konversi JPG ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG ke SVG",
+      "title": "JPG ke SVG",
+      "subtitle": "Konversi JPG ke SVG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG ke TIFF",
+      "title": "JPG ke TIFF",
+      "subtitle": "Konversi JPG ke TIFF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG ke WebP",
+      "title": "JPG ke WebP",
+      "subtitle": "Konversi JPG ke WebP online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON ke XML",
+      "title": "JSON ke XML",
+      "subtitle": "Konversi antara JSON dan XML, dua arah",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "Optimasi PDF untuk Web",
+      "title": "Optimasi PDF untuk Web",
+      "subtitle": "Linearisasi PDF untuk tampilan web yang cepat",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "Loop Video",
+      "title": "Loop Video",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "Placeholder LQIP",
+      "title": "Placeholder LQIP",
+      "subtitle": "Buat placeholder gambar kecil berkualitas rendah dengan data URI base64",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A ke MP3",
+      "title": "M4A ke MP3",
+      "subtitle": "Konversi M4A ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A ke WAV",
+      "title": "M4A ke WAV",
+      "subtitle": "Konversi M4A ke WAV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown ke Word",
+      "title": "Markdown ke Word",
+      "subtitle": "Konversi file Markdown menjadi dokumen Word (DOCX)",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown ke HTML",
+      "title": "Markdown ke HTML",
+      "subtitle": "Konversi file Markdown menjadi halaman HTML mandiri. Gambar jarak jauh di sumber dibiarkan apa adanya di output.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop MD to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown ke PDF",
+      "title": "Markdown ke PDF",
+      "subtitle": "Konversi file Markdown menjadi PDF bergaya. Sumber daya jarak jauh dinonaktifkan demi privasi.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "Generator Meme",
+      "title": "Generator Meme",
+      "subtitle": "Buat meme dengan template populer atau gambar Anda sendiri. Teks bergaya Impact klasik dengan font, warna, dan posisi yang dapat disesuaikan.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop meme to create",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "Gabung Audio",
+      "title": "Gabung Audio",
+      "subtitle": "Gabungkan beberapa file audio menjadi satu",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "Gabung CSV",
+      "title": "Gabung CSV",
+      "subtitle": "Gabungkan beberapa file CSV atau TSV dengan kolom yang cocok menjadi satu",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "Gabung PDF",
+      "title": "Gabung PDF",
+      "subtitle": "Gabungkan beberapa PDF menjadi satu",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "Gabung Video",
+      "title": "Gabung Video",
+      "subtitle": "Gabungkan beberapa klip video menjadi satu file",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV ke AVI",
+      "title": "MKV ke AVI",
+      "subtitle": "Konversi MKV ke AVI online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV ke GIF",
+      "title": "MKV ke GIF",
+      "subtitle": "Konversi MKV ke GIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV ke MOV",
+      "title": "MKV ke MOV",
+      "subtitle": "Konversi MKV ke MOV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV ke MP3",
+      "title": "MKV ke MP3",
+      "subtitle": "Konversi MKV ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV ke MP4",
+      "title": "MKV ke MP4",
+      "subtitle": "Konversi MKV ke MP4 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV ke AVI",
+      "title": "MOV ke AVI",
+      "subtitle": "Konversi MOV ke AVI online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV ke GIF",
+      "title": "MOV ke GIF",
+      "subtitle": "Konversi MOV ke GIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV ke MP3",
+      "title": "MOV ke MP3",
+      "subtitle": "Konversi MOV ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV ke MP4",
+      "title": "MOV ke MP4",
+      "subtitle": "Konversi MOV ke MP4 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV ke WAV",
+      "title": "MOV ke WAV",
+      "subtitle": "Konversi MOV ke WAV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 ke WAV",
+      "title": "MP3 ke WAV",
+      "subtitle": "Konversi MP3 ke WAV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 ke AVI",
+      "title": "MP4 ke AVI",
+      "subtitle": "Konversi MP4 ke AVI online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 ke GIF",
+      "title": "MP4 ke GIF",
+      "subtitle": "Konversi MP4 ke GIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 ke MOV",
+      "title": "MP4 ke MOV",
+      "subtitle": "Konversi MP4 ke MOV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 ke MP3",
+      "title": "MP4 ke MP3",
+      "subtitle": "Konversi MP4 ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 ke OGG",
+      "title": "MP4 ke OGG",
+      "subtitle": "Konversi MP4 ke OGG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 ke WAV",
+      "title": "MP4 ke WAV",
+      "subtitle": "Konversi MP4 ke WAV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 ke WEBM",
+      "title": "MP4 ke WEBM",
+      "subtitle": "Konversi MP4 ke WEBM online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "Bisukan Video",
+      "title": "Bisukan Video",
+      "subtitle": "Hapus trek audio dari video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "Pengurangan Noise",
+      "title": "Pengurangan Noise",
+      "subtitle": "Kurangi noise latar dengan denoising berbasis FFT",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "Penghapusan Noise",
+      "title": "Penghapusan Noise",
+      "subtitle": "Penghapusan noise dan grain dengan AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "Normalisasi Audio",
+      "title": "Normalisasi Audio",
+      "subtitle": "Ratakan kenyaringan ke level standar siaran",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "N-up PDF",
+      "title": "N-up PDF",
+      "subtitle": "Tata beberapa halaman per lembar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "Ekstrak Teks dari Gambar (OCR)",
+      "title": "Ekstrak Teks dari Gambar (OCR)",
+      "subtitle": "Ekstrak teks dari gambar dengan akurasi AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop text to extract",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "OCR PDF",
+      "title": "OCR PDF",
+      "subtitle": "Ekstrak teks dari dokumen PDF menggunakan OCR bertenaga AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG ke MP3",
+      "title": "OGG ke MP3",
+      "subtitle": "Konversi OGG ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG ke WAV",
+      "title": "OGG ke WAV",
+      "subtitle": "Konversi OGG ke WAV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "Optimasi untuk Web",
+      "title": "Optimasi untuk Web",
+      "subtitle": "Optimasi gambar untuk web dengan konversi format, kontrol kualitas, dan pratinjau langsung",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "Atur PDF",
+      "title": "Atur PDF",
+      "subtitle": "Susun ulang halaman dengan urutan halaman eksplisit",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "Foto Paspor",
+      "title": "Foto Paspor",
+      "subtitle": "Buat foto paspor, visa, dan KTP sesuai standar pemerintah dengan deteksi wajah otomatis",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop passport to crop",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "Metadata PDF",
+      "title": "Metadata PDF",
+      "subtitle": "Baca dan tulis metadata dokumen PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "Nomor Halaman PDF",
+      "title": "Nomor Halaman PDF",
+      "subtitle": "Tambahkan nomor halaman di setiap halaman",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF to Excel",
+      "title": "PDF to Excel",
+      "subtitle": "Online PDF to Excel converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop tables to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF to HTML",
+      "title": "PDF to HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF ke Gambar",
+      "title": "PDF ke Gambar",
+      "subtitle": "Konversi halaman PDF menjadi gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop pages to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF ke JPG",
+      "title": "PDF ke JPG",
+      "subtitle": "Konversi PDF ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF ke PNG",
+      "title": "PDF ke PNG",
+      "subtitle": "Konversi PDF ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF to PowerPoint",
+      "title": "PDF to PowerPoint",
+      "subtitle": "Online PDF to PPT converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop slides to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF ke Teks",
+      "title": "PDF ke Teks",
+      "subtitle": "Ekstrak teks biasa dari PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF ke TIFF",
+      "title": "PDF ke TIFF",
+      "subtitle": "Konversi PDF ke TIFF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF ke Word",
+      "title": "PDF ke Word",
+      "subtitle": "Terbaik untuk PDF berbasis teks; halaman pindaian memerlukan OCR",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF to XML",
+      "title": "PDF to XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "Konversi PDF/A",
+      "title": "Konversi PDF/A",
+      "subtitle": "Konversi ke format arsip PDF/A-2",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "Perspective Crop",
+      "title": "Perspective Crop",
+      "subtitle": "4-point perspective warp and document scanner for askew photos",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Tarik foto dokumen miring ke sini",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "Geser Nada",
+      "title": "Geser Nada",
+      "subtitle": "Naikkan atau turunkan nada per semitone tanpa mengubah kecepatan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "Pikselasi",
+      "title": "Pikselasi",
+      "subtitle": "Terapkan efek pikselasi pada seluruh gambar atau area tertentu",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG ke AVIF",
+      "title": "PNG ke AVIF",
+      "subtitle": "Konversi PNG ke AVIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG ke EPS",
+      "title": "PNG ke EPS",
+      "subtitle": "Konversi PNG ke EPS online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG ke GIF",
+      "title": "PNG ke GIF",
+      "subtitle": "Konversi PNG ke GIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG ke JPG",
+      "title": "PNG ke JPG",
+      "subtitle": "Konversi PNG ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG ke PDF",
+      "title": "PNG ke PDF",
+      "subtitle": "Konversi PNG ke PDF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG ke SVG",
+      "title": "PNG ke SVG",
+      "subtitle": "Konversi PNG ke SVG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG ke TIFF",
+      "title": "PNG ke TIFF",
+      "subtitle": "Konversi PNG ke TIFF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG ke WebP",
+      "title": "PNG ke WebP",
+      "subtitle": "Konversi PNG ke WebP online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint ke PDF",
+      "title": "PowerPoint ke PDF",
+      "subtitle": "Konversi presentasi ke PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Online PPTX to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "Lindungi PDF",
+      "title": "Lindungi PDF",
+      "subtitle": "Tambahkan proteksi kata sandi (enkripsi AES-256)",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD ke JPG",
+      "title": "PSD ke JPG",
+      "subtitle": "Konversi PSD ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD ke PNG",
+      "title": "PSD ke PNG",
+      "subtitle": "Konversi PSD ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD ke SVG",
+      "title": "PSD ke SVG",
+      "subtitle": "Konversi PSD ke SVG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "Generator Kode QR",
+      "title": "Generator Kode QR",
+      "subtitle": "Buat kode QR bergaya dengan warna, pola, dan logo kustom",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "Penghapusan Mata Merah",
+      "title": "Penghapusan Mata Merah",
+      "subtitle": "Deteksi dan koreksi mata merah dengan AI untuk foto flash",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "Redaksi PDF",
+      "title": "Redaksi PDF",
+      "subtitle": "Hapus kemunculan teks secara permanen (redaksi terverifikasi)",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "Hapus Latar Belakang",
+      "title": "Hapus Latar Belakang",
+      "subtitle": "Penghapusan latar belakang dengan AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "Hapus Halaman",
+      "title": "Hapus Halaman",
+      "subtitle": "Hapus halaman tertentu dari PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "Perbaiki PDF",
+      "title": "Perbaiki PDF",
+      "subtitle": "Coba perbaiki PDF yang rusak atau korup",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "Ganti Audio",
+      "title": "Ganti Audio",
+      "subtitle": "Ganti trek audio video dengan file lain",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "Ganti & Balik Warna",
+      "title": "Ganti & Balik Warna",
+      "subtitle": "Ganti warna tertentu atau balikkan warna",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "Ubah Ukuran",
+      "title": "Ubah Ukuran",
+      "subtitle": "Ubah ukuran berdasarkan piksel, persentase, atau preset media sosial",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop image to resize",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "Ubah Ukuran Video",
+      "title": "Ubah Ukuran Video",
+      "subtitle": "Skalakan video ke resolusi baru atau ukuran preset",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "Restorasi Foto",
+      "title": "Restorasi Foto",
+      "subtitle": "Perbaiki goresan, robekan, dan kerusakan pada foto lama dengan AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "Balik Audio",
+      "title": "Balik Audio",
+      "subtitle": "Putar audio secara terbalik",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "Balik Video",
+      "title": "Balik Video",
+      "subtitle": "Putar klip video secara terbalik",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "Pembuat Nada Dering",
+      "title": "Pembuat Nada Dering",
+      "subtitle": "Buat klip nada dering dari file audio apa pun",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "Putar & Balik",
+      "title": "Putar & Balik",
+      "subtitle": "Putar, balik, dan luruskan gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop image to rotate",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "Putar PDF",
+      "title": "Putar PDF",
+      "subtitle": "Putar halaman dalam PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "Putar Video",
+      "title": "Putar Video",
+      "subtitle": "Putar atau balik video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "Pertajam",
+      "title": "Pertajam",
+      "subtitle": "Pertajam adaptif, unsharp mask, dan pertajam high-pass dengan preset",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "Hapus Keheningan",
+      "title": "Hapus Keheningan",
+      "subtitle": "Hapus bagian hening dari audio",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "Potong Cerdas",
+      "title": "Potong Cerdas",
+      "subtitle": "Pemotongan cerdas berdasarkan subjek, wajah, atau trim",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "Bagi Gambar",
+      "title": "Bagi Gambar",
+      "subtitle": "Bagi gambar menjadi ubin grid atau berdasarkan ukuran piksel dengan pratinjau langsung",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "Pisah Audio",
+      "title": "Pisah Audio",
+      "subtitle": "Pisah audio berdasarkan waktu, bagian sama rata, atau deteksi keheningan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "Pisah CSV",
+      "title": "Pisah CSV",
+      "subtitle": "Pisah CSV menjadi file lebih kecil berdasarkan jumlah baris",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "Pisah PDF",
+      "title": "Pisah PDF",
+      "subtitle": "Ekstrak halaman atau pisah menjadi beberapa bagian",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "Sprite Sheet",
+      "title": "Sprite Sheet",
+      "subtitle": "Gabungkan beberapa gambar menjadi satu grid sprite sheet",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "Stabilkan Video",
+      "title": "Stabilkan Video",
+      "subtitle": "Kurangi guncangan kamera dengan stabilisasi dua tahap",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "Jahit / Gabungkan",
+      "title": "Jahit / Gabungkan",
+      "subtitle": "Gabungkan gambar secara berdampingan, bertumpuk, atau dalam grid",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "Hapus Metadata",
+      "title": "Hapus Metadata",
+      "subtitle": "Hapus EXIF, GPS, dan info kamera",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG ke JPG",
+      "title": "SVG ke JPG",
+      "subtitle": "Konversi SVG ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG ke PNG",
+      "title": "SVG ke PNG",
+      "subtitle": "Konversi SVG ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop SVG to render",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG ke Raster",
+      "title": "SVG ke Raster",
+      "subtitle": "Konversi SVG ke PNG, JPEG, WebP, AVIF, TIFF, GIF, atau HEIF dengan skala dan DPI kustom",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "Overlay Teks",
+      "title": "Overlay Teks",
+      "subtitle": "Tambahkan teks bergaya ke gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF ke JPG",
+      "title": "TIFF ke JPG",
+      "subtitle": "Konversi TIFF ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF ke PDF",
+      "title": "TIFF ke PDF",
+      "subtitle": "Konversi TIFF ke PDF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF ke PNG",
+      "title": "TIFF ke PNG",
+      "subtitle": "Konversi TIFF ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF ke SVG",
+      "title": "TIFF ke SVG",
+      "subtitle": "Konversi TIFF ke SVG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "Konversi ke EPUB",
+      "title": "Konversi ke EPUB",
+      "subtitle": "Konversi file Word, Markdown, HTML, atau teks biasa ke EPUB",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "Transkripsi Audio",
+      "title": "Transkripsi Audio",
+      "subtitle": "Ubah ucapan menjadi teks dengan transkripsi bertenaga AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "Perbaikan Transparansi PNG",
+      "title": "Perbaikan Transparansi PNG",
+      "subtitle": "Perbaiki PNG transparansi palsu dalam satu klik",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "Potong Audio",
+      "title": "Potong Audio",
+      "subtitle": "Potong bagian dari file audio",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "Potong Video",
+      "title": "Potong Video",
+      "subtitle": "Potong klip dari video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "Text to PDF",
+      "title": "Text to PDF",
+      "subtitle": "Online TXT to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "Buka Kunci PDF",
+      "title": "Buka Kunci PDF",
+      "subtitle": "Hapus proteksi kata sandi dari PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "Perbesar Gambar",
+      "title": "Perbesar Gambar",
+      "subtitle": "Peningkatan resolusi super dengan AI",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "Gambar ke SVG",
+      "title": "Gambar ke SVG",
+      "subtitle": "Konversi gambar ke grafis vektor yang dapat diskalakan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "Warna Video",
+      "title": "Warna Video",
+      "subtitle": "Atur kecerahan, kontras, saturasi, dan gamma",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "Normalisasi Audio",
+      "title": "Normalisasi Audio",
+      "subtitle": "Normalisasi volume audio video ke standar siaran",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "Bersihkan Metadata Video",
+      "title": "Bersihkan Metadata Video",
+      "subtitle": "Hapus metadata dari video dan laporkan apa yang ditemukan",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "Kecepatan Video",
+      "title": "Kecepatan Video",
+      "subtitle": "Percepat atau perlambat video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "Video ke Frame",
+      "title": "Video ke Frame",
+      "subtitle": "Ekstrak frame dari video sebagai ZIP berisi gambar",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "Video ke GIF",
+      "title": "Video ke GIF",
+      "subtitle": "Ubah klip video menjadi GIF animasi",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop video to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "Video ke WebP",
+      "title": "Video ke WebP",
+      "subtitle": "Konversi klip video menjadi gambar WebP animasi",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "Vignet",
+      "title": "Vignet",
+      "subtitle": "Tambahkan efek vignette dengan intensitas dan warna yang dapat diatur",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "Atur Volume",
+      "title": "Atur Volume",
+      "subtitle": "Naikkan atau turunkan volume audio dengan gain tetap",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "Watermark Gambar",
+      "title": "Watermark Gambar",
+      "subtitle": "Tumpangkan logo sebagai watermark",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "Watermark PDF",
+      "title": "Watermark PDF",
+      "subtitle": "Tambahkan watermark teks di setiap halaman",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "Watermark Teks",
+      "title": "Watermark Teks",
+      "subtitle": "Tambahkan overlay watermark teks",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "Watermark Video",
+      "title": "Watermark Video",
+      "subtitle": "Terapkan watermark teks pada frame video",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV ke MP3",
+      "title": "WAV ke MP3",
+      "subtitle": "Konversi WAV ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "Gambar Gelombang",
+      "title": "Gambar Gelombang",
+      "subtitle": "Buat visualisasi gelombang sebagai gambar PNG",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM ke MOV",
+      "title": "WEBM ke MOV",
+      "subtitle": "Konversi WEBM ke MOV online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM ke MP3",
+      "title": "WEBM ke MP3",
+      "subtitle": "Konversi WEBM ke MP3 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM ke MP4",
+      "title": "WEBM ke MP4",
+      "subtitle": "Konversi WEBM ke MP4 online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP ke AVIF",
+      "title": "WebP ke AVIF",
+      "subtitle": "Konversi WebP ke AVIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP ke GIF",
+      "title": "WebP ke GIF",
+      "subtitle": "Konversi WebP ke GIF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP ke JPG",
+      "title": "WebP ke JPG",
+      "subtitle": "Konversi WebP ke JPG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP ke PDF",
+      "title": "WebP ke PDF",
+      "subtitle": "Konversi WebP ke PDF online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP ke PNG",
+      "title": "WebP ke PNG",
+      "subtitle": "Konversi WebP ke PNG online. Cepat, gratis, dan privat.",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word ke PDF",
+      "title": "Word ke PDF",
+      "subtitle": "Konversi dokumen Word ke PDF",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML ke CSV",
+      "title": "XML ke CSV",
+      "subtitle": "Ekstrak elemen berulang dari XML ke tabel CSV",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "Konversi antara YAML dan JSON, dua arah",
+      "badge": "Tanpa Instalasi · 0 Unggah ke Server",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "Mesin berbasis web · tanpa instal",
+      "differentiatorsHeadline": "Mengapa SnapCut Memudahkan Pekerjaan di Browser"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,4343 @@
+{
+  "locale": "en",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "Studio Suites",
+    "onDeviceSecurity": "Web Security",
+    "about": "About SNAP CUT",
+    "pricing": "Pricing",
+    "getPro": "Get PRO",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy"
+  },
+  "sidebar": {
+    "categories": "Categories",
+    "toolsCount": "{count} Tools",
+    "catAll": "All Tools",
+    "catAllSub": "All Hub",
+    "catImage": "Image",
+    "catImageSub": "AI Image",
+    "catPdf": "PDF Document",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "Video",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "Audio",
+    "catAudioSub": "High Audio",
+    "catFiles": "Files/Archive",
+    "catFilesSub": "File System",
+    "studioSuites": "Studio Suites",
+    "pipeline": "Pipeline Automation",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "Canvas Photo Editor",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "Browser File Vault",
+    "vaultSub": "Local Vault",
+    "community": "Creator Hub",
+    "communitySub": "C2C Pipeline",
+    "favorites": "My Favorites",
+    "pinnedCount": "{count} Tools Saved",
+    "folderVault": "Custom Folder Vault",
+    "privacyTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "privacyDesc": "Files are processed on our server and automatically deleted after about 1 hour."
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Web Media Converter & AI Background Remover",
+    "description": "Use 254+ web-based media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Web Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "HTTPS Transfer · Auto-Deleted (~1h)",
+    "secCardDesc": "Files are transferred over HTTPS and automatically deleted sequentially after ~1 hour.",
+    "secArchTitle": "File Security & Processing",
+    "secArchDesc": "Processed over HTTPS · auto-deleted after about 1 hour",
+    "secWasmTitle": "Streamlined Web Processing",
+    "secWasmDesc": "Optimized web processing with responsive preview controls",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "On-premise options available on request",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Web Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "PRO Pass Plans",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "29 PDF tools for converting, merging and editing — right in your web browser.",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Media Processing",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "File Security & Processing",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "Single tasks are available within the daily free quota, or you can choose a pass for multi-file batch processing.",
+    "monthly": "Monthly",
+    "yearly": "Annual (Coming Soon)",
+    "discountBadge": "Coming Soon",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "24-hour one-time pass with no daily count limit, batch processing, and instant downloads",
+        "features": [
+          "Daily processing count limit removed for 24 hours",
+          "Multi-file batch processing & 1-click ZIP download",
+          "Instant download without ad wait",
+          "No account required · No auto-renewal",
+          "One-time ₩990 checkout (VAT included)"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "30-day batch processing pass for frequent solo workflows",
+        "features": [
+          "Daily processing count limit removed",
+          "Multi-file batch processing & ZIP download",
+          "Instant download without ad wait",
+          "Access to image, PDF, video, and audio tools"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "Built for teams and high-volume media & document workflows",
+        "features": [
+          "Daily processing count limit removed",
+          "Multi-file batch conversion & ZIP download",
+          "Instant download without ad wait",
+          "Access to image, PDF, video, and audio pipelines"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "Custom workflow consultation for teams and organizations",
+        "features": [
+          "Multi-file batch processing & pipeline tools",
+          "Team workflow and preset setup consultation",
+          "Custom usage terms and scope discussion",
+          "Inquire via the contact page (/contact)"
+        ]
+      }
+    },
+    "securityFooter": "Toss Payments Secure Checkout"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "File Security",
+      "headlinePrefix": "Speed up repetitive media tasks with",
+      "headlineHighlight": "PRO Pass",
+      "headlineSuffix": "Batch Processing",
+      "subtext": "During your active pass period, daily count limits are removed and you can run multi-file batches with instant downloads.",
+      "benefits": [
+        {
+          "title": "Multi-File Batch & ZIP Download",
+          "desc": "Process multiple files at once and download as a ZIP archive"
+        },
+        {
+          "title": "Instant Download Without Ad Wait",
+          "desc": "Save output files immediately upon completion"
+        },
+        {
+          "title": "Daily Processing Limit Removed",
+          "desc": "Run repetitive tasks without daily count limits while active"
+        },
+        {
+          "title": "Image, PDF, Audio & Video Tools",
+          "desc": "Format conversion and multi-step pipeline support"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "PRO 30-Day Pass",
+      "monthly": "Monthly",
+      "yearly": "Annual (Coming Soon)",
+      "save35": "Coming Soon",
+      "perMonth": "/30 days",
+      "yearlyNote": "Annual plan is coming soon · Only the 30-day pass is available now",
+      "monthlyNote": "30-day pass · No auto-renewal · VAT included",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "1-Day Pass ₩990",
+      "stripeOneClick": "Toss Checkout",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "Full refund within 7 days if unused. Once you process any file with the pass, it is non-refundable."
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "SNAP CUT No-Signup Pass",
+      "localBadge": "Web Media Processing",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "Removes the daily count limit and enables instant downloads without ad wait while your pass is active.",
+      "emailLabel": "Email for Receipt",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com (Optional · for receipt)",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "International Payment (Coming Soon)",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[Dev] Open Toss Test Checkout"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "Resets daily at KST midnight: 10 uses for guests, 25 for members.",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24h",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "Get ₩990 1-Day Pass",
+      "midnightNote": "Resets daily at KST midnight: 10 uses for guests, 25 for members.",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "File Security & Processing",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Synced with Web IndexedDB Local Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Web Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Web Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "Ultra-Fast Web Media SaaS",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Official Guide — Web Media Converter & Editor",
+      "badge": "SNAP CUT Official Guide",
+      "h1": "Convert Images, PDFs, Video & Audio in Your Browser",
+      "lead": "Use image, PDF, audio, and video conversion tools without installing desktop software. Files sent to SNAP CUT servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or you can choose a pass for multi-file batch processing."
+        },
+        {
+          "title": "Broad Format Support",
+          "desc": "Convert and edit popular image, PDF, video, audio, and archive formats in one workspace."
+        },
+        {
+          "title": "Multi-Step Pipelines",
+          "desc": "Chain repeated conversion steps together using the Automation Builder (/automate)."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works on desktop and mobile browsers without installing extra software."
+        }
+      ],
+      "matrixTitle": "SNAP CUT Feature Summary",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT",
+      "matrixRows": [
+        [
+          "File Retention",
+          "Long-term cloud storage",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Output Quality",
+          "Forced low-res cap on free tier",
+          "Preserves aspect ratio and chosen format quality options"
+        ],
+        [
+          "Usage & Cost",
+          "Mandatory subscription",
+          "Daily free quota included (optional pass for batch & expanded daily runs)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Can I use SNAP CUT for free?",
+          "a": "Single tasks are available within the daily free quota, and you can optionally choose a pass for multi-file batch processing."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the tool force low-resolution downscaling?",
+          "a": "You can download results according to your selected output format and quality options while preserving aspect ratio."
+        },
+        {
+          "q": "Are there daily usage limits?",
+          "a": "Free usage includes a daily quota, and active passes remove the daily count limit."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Web Local Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Web Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Web Monetization Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web-based engine",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Web Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "SNAP CUT Media Engine",
+    "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools",
+    "badgeLabel": "No Install · Auto-Deleted (~1h)",
+    "ctaDefault": "Run Instantly in Browser",
+    "beforeBadge": "BEFORE",
+    "afterBadge": "AFTER",
+    "beforeLabel": "Original File",
+    "afterLabel": "Optimized Output",
+    "metricTag": "HTTPS · Auto-Delete (~1h)",
+    "colLegacy": "Legacy Cloud Tools",
+    "colSnapcut": "SnapCut Web",
+    "pipelineEyebrow": "WEB ARCHITECTURE",
+    "pipelineTitle": "5-Stage Web Processing Pipeline",
+    "faqEyebrow": "FREQUENTLY ASKED QUESTIONS",
+    "faqTitle": "{toolName} — Key Questions & Answers"
+  },
+  "categories": {
+    "essentials": "Essentials",
+    "adjustments": "Adjustments",
+    "enhance": "Enhance & AI",
+    "watermark": "Watermark & Overlay",
+    "layout": "Layout & Composition",
+    "utilities": "Utilities",
+    "optimization": "Optimization",
+    "format": "Format & Conversion",
+    "video-edit": "Edit",
+    "video-convert": "Convert",
+    "video-effects": "Effects & Compose",
+    "video-subtitles": "Subtitles",
+    "video-metadata": "Metadata",
+    "audio-edit": "Edit",
+    "audio-convert": "Convert",
+    "audio-effects": "Effects & Compose",
+    "audio-metadata": "Metadata",
+    "pdf-organize": "Organize",
+    "pdf-edit": "Edit & Annotate",
+    "pdf-security": "Security",
+    "pdf-optimize": "Optimize",
+    "doc-convert": "Convert",
+    "data": "Files",
+    "archives": "Archives"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC to FLAC",
+      "title": "AAC to FLAC",
+      "subtitle": "Convert AAC to FLAC online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC to MP3",
+      "title": "AAC to MP3",
+      "subtitle": "Convert AAC to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC to WAV",
+      "title": "AAC to WAV",
+      "subtitle": "Convert AAC to WAV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "Adjust Colors",
+      "title": "Adjust Colors",
+      "subtitle": "Brightness, contrast, exposure, saturation, temperature, sharpness, and effects",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "AI Canvas Expand",
+      "title": "AI Canvas Expand",
+      "subtitle": "Expand canvas with AI-powered fill",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "Aspect Pad",
+      "title": "Aspect Pad",
+      "subtitle": "Add solid-color bars to fit a target aspect ratio",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "Audio Channels",
+      "title": "Audio Channels",
+      "subtitle": "Convert between mono, stereo, or swap left and right channels",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "Audio Metadata",
+      "title": "Audio Metadata",
+      "subtitle": "View, edit, or strip audio tags (ID3)",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "Audio Speed",
+      "title": "Audio Speed",
+      "subtitle": "Speed up or slow down audio playback",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "Auto Subtitles",
+      "title": "Auto Subtitles",
+      "subtitle": "Generate subtitle files from video audio tracks",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI to GIF",
+      "title": "AVI to GIF",
+      "subtitle": "Convert AVI to GIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI to MKV",
+      "title": "AVI to MKV",
+      "subtitle": "Convert AVI to MKV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI to MOV",
+      "title": "AVI to MOV",
+      "subtitle": "Convert AVI to MOV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI to MP3",
+      "title": "AVI to MP3",
+      "subtitle": "Convert AVI to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI to MP4",
+      "title": "AVI to MP4",
+      "subtitle": "Convert AVI to MP4 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "Background Replace",
+      "title": "Background Replace",
+      "subtitle": "Replace image background with a solid color",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "Barcode Generator",
+      "title": "Barcode Generator",
+      "subtitle": "Generate barcodes in Code 128, EAN-13, UPC-A, Code 39, ITF-14, and Data Matrix",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "Barcode Reader",
+      "title": "Barcode Reader",
+      "subtitle": "Scan images for QR codes, barcodes, and 2D codes",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "Beautify Screenshot",
+      "title": "Beautify Screenshot",
+      "subtitle": "Add gradient backgrounds, device frames, shadows, and social media sizing to screenshots",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "Blur Background",
+      "title": "Blur Background",
+      "subtitle": "Blur the background while keeping the subject sharp",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "Face / PII Blur",
+      "title": "Face / PII Blur",
+      "subtitle": "Auto-detect and blur faces and sensitive info",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "Blur Pad",
+      "title": "Blur Pad",
+      "subtitle": "Fill bars with a blurred copy of the video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "Booklet PDF",
+      "title": "Booklet PDF",
+      "subtitle": "Arrange pages for folding into a booklet",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "Border & Frame",
+      "title": "Border & Frame",
+      "subtitle": "Add borders, padding, rounded corners, and shadows with one-click presets",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop border to add",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "Bulk Rename",
+      "title": "Bulk Rename",
+      "subtitle": "Rename multiple files with patterns",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "Burn Subtitles",
+      "title": "Burn Subtitles",
+      "subtitle": "Permanently render subtitles onto video frames",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "Change FPS",
+      "title": "Change FPS",
+      "subtitle": "Change the frame rate of a video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "Chart Maker",
+      "title": "Chart Maker",
+      "subtitle": "Create bar, line, or pie charts from CSV or JSON data",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "Circle Crop",
+      "title": "Circle Crop",
+      "subtitle": "Crop image to a centered circle with transparent corners",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "Collage / Grid",
+      "title": "Collage / Grid",
+      "subtitle": "Combine images into beautiful grid collages with 25+ templates",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop collage to create",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "Color Blindness Simulation",
+      "title": "Color Blindness Simulation",
+      "subtitle": "Simulate how images appear with different types of color vision deficiency",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "Color Palette",
+      "title": "Color Palette",
+      "subtitle": "Extract dominant colors from image",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "AI Colorization",
+      "title": "AI Colorization",
+      "subtitle": "Convert black & white photos to full color using AI deep learning models",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "Image Compare",
+      "title": "Image Compare",
+      "subtitle": "Side-by-side comparison of two images",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop images to compare",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "Compare PDF Documents",
+      "title": "Compare PDF Documents",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "Image Composition",
+      "title": "Image Composition",
+      "subtitle": "Layer images with position and opacity",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "Compress",
+      "title": "Compress",
+      "subtitle": "Reduce file size by quality or target size",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop images to compress",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "Compress PDF",
+      "title": "Compress PDF",
+      "subtitle": "Shrink PDF file size",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "Compress Video",
+      "title": "Compress Video",
+      "subtitle": "Shrink video file size with quality control",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "Content-Aware Resize",
+      "title": "Content-Aware Resize",
+      "subtitle": "Intelligently resize images while preserving important content",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "Convert",
+      "title": "Convert",
+      "subtitle": "Convert between image formats",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "Convert Audio",
+      "title": "Convert Audio",
+      "subtitle": "Convert audio between MP3, WAV, OGG, and more",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "Convert Document",
+      "title": "Convert Document",
+      "subtitle": "Convert between Word, OpenDocument, RTF, and plain text formats",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "Convert Presentation",
+      "title": "Convert Presentation",
+      "subtitle": "Convert between PowerPoint and OpenDocument presentation formats",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "Convert Spreadsheet",
+      "title": "Convert Spreadsheet",
+      "subtitle": "Convert between Excel, OpenDocument, and CSV formats. Multi-sheet workbooks export the first sheet to CSV.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "Convert Video",
+      "title": "Convert Video",
+      "subtitle": "Convert videos between MP4, MOV, and WebM",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "Create ZIP",
+      "title": "Create ZIP",
+      "subtitle": "Bundle multiple files into a single ZIP archive",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "Crop",
+      "title": "Crop",
+      "subtitle": "Freeform crop, aspect ratio presets, shape crop",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop image to crop",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "Crop PDF",
+      "title": "Crop PDF",
+      "subtitle": "Crop all pages with a uniform margin",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "Crop Video",
+      "title": "Crop Video",
+      "subtitle": "Crop a region out of a video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV to Excel",
+      "title": "CSV to Excel",
+      "subtitle": "Convert between CSV and Excel (XLSX), both directions",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV to JSON",
+      "title": "CSV to JSON",
+      "subtitle": "Convert between CSV and JSON, both directions",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "Duotone",
+      "title": "Duotone",
+      "subtitle": "Apply a two-color duotone effect with custom shadow and highlight colors",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "Edit Metadata",
+      "title": "Edit Metadata",
+      "subtitle": "Edit EXIF, IPTC, XMP, GPS, keywords, and dates",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "Embed Subtitles",
+      "title": "Embed Subtitles",
+      "subtitle": "Mux a subtitle track into the video container",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "Face Enhancement",
+      "title": "Face Enhancement",
+      "subtitle": "Restore and enhance faces with AI",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS to JPG",
+      "title": "EPS to JPG",
+      "subtitle": "Convert EPS to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS to PDF",
+      "title": "EPS to PDF",
+      "subtitle": "Convert EPS to PDF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS to PNG",
+      "title": "EPS to PNG",
+      "subtitle": "Convert EPS to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS to SVG",
+      "title": "EPS to SVG",
+      "subtitle": "Convert EPS to SVG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "Convert EPUB",
+      "title": "Convert EPUB",
+      "subtitle": "Convert an EPUB to PDF, DOCX, HTML, or Markdown. Remote resources inside the book are not fetched.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "Object Eraser",
+      "title": "Object Eraser",
+      "subtitle": "Remove unwanted objects with AI",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel to CSV",
+      "title": "Excel to CSV",
+      "subtitle": "Convert Excel to CSV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel to PDF",
+      "title": "Excel to PDF",
+      "subtitle": "Convert spreadsheets to PDF. Wide sheets may paginate across multiple pages.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "Extract Audio",
+      "title": "Extract Audio",
+      "subtitle": "Pull the audio track out of a video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "Extract Pages",
+      "title": "Extract Pages",
+      "subtitle": "Pull selected pages into a new PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "Extract Subtitles",
+      "title": "Extract Subtitles",
+      "subtitle": "Pull the subtitle track out of a video as an SRT file",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "Extract ZIP",
+      "title": "Extract ZIP",
+      "subtitle": "Safely extract files from a ZIP archive with bomb protection. Single-file archives return the file directly.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "Fade Audio",
+      "title": "Fade Audio",
+      "subtitle": "Add fade-in and fade-out effects to audio",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "Favicon Generator",
+      "title": "Favicon Generator",
+      "subtitle": "Generate all favicon and app icon sizes",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "Find Duplicates",
+      "title": "Find Duplicates",
+      "subtitle": "Detect duplicate and near-duplicate images",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC to MP3",
+      "title": "FLAC to MP3",
+      "subtitle": "Convert FLAC to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "Flatten PDF",
+      "title": "Flatten PDF",
+      "subtitle": "Bake forms and annotations into page content",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF to JPG",
+      "title": "GIF to JPG",
+      "subtitle": "Convert GIF to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF to MOV",
+      "title": "GIF to MOV",
+      "subtitle": "Convert GIF to MOV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF to MP4",
+      "title": "GIF to MP4",
+      "subtitle": "Convert GIF to MP4 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF to PDF",
+      "title": "GIF to PDF",
+      "subtitle": "Convert GIF to PDF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF to PNG",
+      "title": "GIF to PNG",
+      "subtitle": "Convert GIF to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF to Video",
+      "title": "GIF to Video",
+      "subtitle": "Convert an animated GIF into an MP4 or WebM video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF to WEBM",
+      "title": "GIF to WEBM",
+      "subtitle": "Convert GIF to WEBM online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "GIF Tools",
+      "title": "GIF Tools",
+      "subtitle": "Resize, optimize, change speed, reverse, extract frames, and rotate animated GIFs",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "GIF/WebP Converter",
+      "title": "GIF/WebP Converter",
+      "subtitle": "Convert animated GIF to WebP and vice versa, preserving all frames",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "Grayscale PDF",
+      "title": "Grayscale PDF",
+      "subtitle": "Convert all colors to grayscale",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC to AVIF",
+      "title": "HEIC to AVIF",
+      "subtitle": "Convert HEIC to AVIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC to JPG",
+      "title": "HEIC to JPG",
+      "subtitle": "Convert HEIC to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC to PDF",
+      "title": "HEIC to PDF",
+      "subtitle": "Convert HEIC to PDF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC to PNG",
+      "title": "HEIC to PNG",
+      "subtitle": "Convert HEIC to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "Histogram",
+      "title": "Histogram",
+      "subtitle": "Generate an RGB histogram chart from an image",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML to Image",
+      "title": "HTML to Image",
+      "subtitle": "Capture webpages as high-quality images",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML to PDF",
+      "title": "HTML to PDF",
+      "subtitle": "Convert an HTML file to PDF. Remote resources are disabled for privacy.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "Image Enhancement",
+      "title": "Image Enhancement",
+      "subtitle": "One-click auto-improve with smart exposure, contrast, color, and sharpness correction",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "Image Pad",
+      "title": "Image Pad",
+      "subtitle": "Pad image to a target aspect ratio with a solid color background",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "Image to Base64",
+      "title": "Image to Base64",
+      "subtitle": "Convert images to base64 strings for embedding in HTML, CSS, and more",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop image to encode",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "Image to PDF",
+      "title": "Image to PDF",
+      "subtitle": "Combine images into a PDF document",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop images to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "Images to Video",
+      "title": "Images to Video",
+      "subtitle": "Turn a set of images into a slideshow video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "Image Info",
+      "title": "Image Info",
+      "subtitle": "View all metadata and image properties",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG to AVIF",
+      "title": "JPG to AVIF",
+      "subtitle": "Convert JPG to AVIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG to EPS",
+      "title": "JPG to EPS",
+      "subtitle": "Convert JPG to EPS online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG to GIF",
+      "title": "JPG to GIF",
+      "subtitle": "Convert JPG to GIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG to PDF",
+      "title": "JPG to PDF",
+      "subtitle": "Convert JPG to PDF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG to PNG",
+      "title": "JPG to PNG",
+      "subtitle": "Convert JPG to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG to SVG",
+      "title": "JPG to SVG",
+      "subtitle": "Convert JPG to SVG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG to TIFF",
+      "title": "JPG to TIFF",
+      "subtitle": "Convert JPG to TIFF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG to WebP",
+      "title": "JPG to WebP",
+      "subtitle": "Convert JPG to WebP online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON to XML",
+      "title": "JSON to XML",
+      "subtitle": "Convert between JSON and XML, both directions",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "Web-Optimize PDF",
+      "title": "Web-Optimize PDF",
+      "subtitle": "Linearize a PDF for fast web viewing",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "Loop Video",
+      "title": "Loop Video",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "LQIP Placeholder",
+      "title": "LQIP Placeholder",
+      "subtitle": "Generate a tiny low-quality image placeholder with base64 data URI",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A to MP3",
+      "title": "M4A to MP3",
+      "subtitle": "Convert M4A to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A to WAV",
+      "title": "M4A to WAV",
+      "subtitle": "Convert M4A to WAV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown to Word",
+      "title": "Markdown to Word",
+      "subtitle": "Convert a Markdown file to a Word document (DOCX)",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown to HTML",
+      "title": "Markdown to HTML",
+      "subtitle": "Convert a Markdown file to a standalone HTML page. Remote images in the source are left as-is in the output.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop MD to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown to PDF",
+      "title": "Markdown to PDF",
+      "subtitle": "Convert a Markdown file to a styled PDF. Remote resources are disabled for privacy.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "Meme Generator",
+      "title": "Meme Generator",
+      "subtitle": "Create memes with popular templates or your own images. Classic Impact-style text with customizable fonts, colors, and positioning.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop meme to create",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "Merge Audio",
+      "title": "Merge Audio",
+      "subtitle": "Combine multiple audio files into one",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "Merge CSVs",
+      "title": "Merge CSVs",
+      "subtitle": "Combine multiple CSV or TSV files with matching columns into one",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "Merge PDFs",
+      "title": "Merge PDFs",
+      "subtitle": "Combine multiple PDFs into one",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "Merge Videos",
+      "title": "Merge Videos",
+      "subtitle": "Join multiple video clips into one file",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV to AVI",
+      "title": "MKV to AVI",
+      "subtitle": "Convert MKV to AVI online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV to GIF",
+      "title": "MKV to GIF",
+      "subtitle": "Convert MKV to GIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV to MOV",
+      "title": "MKV to MOV",
+      "subtitle": "Convert MKV to MOV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV to MP3",
+      "title": "MKV to MP3",
+      "subtitle": "Convert MKV to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV to MP4",
+      "title": "MKV to MP4",
+      "subtitle": "Convert MKV to MP4 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV to AVI",
+      "title": "MOV to AVI",
+      "subtitle": "Convert MOV to AVI online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV to GIF",
+      "title": "MOV to GIF",
+      "subtitle": "Convert MOV to GIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV to MP3",
+      "title": "MOV to MP3",
+      "subtitle": "Convert MOV to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV to MP4",
+      "title": "MOV to MP4",
+      "subtitle": "Convert MOV to MP4 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV to WAV",
+      "title": "MOV to WAV",
+      "subtitle": "Convert MOV to WAV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 to WAV",
+      "title": "MP3 to WAV",
+      "subtitle": "Convert MP3 to WAV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 to AVI",
+      "title": "MP4 to AVI",
+      "subtitle": "Convert MP4 to AVI online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 to GIF",
+      "title": "MP4 to GIF",
+      "subtitle": "Convert MP4 to GIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 to MOV",
+      "title": "MP4 to MOV",
+      "subtitle": "Convert MP4 to MOV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 to MP3",
+      "title": "MP4 to MP3",
+      "subtitle": "Convert MP4 to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 to OGG",
+      "title": "MP4 to OGG",
+      "subtitle": "Convert MP4 to OGG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 to WAV",
+      "title": "MP4 to WAV",
+      "subtitle": "Convert MP4 to WAV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 to WEBM",
+      "title": "MP4 to WEBM",
+      "subtitle": "Convert MP4 to WEBM online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "Mute Video",
+      "title": "Mute Video",
+      "subtitle": "Remove the audio track from a video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "Noise Reduction",
+      "title": "Noise Reduction",
+      "subtitle": "Reduce background noise with FFT-based denoising",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "Noise Removal",
+      "title": "Noise Removal",
+      "subtitle": "AI-powered noise and grain removal",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "Normalize Audio",
+      "title": "Normalize Audio",
+      "subtitle": "Even out loudness to broadcast standard levels",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "N-up PDF",
+      "title": "N-up PDF",
+      "subtitle": "Arrange multiple pages per sheet",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "Extract Text from Image (OCR)",
+      "title": "Extract Text from Image (OCR)",
+      "subtitle": "Extract text from images with AI-powered accuracy",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop text to extract",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "PDF OCR",
+      "title": "PDF OCR",
+      "subtitle": "Extract text from PDF documents using AI-powered OCR",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG to MP3",
+      "title": "OGG to MP3",
+      "subtitle": "Convert OGG to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG to WAV",
+      "title": "OGG to WAV",
+      "subtitle": "Convert OGG to WAV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "Optimize for Web",
+      "title": "Optimize for Web",
+      "subtitle": "Optimize images for web with format conversion, quality control, and live preview",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "Organize PDF",
+      "title": "Organize PDF",
+      "subtitle": "Reorder pages with an explicit page order",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "Passport Photo",
+      "title": "Passport Photo",
+      "subtitle": "Create government-compliant passport, visa, and ID photos with auto face detection",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop passport to crop",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "PDF Metadata",
+      "title": "PDF Metadata",
+      "subtitle": "Read and write PDF document metadata",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "PDF Page Numbers",
+      "title": "PDF Page Numbers",
+      "subtitle": "Add page numbers to every page",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF to Excel",
+      "title": "PDF to Excel",
+      "subtitle": "Online PDF to Excel converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop tables to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF to HTML",
+      "title": "PDF to HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF to Image",
+      "title": "PDF to Image",
+      "subtitle": "Convert PDF pages to images",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop pages to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF to JPG",
+      "title": "PDF to JPG",
+      "subtitle": "Convert PDF to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF to PNG",
+      "title": "PDF to PNG",
+      "subtitle": "Convert PDF to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF to PowerPoint",
+      "title": "PDF to PowerPoint",
+      "subtitle": "Online PDF to PPT converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop slides to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF to Text",
+      "title": "PDF to Text",
+      "subtitle": "Extract plain text from a PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF to TIFF",
+      "title": "PDF to TIFF",
+      "subtitle": "Convert PDF to TIFF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF to Word",
+      "title": "PDF to Word",
+      "subtitle": "Best for text-based PDFs; scanned pages need OCR",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF to XML",
+      "title": "PDF to XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "PDF/A Convert",
+      "title": "PDF/A Convert",
+      "subtitle": "Convert to archival PDF/A-2",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "Perspective Crop",
+      "title": "Perspective Crop",
+      "subtitle": "4-point perspective warp and document scanner for askew photos",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop skewed document here to straighten",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "Pitch Shift",
+      "title": "Pitch Shift",
+      "subtitle": "Raise or lower pitch by semitones without changing speed",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "Pixelate",
+      "title": "Pixelate",
+      "subtitle": "Apply a pixelation effect to the full image or a specific region",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG to AVIF",
+      "title": "PNG to AVIF",
+      "subtitle": "Convert PNG to AVIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG to EPS",
+      "title": "PNG to EPS",
+      "subtitle": "Convert PNG to EPS online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG to GIF",
+      "title": "PNG to GIF",
+      "subtitle": "Convert PNG to GIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG to JPG",
+      "title": "PNG to JPG",
+      "subtitle": "Convert PNG to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG to PDF",
+      "title": "PNG to PDF",
+      "subtitle": "Convert PNG to PDF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG to SVG",
+      "title": "PNG to SVG",
+      "subtitle": "Convert PNG to SVG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG to TIFF",
+      "title": "PNG to TIFF",
+      "subtitle": "Convert PNG to TIFF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG to WebP",
+      "title": "PNG to WebP",
+      "subtitle": "Convert PNG to WebP online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Convert presentations to PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Online PPTX to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "Protect PDF",
+      "title": "Protect PDF",
+      "subtitle": "Add password protection (AES-256 encryption)",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD to JPG",
+      "title": "PSD to JPG",
+      "subtitle": "Convert PSD to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD to PNG",
+      "title": "PSD to PNG",
+      "subtitle": "Convert PSD to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD to SVG",
+      "title": "PSD to SVG",
+      "subtitle": "Convert PSD to SVG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "QR Code Generator",
+      "title": "QR Code Generator",
+      "subtitle": "Generate styled QR codes with custom colors, patterns, and logos",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "Red Eye Removal",
+      "title": "Red Eye Removal",
+      "subtitle": "AI-powered red eye detection and correction for flash photos",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "Redact PDF",
+      "title": "Redact PDF",
+      "subtitle": "Permanently remove text occurrences (verified true redaction)",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "Remove Background",
+      "title": "Remove Background",
+      "subtitle": "AI-powered background removal",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "Remove Pages",
+      "title": "Remove Pages",
+      "subtitle": "Delete specific pages from a PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "Repair PDF",
+      "title": "Repair PDF",
+      "subtitle": "Attempt to repair a damaged or corrupted PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "Replace Audio",
+      "title": "Replace Audio",
+      "subtitle": "Swap the audio track of a video with another file",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "Replace & Invert Color",
+      "title": "Replace & Invert Color",
+      "subtitle": "Replace specific colors or invert",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "Resize",
+      "title": "Resize",
+      "subtitle": "Resize by pixels, percentage, or social media presets",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop image to resize",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "Resize Video",
+      "title": "Resize Video",
+      "subtitle": "Scale a video to a new resolution or preset size",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "Photo Restoration",
+      "title": "Photo Restoration",
+      "subtitle": "Fix scratches, tears, and damage on old photos with AI",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "Reverse Audio",
+      "title": "Reverse Audio",
+      "subtitle": "Play audio backwards",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "Reverse Video",
+      "title": "Reverse Video",
+      "subtitle": "Play a video clip backwards",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "Ringtone Maker",
+      "title": "Ringtone Maker",
+      "subtitle": "Create a ringtone clip from any audio file",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "Rotate & Flip",
+      "title": "Rotate & Flip",
+      "subtitle": "Rotate, flip, and straighten images",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop image to rotate",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "Rotate PDF",
+      "title": "Rotate PDF",
+      "subtitle": "Rotate pages in a PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "Rotate Video",
+      "title": "Rotate Video",
+      "subtitle": "Rotate or flip a video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "Sharpening",
+      "title": "Sharpening",
+      "subtitle": "Adaptive, unsharp mask, and high-pass sharpening with presets",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "Silence Removal",
+      "title": "Silence Removal",
+      "subtitle": "Strip silent sections from audio",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "Smart Crop",
+      "title": "Smart Crop",
+      "subtitle": "Smart subject, face, or trim-based cropping",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "Image Splitting",
+      "title": "Image Splitting",
+      "subtitle": "Split images into grid tiles or by pixel size with live preview",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "Split Audio",
+      "title": "Split Audio",
+      "subtitle": "Split audio by time, equal parts, or silence detection",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "Split CSV",
+      "title": "Split CSV",
+      "subtitle": "Split a CSV into smaller files by row count",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "Split PDF",
+      "title": "Split PDF",
+      "subtitle": "Extract pages or split into parts",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "Sprite Sheet",
+      "title": "Sprite Sheet",
+      "subtitle": "Combine multiple images into a single sprite sheet grid",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "Stabilize Video",
+      "title": "Stabilize Video",
+      "subtitle": "Reduce camera shake with two-pass stabilization",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "Stitch / Combine",
+      "title": "Stitch / Combine",
+      "subtitle": "Join images side by side, stacked, or in a grid",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "Remove Metadata",
+      "title": "Remove Metadata",
+      "subtitle": "Remove EXIF, GPS, and camera info",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG to JPG",
+      "title": "SVG to JPG",
+      "subtitle": "Convert SVG to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG to PNG",
+      "title": "SVG to PNG",
+      "subtitle": "Convert SVG to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop SVG to render",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG to Raster",
+      "title": "SVG to Raster",
+      "subtitle": "Convert SVG to PNG, JPEG, WebP, AVIF, TIFF, GIF, or HEIF at custom scale and DPI",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "Text Overlay",
+      "title": "Text Overlay",
+      "subtitle": "Add styled text to images",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF to JPG",
+      "title": "TIFF to JPG",
+      "subtitle": "Convert TIFF to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF to PDF",
+      "title": "TIFF to PDF",
+      "subtitle": "Convert TIFF to PDF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF to PNG",
+      "title": "TIFF to PNG",
+      "subtitle": "Convert TIFF to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF to SVG",
+      "title": "TIFF to SVG",
+      "subtitle": "Convert TIFF to SVG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "Convert to EPUB",
+      "title": "Convert to EPUB",
+      "subtitle": "Convert Word, Markdown, HTML, or plain text files to EPUB",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "Transcribe Audio",
+      "title": "Transcribe Audio",
+      "subtitle": "Convert speech to text with AI-powered transcription",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "PNG Transparency Fixer",
+      "title": "PNG Transparency Fixer",
+      "subtitle": "Fix fake transparent PNGs in one click",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "Trim Audio",
+      "title": "Trim Audio",
+      "subtitle": "Cut a section out of an audio file",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "Trim Video",
+      "title": "Trim Video",
+      "subtitle": "Cut a clip out of a video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "Text to PDF",
+      "title": "Text to PDF",
+      "subtitle": "Online TXT to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "Unlock PDF",
+      "title": "Unlock PDF",
+      "subtitle": "Remove password protection from a PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "Image Upscaling",
+      "title": "Image Upscaling",
+      "subtitle": "AI super-resolution enhancement",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "Image to SVG",
+      "title": "Image to SVG",
+      "subtitle": "Convert images to scalable vector graphics",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "Video Color",
+      "title": "Video Color",
+      "subtitle": "Adjust brightness, contrast, saturation, and gamma",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "Normalize Audio",
+      "title": "Normalize Audio",
+      "subtitle": "Normalize video audio volume to broadcast standard",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "Clean Video Metadata",
+      "title": "Clean Video Metadata",
+      "subtitle": "Strip metadata from a video and report what was found",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "Video Speed",
+      "title": "Video Speed",
+      "subtitle": "Speed up or slow down a video",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "Video to Frames",
+      "title": "Video to Frames",
+      "subtitle": "Extract frames from a video as a ZIP of images",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "Video to GIF",
+      "title": "Video to GIF",
+      "subtitle": "Turn a video clip into an animated GIF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop video to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "Video to WebP",
+      "title": "Video to WebP",
+      "subtitle": "Convert a video clip into an animated WebP image",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "Vignette",
+      "title": "Vignette",
+      "subtitle": "Add a vignette effect with adjustable strength and color",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "Volume Adjust",
+      "title": "Volume Adjust",
+      "subtitle": "Increase or decrease audio volume by a fixed gain",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "Image Watermark",
+      "title": "Image Watermark",
+      "subtitle": "Overlay a logo as watermark",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "Watermark PDF",
+      "title": "Watermark PDF",
+      "subtitle": "Add a text watermark to every page",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "Text Watermark",
+      "title": "Text Watermark",
+      "subtitle": "Add text watermark overlay",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "Watermark Video",
+      "title": "Watermark Video",
+      "subtitle": "Burn a text watermark onto video frames",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV to MP3",
+      "title": "WAV to MP3",
+      "subtitle": "Convert WAV to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "Waveform Image",
+      "title": "Waveform Image",
+      "subtitle": "Generate a waveform visualization as a PNG image",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM to MOV",
+      "title": "WEBM to MOV",
+      "subtitle": "Convert WEBM to MOV online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM to MP3",
+      "title": "WEBM to MP3",
+      "subtitle": "Convert WEBM to MP3 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM to MP4",
+      "title": "WEBM to MP4",
+      "subtitle": "Convert WEBM to MP4 online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP to AVIF",
+      "title": "WebP to AVIF",
+      "subtitle": "Convert WebP to AVIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP to GIF",
+      "title": "WebP to GIF",
+      "subtitle": "Convert WebP to GIF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP to JPG",
+      "title": "WebP to JPG",
+      "subtitle": "Convert WebP to JPG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP to PDF",
+      "title": "WebP to PDF",
+      "subtitle": "Convert WebP to PDF online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP to PNG",
+      "title": "WebP to PNG",
+      "subtitle": "Convert WebP to PNG online. Fast, free, private, no signup.",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word to PDF",
+      "title": "Word to PDF",
+      "subtitle": "Convert Word documents to PDF",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML to CSV",
+      "title": "XML to CSV",
+      "subtitle": "Extract repeating elements from XML into a CSV table",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "Convert between YAML and JSON, both directions",
+      "badge": "No Install · Auto-Deleted (~1h)",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "SNAP CUT Media Engine",
+      "differentiatorsHeadline": "Why SnapCut Web Outperforms Legacy Cloud Tools"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}

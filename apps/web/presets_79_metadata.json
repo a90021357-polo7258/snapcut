@@ -1,0 +1,666 @@
+[
+  {
+    "id": "aac-to-flac",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "aac",
+    "to": "flac"
+  },
+  {
+    "id": "aac-to-mp3",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "aac",
+    "to": "mp3"
+  },
+  {
+    "id": "aac-to-wav",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "aac",
+    "to": "wav"
+  },
+  {
+    "id": "avi-to-gif",
+    "base": "video-to-gif",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "avi",
+    "to": "gif"
+  },
+  {
+    "id": "avi-to-mkv",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "avi",
+    "to": "mkv"
+  },
+  {
+    "id": "avi-to-mov",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "avi",
+    "to": "mov"
+  },
+  {
+    "id": "avi-to-mp3",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "avi",
+    "to": "mp3"
+  },
+  {
+    "id": "avi-to-mp4",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "avi",
+    "to": "mp4"
+  },
+  {
+    "id": "eps-to-jpg",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "eps",
+    "to": "jpg"
+  },
+  {
+    "id": "eps-to-pdf",
+    "base": "image-to-pdf",
+    "category": "pdf",
+    "archetype": "pdf-doc",
+    "from": "eps",
+    "to": "pdf"
+  },
+  {
+    "id": "eps-to-png",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "eps",
+    "to": "png"
+  },
+  {
+    "id": "eps-to-svg",
+    "base": "vectorize",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "eps",
+    "to": "svg"
+  },
+  {
+    "id": "excel-to-csv",
+    "base": "convert-spreadsheet",
+    "category": "files",
+    "archetype": "file-diff",
+    "from": "excel",
+    "to": "csv"
+  },
+  {
+    "id": "flac-to-mp3",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "flac",
+    "to": "mp3"
+  },
+  {
+    "id": "gif-to-jpg",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "gif",
+    "to": "jpg"
+  },
+  {
+    "id": "gif-to-mov",
+    "base": "gif-to-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "gif",
+    "to": "mov"
+  },
+  {
+    "id": "gif-to-mp4",
+    "base": "gif-to-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "gif",
+    "to": "mp4"
+  },
+  {
+    "id": "gif-to-pdf",
+    "base": "image-to-pdf",
+    "category": "pdf",
+    "archetype": "pdf-doc",
+    "from": "gif",
+    "to": "pdf"
+  },
+  {
+    "id": "gif-to-png",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "gif",
+    "to": "png"
+  },
+  {
+    "id": "gif-to-webm",
+    "base": "gif-to-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "gif",
+    "to": "webm"
+  },
+  {
+    "id": "heic-to-avif",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "heic",
+    "to": "avif"
+  },
+  {
+    "id": "heic-to-jpg",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "heic",
+    "to": "jpg"
+  },
+  {
+    "id": "heic-to-pdf",
+    "base": "image-to-pdf",
+    "category": "pdf",
+    "archetype": "pdf-doc",
+    "from": "heic",
+    "to": "pdf"
+  },
+  {
+    "id": "heic-to-png",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "heic",
+    "to": "png"
+  },
+  {
+    "id": "jpg-to-avif",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "jpg",
+    "to": "avif"
+  },
+  {
+    "id": "jpg-to-eps",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "jpg",
+    "to": "eps"
+  },
+  {
+    "id": "jpg-to-gif",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "jpg",
+    "to": "gif"
+  },
+  {
+    "id": "jpg-to-pdf",
+    "base": "image-to-pdf",
+    "category": "pdf",
+    "archetype": "pdf-doc",
+    "from": "jpg",
+    "to": "pdf"
+  },
+  {
+    "id": "jpg-to-png",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "jpg",
+    "to": "png"
+  },
+  {
+    "id": "jpg-to-svg",
+    "base": "vectorize",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "jpg",
+    "to": "svg"
+  },
+  {
+    "id": "jpg-to-tiff",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "jpg",
+    "to": "tiff"
+  },
+  {
+    "id": "jpg-to-webp",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "jpg",
+    "to": "webp"
+  },
+  {
+    "id": "m4a-to-mp3",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "m4a",
+    "to": "mp3"
+  },
+  {
+    "id": "m4a-to-wav",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "m4a",
+    "to": "wav"
+  },
+  {
+    "id": "mkv-to-avi",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mkv",
+    "to": "avi"
+  },
+  {
+    "id": "mkv-to-gif",
+    "base": "video-to-gif",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mkv",
+    "to": "gif"
+  },
+  {
+    "id": "mkv-to-mov",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mkv",
+    "to": "mov"
+  },
+  {
+    "id": "mkv-to-mp3",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "mkv",
+    "to": "mp3"
+  },
+  {
+    "id": "mkv-to-mp4",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mkv",
+    "to": "mp4"
+  },
+  {
+    "id": "mov-to-avi",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mov",
+    "to": "avi"
+  },
+  {
+    "id": "mov-to-gif",
+    "base": "video-to-gif",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mov",
+    "to": "gif"
+  },
+  {
+    "id": "mov-to-mp3",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "mov",
+    "to": "mp3"
+  },
+  {
+    "id": "mov-to-mp4",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mov",
+    "to": "mp4"
+  },
+  {
+    "id": "mov-to-wav",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "mov",
+    "to": "wav"
+  },
+  {
+    "id": "mp3-to-wav",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "mp3",
+    "to": "wav"
+  },
+  {
+    "id": "mp4-to-avi",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mp4",
+    "to": "avi"
+  },
+  {
+    "id": "mp4-to-gif",
+    "base": "video-to-gif",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mp4",
+    "to": "gif"
+  },
+  {
+    "id": "mp4-to-mov",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mp4",
+    "to": "mov"
+  },
+  {
+    "id": "mp4-to-mp3",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "mp4",
+    "to": "mp3"
+  },
+  {
+    "id": "mp4-to-ogg",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "mp4",
+    "to": "ogg"
+  },
+  {
+    "id": "mp4-to-wav",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "mp4",
+    "to": "wav"
+  },
+  {
+    "id": "mp4-to-webm",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "mp4",
+    "to": "webm"
+  },
+  {
+    "id": "ogg-to-mp3",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "ogg",
+    "to": "mp3"
+  },
+  {
+    "id": "ogg-to-wav",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "ogg",
+    "to": "wav"
+  },
+  {
+    "id": "pdf-to-jpg",
+    "base": "pdf-to-image",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "pdf",
+    "to": "jpg"
+  },
+  {
+    "id": "pdf-to-png",
+    "base": "pdf-to-image",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "pdf",
+    "to": "png"
+  },
+  {
+    "id": "pdf-to-tiff",
+    "base": "pdf-to-image",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "pdf",
+    "to": "tiff"
+  },
+  {
+    "id": "png-to-avif",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "png",
+    "to": "avif"
+  },
+  {
+    "id": "png-to-eps",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "png",
+    "to": "eps"
+  },
+  {
+    "id": "png-to-gif",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "png",
+    "to": "gif"
+  },
+  {
+    "id": "png-to-jpg",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "png",
+    "to": "jpg"
+  },
+  {
+    "id": "png-to-pdf",
+    "base": "image-to-pdf",
+    "category": "pdf",
+    "archetype": "pdf-doc",
+    "from": "png",
+    "to": "pdf"
+  },
+  {
+    "id": "png-to-svg",
+    "base": "vectorize",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "png",
+    "to": "svg"
+  },
+  {
+    "id": "png-to-tiff",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "png",
+    "to": "tiff"
+  },
+  {
+    "id": "png-to-webp",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "png",
+    "to": "webp"
+  },
+  {
+    "id": "psd-to-jpg",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "psd",
+    "to": "jpg"
+  },
+  {
+    "id": "psd-to-png",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "psd",
+    "to": "png"
+  },
+  {
+    "id": "psd-to-svg",
+    "base": "vectorize",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "psd",
+    "to": "svg"
+  },
+  {
+    "id": "svg-to-jpg",
+    "base": "svg-to-raster",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "svg",
+    "to": "jpg"
+  },
+  {
+    "id": "svg-to-png",
+    "base": "svg-to-raster",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "svg",
+    "to": "png"
+  },
+  {
+    "id": "tiff-to-jpg",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "tiff",
+    "to": "jpg"
+  },
+  {
+    "id": "tiff-to-pdf",
+    "base": "image-to-pdf",
+    "category": "pdf",
+    "archetype": "pdf-doc",
+    "from": "tiff",
+    "to": "pdf"
+  },
+  {
+    "id": "tiff-to-png",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "tiff",
+    "to": "png"
+  },
+  {
+    "id": "tiff-to-svg",
+    "base": "vectorize",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "tiff",
+    "to": "svg"
+  },
+  {
+    "id": "wav-to-mp3",
+    "base": "convert-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "wav",
+    "to": "mp3"
+  },
+  {
+    "id": "webm-to-mov",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "webm",
+    "to": "mov"
+  },
+  {
+    "id": "webm-to-mp3",
+    "base": "extract-audio",
+    "category": "audio",
+    "archetype": "audio-wave",
+    "from": "webm",
+    "to": "mp3"
+  },
+  {
+    "id": "webm-to-mp4",
+    "base": "convert-video",
+    "category": "video",
+    "archetype": "video-player",
+    "from": "webm",
+    "to": "mp4"
+  },
+  {
+    "id": "webp-to-avif",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "webp",
+    "to": "avif"
+  },
+  {
+    "id": "webp-to-gif",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "webp",
+    "to": "gif"
+  },
+  {
+    "id": "webp-to-jpg",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "webp",
+    "to": "jpg"
+  },
+  {
+    "id": "webp-to-pdf",
+    "base": "image-to-pdf",
+    "category": "pdf",
+    "archetype": "pdf-doc",
+    "from": "webp",
+    "to": "pdf"
+  },
+  {
+    "id": "webp-to-png",
+    "base": "convert",
+    "category": "image",
+    "archetype": "image-slider",
+    "from": "webp",
+    "to": "png"
+  }
+]

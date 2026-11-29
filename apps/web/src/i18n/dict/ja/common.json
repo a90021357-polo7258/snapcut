@@ -1,0 +1,4369 @@
+{
+  "locale": "ja",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "スタジオスイート",
+    "onDeviceSecurity": "HTTPSセキュリティ",
+    "about": "SNAP CUTについて",
+    "pricing": "料金プラン",
+    "getPro": "PROを始める",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "cookies": "クッキーポリシー"
+  },
+  "sidebar": {
+    "categories": "ツールカテゴリー",
+    "toolsCount": "{count}個のツール",
+    "catAll": "すべてのツール",
+    "catAllSub": "All Hub",
+    "catImage": "画像",
+    "catImageSub": "AI Image",
+    "catPdf": "PDF文書",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "動画",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "音声",
+    "catAudioSub": "High Audio",
+    "catFiles": "ファイル/圧縮",
+    "catFilesSub": "File System",
+    "studioSuites": "スタジオスイート",
+    "pipeline": "パイプライン自動化",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "キャンバスフォトエディター",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "オフラインファイル保管庫",
+    "vaultSub": "Local Vault",
+    "community": "クリエイター広場",
+    "communitySub": "C2C Pipeline",
+    "favorites": "お気に入り",
+    "pinnedCount": "{count}個のツール保管中",
+    "folderVault": "カスタムフォルダ保管庫",
+    "privacyTitle": "HTTPS転送・約1時間後自動削除",
+    "privacyDesc": "ファイルはサーバーで処理され、約1時間後に順次自動削除されます。"
+  },
+  "meta": {
+    "title": "SNAP CUT — 250+ オンラインメディア変換＆AI背景透過スイート",
+    "description": "AI背景透過、PDF編集、フォトエディタ、高画質化など250以上のメディアツールをインストール不要でWebブラウザから利用できます。",
+    "ogTitle": "SNAP CUT — 250+ オンラインメディアスタジオ",
+    "ogDescription": "HTTPS暗号化転送・約1時間後自動削除。インストール不要のオンラインメディアツール。"
+  },
+  "navDropdown": {
+    "openMenu": "メニューを開く",
+    "studioBadge": "STUDIO SUITES · ワークスペース",
+    "creatorPowerBadge": "クリエイター向けパワー機能",
+    "aboutBadge": "サービス案内・信頼性",
+    "automateTitle": "パイプライン自動化",
+    "automateSub": "4-Step メディア一括連携",
+    "automateDesc": "4-Step メディア連続処理＆大量バッチ自動化",
+    "editorTitle": "キャンバスフォトエディタ",
+    "editorSub": "本格レイヤー画像編集スタジオ",
+    "editorDesc": "プロ仕様のレイヤー編集・フィルター＆マスク機能",
+    "vaultTitle": "オフラインファイル保管庫",
+    "vaultSub": "ブラウザ内 IndexedDB 保管庫",
+    "vaultDesc": "ブラウザ内IndexedDBに保存されるローカルメディア保管庫",
+    "communityTitle": "クリエイター広場",
+    "communitySub": "実践パイプラインをワンクリック複製＆共有",
+    "communityDesc": "実践メディアパイプライン複製＆ノウハウ共有",
+    "pipelinesTitle": "パイプライン管理",
+    "pipelinesDesc": "記事アンロック、リアルタイム指標＆ワンクリック連携",
+    "sidebarHint": "254個の単体ツールは左側のサイドバーから探索できます",
+    "secCardTitle": "原本非保存 · ブラウザ優先ハイブリッド処理",
+    "secCardDesc": "ファイルはHTTPSで転送して処理し、アップロードおよび結果ファイルは約1時間後に順次自動削除されます。",
+    "secArchTitle": "Web処理アーキテクチャ",
+    "secArchDesc": "HTTPS暗号化転送 · サーバー処理ファイルは約1時間後に自動削除",
+    "secWasmTitle": "Web最適化処理エンジン",
+    "secWasmDesc": "インストール不要でWebから快適に動作する処理環境",
+    "secExifTitle": "EXIF・メタデータ完全削除",
+    "secExifDesc": "位置情報・機種名・撮影日時などの個人情報を即時消去",
+    "secEntTitle": "エンタープライズセキュリティ",
+    "secEntDesc": "オンプレミス導入は別途お問い合わせ可能",
+    "aboutTitle": "サービス紹介 (About Us)",
+    "aboutSub": "ローカルメディアOSのビジョンと価値",
+    "guideTitle": "254+ 公式ガイド (Guide)",
+    "guideSub": "ワークフローガイド＆4段階連携",
+    "archTitle": "処理方式と仕組み",
+    "archSub": "HTTPS転送・約1時間後自動削除",
+    "faqTitle": "よくある質問 (FAQ)",
+    "faqSub": "容量制限・互換性・オフライン対応",
+    "contactTitle": "お問い合わせ・サポート",
+    "contactSub": "機能リクエスト・不具合報告・協業",
+    "proTooltip": "PROパス案内",
+    "themeLight": "ライトモードに切替",
+    "themeDark": "ダークモードに切替",
+    "langTitle": "言語選択 (Language)",
+    "feedback": "フィードバック",
+    "help": "ヘルプ"
+  },
+  "home": {
+    "heroSubAll": "HTTPS暗号化転送・約1時間後自動削除で、ブラウザから手軽に使えるオンラインメディアツール",
+    "heroSubImage": "変換・圧縮・リサイズ・背景除去など106個のオンライン画像編集ツール",
+    "heroSubPdf": "Webブラウザで手軽に使える29個のPDF変換・編集ツール",
+    "heroSubVideo": "FFmpegパイプラインによる57個のオンライン動画変換・編集ツール",
+    "heroSubAudio": "27個のオンライン音声編集・トリミング・音量調整・形式変換ツール",
+    "heroSubFiles": "大容量ZIP圧縮/展開、ハッシュ検証、データ形式変換に対応した23個のファイルツール",
+    "tabAll": "すべて",
+    "tabImage": "画像",
+    "tabVideo": "動画",
+    "tabAudio": "音声",
+    "tabPdf": "PDF",
+    "tabFiles": "ファイル",
+    "searchPlaceholder": "{count}個のツールを検索...",
+    "clearSearch": "検索をクリア",
+    "clearSearchTitle": "検索をクリア (Esc)",
+    "searchResultTitle": "「{query}」の検索結果",
+    "searchResultCount": "{count}個のツールが見つかりました",
+    "recentRec": "おすすめツール",
+    "catRec": "{cat} おすすめツール",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "カテゴリー別ツールグループ ({count} セクション)",
+    "expandAll": "すべて展開",
+    "collapseAll": "すべて折りたたむ",
+    "backToAllTools": "すべてのツール一覧に戻る",
+    "backToCatAll": "{cat} すべて表示",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Webツール",
+    "floatActionSearch": "ツールをすぐ検索",
+    "floatActionTool": "作業エリアへ移動",
+    "inlineBannerTitle": "254+ 超高速メディアツールを今すぐ無料で体験",
+    "inlineBannerDesc": "HTTPS暗号化で処理し、サーバー処理ファイルは約1時間後に自動削除されます。",
+    "inlineBannerCta": "無料ツールを今すぐ見る",
+    "studioSubImage": "AI背景透過、形式変換、ロスレスリサイズ＆精密カラー補正",
+    "studioSubPdf": "電子署名、ロスレス結合/分割、ローカル暗号化＆高圧縮",
+    "studioSubVideo": "FFmpegベースの動画変換、圧縮、GIF作成＆カット編集",
+    "studioSubAudio": "ロスレス音声抽出、音量ノーマライズ、速度調整＆高音質変換",
+    "studioSubFiles": "大容量ZIP圧縮/解凍、ハッシュ検証＆CSV/JSON/XML変換",
+    "viewLabels": {
+      "about": "サービス紹介 (About Us)",
+      "architecture": "処理方式と仕組み (Architecture)",
+      "guide": "254+ 公式ガイド (Official Guide)",
+      "faq": "よくある質問 (FAQ)",
+      "contact": "サポート・お問い合わせ (Contact)",
+      "privacy": "プライバシーポリシー (Privacy Policy)",
+      "terms": "利用規約 (Terms)",
+      "cookies": "クッキーポリシー (Cookie Policy)"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "透明で合理的なグローバルPRO料金プラン",
+    "subtitle": "基本の単一作業は1日の無料枠内で利用でき、一括処理が必要な場合はパスを選択できます。",
+    "monthly": "月額プラン",
+    "yearly": "年額決済（準備中）",
+    "discountBadge": "準備中",
+    "popularBadge": "一番人気 (BEST)",
+    "plans": {
+      "day-pass": {
+        "badge": "特別1日パス",
+        "desc": "24時間、日次回数制限なしで一括処理と即時ダウンロードを利用できる1回パス",
+        "features": [
+          "24時間、1日の処理回数制限を解除",
+          "複数ファイルの一括処理＆ワンクリックZIPダウンロード",
+          "広告待機なしで結果ファイルを即時ダウンロード",
+          "会員登録不要・期限後の自動更新なし",
+          "₩990 1回払い（税込）"
+        ]
+      },
+      "starter": {
+        "badge": "入門おすすめ",
+        "desc": "繰り返し作業が多い個人ユーザー向けの30日間一括処理パス",
+        "features": [
+          "1日の処理回数制限を解除",
+          "複数ファイルの一括処理＆ZIPダウンロード",
+          "広告待機なしで即時ダウンロード",
+          "画像・PDF・動画・音声変換ツールの利用"
+        ]
+      },
+      "business": {
+        "badge": "チーム・法人向け",
+        "desc": "チームや大量のメディア・文書作業向けの利用パス",
+        "features": [
+          "1日の処理回数制限を解除",
+          "複数ファイルの一括変換＆ZIPダウンロード",
+          "広告待機なしで即時ダウンロード",
+          "画像・PDF・動画・音声パイプラインの利用"
+        ]
+      },
+      "enterprise": {
+        "badge": "法人・エンタープライズ",
+        "desc": "チーム単位のワークフローおよび導入相談",
+        "features": [
+          "複数ファイル一括処理およびパイプライン機能",
+          "チーム向けワークフロー・プリセット構成のご相談",
+          "ご利用規模や条件の個別協議",
+          "お問い合わせページ（/contact）よりご案内"
+        ]
+      }
+    },
+    "securityFooter": "Toss Payments セキュア決済"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "閉じる",
+      "securityBadge": "HTTPS転送・約1時間後自動削除",
+      "headlinePrefix": "繰り返しのメディア・文書作業を",
+      "headlineHighlight": "PROパス",
+      "headlineSuffix": "で効率的に処理",
+      "subtext": "有効期間中は1日の処理回数制限が解除され、複数ファイルの一括処理と広告待機なしの即時ダウンロードをご利用いただけます。",
+      "benefits": [
+        {
+          "title": "複数ファイル一括処理・ZIP保存",
+          "desc": "複数ファイルをまとめて変換しZIPで一括ダウンロード"
+        },
+        {
+          "title": "広告待機なしで即時ダウンロード",
+          "desc": "変換完了後、待ち時間なしで結果ファイルを保存"
+        },
+        {
+          "title": "1日の処理回数制限を解除",
+          "desc": "パスの有効期間中は日次上限なしで繰り返し作業可能"
+        },
+        {
+          "title": "画像・PDF・音声・動画ツール対応",
+          "desc": "多彩なフォーマット変換とパイプライン処理に対応"
+        }
+      ],
+      "planBadge": "おすすめプラン",
+      "planName": "PRO 30日間パス",
+      "monthly": "月額プラン",
+      "yearly": "年額決済（準備中）",
+      "save35": "準備中",
+      "perMonth": "/30日",
+      "yearlyNote": "年額プランは準備中です・現在は30日間パスのみ決済可能です",
+      "monthlyNote": "30日間パス・自動更新なし・税込",
+      "ctaStart": "今すぐ始める",
+      "coffeeSupport": "1日パス ₩990",
+      "stripeOneClick": "Toss かんたん決済",
+      "adPreview": "3秒広告モーダルをプレビュー",
+      "refundNote": "決済後7日以内かつ未使用の場合に全額返金されます。1回でも処理すると返金不可となります。"
+    },
+    "checkout": {
+      "closeAria": "閉じる",
+      "passBadge": "SNAP CUT 登録不要パス",
+      "localBadge": "Webベース処理",
+      "title": "かんたん決済＆即時パス発行",
+      "subtitle": "パスの有効期間中、1日の回数制限が解除され広告待機なしで即時ダウンロードできます。",
+      "emailLabel": "領収書用メールアドレス",
+      "emailOptional": "(任意)",
+      "emailPlaceholder": "your-email@example.com（任意・領収書用）",
+      "payDomestic": "ローカル決済 / カード",
+      "payGlobal": "海外決済（準備中）",
+      "btnApproved": "決済承認完了！パスを適用中...",
+      "btnProcessing": "決済処理＆暗号化署名中...",
+      "btnStart": "かんたん決済を開始",
+      "btnTestMock": "[開発用] Toss テスト決済を開く"
+    },
+    "quota": {
+      "badgeTitle": "本日の利用枠ステータス",
+      "remainingTitle": "本日の残り処理回数",
+      "unlimited": "拡張上限 (PRO)",
+      "remainingUnit": "残り {remaining}回 / {limit}回",
+      "rechargeNote": "毎日韓国時間0時に未ログイン10回・会員25回にリセットされます。",
+      "simUse": "1回消費 (-1)",
+      "simReset": "10回リセット",
+      "simExhaust": "上限到達モーダル体験",
+      "modalHeadline": "本日の無料処理上限に達しました",
+      "modalDesc1": "安定した処理品質と公平なリソース維持のため、1日の基本利用枠を設けております。",
+      "modalDesc2": "以下の方法で今すぐ上限を拡張できます。",
+      "freeLabel": "無料",
+      "freeTitle": "無料アカウント登録",
+      "freeCta": "3秒で無料登録",
+      "passPrice": "₩990 / 24時間",
+      "passTitle": "PRO 24時間パス",
+      "passCta": "₩990 1日パスを利用",
+      "midnightNote": "毎日韓国時間0時に未ログイン10回・会員25回にリセットされます。",
+      "close": "閉じる"
+    }
+  },
+  "footer": {
+    "lobbyHub": "ツールロビーハブ (254+ Tools)",
+    "automate": "パイプラインビルダー (PRO)",
+    "editor": "キャンバスエディタ (BETA)",
+    "vault": "オフライン保管庫 (VAULT)",
+    "community": "クリエイター広場",
+    "supportTitle": "サポート (Support)",
+    "guide": "254+ 公式ガイド (Guide)",
+    "arch": "処理方式と仕組み (Architecture)",
+    "faq": "よくある質問 (FAQ)",
+    "about": "サービス紹介 (About Us)",
+    "contact": "お問い合わせ・不具合報告 (Contact)",
+    "github": "ソースコード (GitHub)",
+    "legalTitle": "法的表記 (Legal & Trust)",
+    "privacy": "プライバシーポリシー (Privacy Policy)",
+    "terms": "利用規約 (Terms)",
+    "cookies": "クッキーポリシー (Cookie Policy)",
+    "securityTitle": "セキュリティと設計思想",
+    "securityDesc": "アップロードおよび結果ファイルはダウンロード提供のため約1時間保管された後、順次自動削除されます。",
+    "disclaimer": "本サービスはiLovePDF、Smallpdf、CloudConvert等の他社商標とは無関係であり、利用しているオープンソースエンジンのコードはGitHubで透明に公開されています。"
+  },
+  "adSlot": {
+    "leaderboardDesc": "Google AdSense 公式横長広告枠です。審査承認後、最適なディスプレイ広告が自動配信されます。",
+    "reservedBadge": "公式広告スロット予約エリア",
+    "displayTitle": "Google AdSense ディスプレイ広告枠",
+    "displayDesc": "AdSenseサイト審査の承認完了直後より、ユーザーの関心に基づいた公式ターゲット広告が自動掲載されます。"
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS暗号化転送 · 約1時間後に自動削除",
+    "subtitle": "· アップロードおよび結果ファイルはダウンロード提供のため約1時間保管された後、順次自動削除されます。",
+    "checks": [
+      "HTTPS暗号化通信で転送",
+      "約1時間保管後に順次自動削除",
+      "ユーザーファイルの永久保存なし"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. PCから選択",
+    "tabPaste": "2. クリップボード",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. マイ保管庫",
+    "dropHelper": "ファイルをドラッグ＆ドロップするか、下のボタンをクリックしてください",
+    "uploadBtn": "デバイスからアップロード",
+    "pasteTitle": "クリップボード画像を即座に貼り付け",
+    "pasteDescPrefix": "画面キャプチャ後に",
+    "pasteDescSuffix": "を押すと即座に認識されます",
+    "pasteBtn": "クリップボードから読み込む",
+    "pasteHint": "今すぐ Ctrl + V を押すとファイル保存なしで即時処理されます",
+    "urlTitle": "Web画像URLから直接インポート",
+    "urlDesc": "Web上の画像リンクを入力すると、ダウンロード不要で直接読み込みます",
+    "urlLoading": "読み込み中...",
+    "urlImportBtn": "読み込む",
+    "urlHint": "直接アクセス可能な公開画像URL（JPG, PNG, WebP）に対応",
+    "libraryTitle": "マイ保管庫からファイルを読み込む",
+    "libraryDesc": "以前処理して保存した結果をワンクリックで再利用します",
+    "libraryBtn": "オフラインファイル保管庫を開く",
+    "libraryHint": "ブラウザ IndexedDB ストレージ連携",
+    "navPrevPrefix": "前のツール",
+    "scrollToWorkspace": "作業エリアへ移動",
+    "navNextPrefix": "次のツール",
+    "navShortcutPrefix": "ショートカット",
+    "navAllCount": "全 {count}件",
+    "navSectionCount": "{label} {count}件",
+    "navSections": {
+      "all": "すべてのツール",
+      "image": "画像",
+      "video": "動画",
+      "audio": "音声",
+      "pdf": "PDF文書",
+      "files": "ファイル/圧縮"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (従来方式)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "オンライン・メディアエンジン",
+    "defaultStat": "品質維持",
+    "defaultCards": [
+      {
+        "tabLabel": "01. 精密演算",
+        "title": "{toolName} ロスレスエンジン",
+        "desc": "書式とディテールの維持を重視した高解像度処理。",
+        "stat": "ロスレス",
+        "todayTitle": "TODAY (従来方式)",
+        "todayDesc": "解像度低下やレイアウト崩れにより、やり直しが頻繁に発生します。",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "元データの1ピクセル・1バイトまで精密に保持します。",
+        "featureBadge": "ロスレス・レンダリング"
+      },
+      {
+        "tabLabel": "02. シンプル処理",
+        "title": "インストール不要のWebワークフロー",
+        "desc": "ブラウザからアップロードしてそのまま変換・ダウンロードできます。",
+        "stat": "Web対応",
+        "todayTitle": "TODAY (従来方式)",
+        "todayDesc": "専用ソフトのインストールや複雑な初期設定が必要です。",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "ソフトを入れずにブラウザからすぐ処理し、結果をダウンロードできます。",
+        "featureBadge": "ブラウザ対応"
+      },
+      {
+        "tabLabel": "03. 自動削除",
+        "title": "HTTPS転送・約1時間後に自動削除",
+        "desc": "アップロードおよび結果ファイルは約1時間保管された後、順次自動削除されます。",
+        "stat": "約1時間保管",
+        "todayTitle": "TODAY (従来方式)",
+        "todayDesc": "ファイルの保管期間が不明確で、削除タイミングが分かりにくい場合があります。",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "HTTPSで転送され、約1時間保管された後に順次自動削除されます。",
+        "featureBadge": "約1時間後に自動削除"
+      },
+      {
+        "tabLabel": "04. インストール不要",
+        "title": "ソフト不要のオールインワン駆動",
+        "desc": "どのOSやブラウザからでも即座に実行可能。",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (従来方式)",
+        "todayDesc": "重い専用ソフトウェアの導入や高額なライセンス契約が必要です。",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "リンクを開くだけでMac・Windows・モバイル問わず無料で動作します。",
+        "featureBadge": "クロスプラットフォーム対応"
+      },
+      {
+        "tabLabel": "05. 規格最適化",
+        "title": "主要な標準フォーマットに対応",
+        "desc": "グローバル標準ファイル規格に完全準拠。",
+        "stat": "標準準拠",
+        "todayTitle": "TODAY (従来方式)",
+        "todayDesc": "特定のビューアで開けない、または互換性エラーが発生します。",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "ISOおよびオープン規格に厳密準拠し、あらゆる環境で完全に開けます。",
+        "featureBadge": "グローバル互換性保証"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "商用利用、セキュリティポリシー、詳細機能に関してよくいただくご質問をまとめました。",
+    "freeToolDesc": "{toolName} オンラインメディアツール。HTTPS暗号化転送・約1時間後に自動削除。",
+    "securityTitle": "HTTPS暗号化転送 · 約1時間後に自動削除",
+    "securityDesc": "多くのツールはファイルをサーバーへ送信して処理します。アップロードおよび結果ファイルはダウンロード提供のため約1時間保管された後、順次自動削除されます。",
+    "securityChecks": [
+      "HTTPS暗号化通信で転送",
+      "約1時間保管後に順次自動削除",
+      "ブラウザ内完結：遠近補正・QR生成・PDF署名"
+    ],
+    "hubBackLink": "全254+メディアツール一覧へ",
+    "fallbackFaqs": [
+      {
+        "question": "{toolName} の使用時、ファイルはサーバーにアップロードされますか？",
+        "answer": "多くのツールはファイルをサーバーへ送信して処理し、アップロードおよび結果ファイルは約1時間保管された後、順次自動削除されます。ブラウザ内のみで処理するツールは遠近補正・QR生成・PDF署名の3種です（背景除去はWebGPUを優先試行し、非対応時はサーバーで処理します）。"
+      },
+      {
+        "question": "{toolName} は透かし（ウォーターマーク）なしで出力できますか？",
+        "answer": "はい。SNAP CUTは出力ファイルに透かしや広告ロゴを入れません。"
+      },
+      {
+        "question": "{toolName} はWindows・Mac・モバイルブラウザでも使えますか？",
+        "answer": "はい。Chrome・Safari・Edge・Firefoxなどの最新デスクトップおよびモバイルブラウザでインストール不要で動作します。"
+      },
+      {
+        "question": "処理中に画像・動画・音声の品質は維持されますか？",
+        "answer": "選択したフォーマットと品質設定に合わせて、元の解像度や鮮明さを可能な限り維持して処理します。"
+      },
+      {
+        "question": "利用回数や一括処理（バッチ）の制限はありますか？",
+        "answer": "日次の無料利用枠があり、PROプランでは日次回数制限の解除、複数ファイルの一括処理・ZIPダウンロード、広告待機なしでのダウンロードに対応します。"
+      },
+      {
+        "question": "オフライン環境でも {toolName} を使えますか？",
+        "answer": "多くのツールはサーバー上で処理を行うため、インターネット接続が必要です。"
+      },
+      {
+        "question": "アップロードしたファイルや結果ファイルはどのくらい保管されますか？",
+        "answer": "サーバーへ送信されたアップロードおよび結果ファイルは、ダウンロード提供のため約1時間保管された後、順次自動削除されます。"
+      },
+      {
+        "question": "ブラウザ内のみで処理されるツールはどれですか？",
+        "answer": "遠近補正、QR生成、PDF署名の3つのツールはブラウザ内のみで処理されます。背景除去はWebGPUを優先試行し、非対応環境ではサーバーで処理します。"
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "ツールを選択してパイプラインを構成してください",
+    "headerSteps": "ドラッグで順序変更・ノード詳細設定",
+    "aiAssembleBtn": "AI 規格組立",
+    "aiAssembleTitle": "AI リアルタイム規格検索＆パイプライン自動構築",
+    "catalogBtn": "公式規格 (66)",
+    "catalogTitle": "66種類の公式プラットフォーム規格カタログを開く",
+    "articleBtn": "記事＆バックリンク",
+    "articleTitle": "現在のパイプラインのブログ記事とバックリンクを生成",
+    "previewHeading": "プレビュー",
+    "previewSubEmpty": "メディアファイルをドロップしてリアルタイム比較",
+    "previewSubDone": "完了",
+    "importLibrary": "ライブラリから読み込む",
+    "clearAll": "すべて削除",
+    "clearAllTitle": "パイプラインのすべてのステップを一括削除します",
+    "emptyTitle": "パイプラインが空です",
+    "emptySub": "左側のツールパレットからツールをクリックするか、下の週間ベスト TOP 3 を選んですぐに始めましょう。",
+    "weeklyTop3": "週間ベスト TOP 3",
+    "top3Packs": [
+      {
+        "rank": "1位",
+        "title": "1位 · Web 高速最適化パック",
+        "desc": "FHD リサイズ + WebP 超軽量変換"
+      },
+      {
+        "rank": "2位",
+        "title": "2位 · SNS インスタ 1:1 パック",
+        "desc": "1080px 正方形リサイズ + 高画質圧縮"
+      },
+      {
+        "rank": "3位",
+        "title": "3位 · プライバシー保護パック",
+        "desc": "EXIF 位置情報削除 + ロスレス圧縮"
+      }
+    ],
+    "morePipelines": "さらにパイプラインを見る",
+    "browsePlaza": "広場を見る",
+    "royaltyTitle": "バックリンク ロイヤルティ収益化 5ステップ",
+    "royaltyFooter": "チェーン保存後に広場へ公開すると +100 P 即時付与！共有リンク経由で他ユーザーが実行するたびに 공유 링크 永久獲得",
+    "royaltyDetailLink": "詳細 ➔",
+    "royaltySteps": [
+      {
+        "title": "チェーン保存",
+        "sub": "下部マイ保存"
+      },
+      {
+        "title": "管理ハブ移管",
+        "sub": "保存データを送信"
+      },
+      {
+        "title": "広場へ公開",
+        "sub": "+100 P 獲得"
+      },
+      {
+        "title": "記事アンロック",
+        "sub": "AdSense 6種"
+      },
+      {
+        "title": "永久ロイヤルティ",
+        "sub": "実行ごとに 공유 링크"
+      }
+    ],
+    "actionDropFirst": "先に右側のエリアへメディアファイルをドロップしてください",
+    "actionAddStepFirst": "先に左側のパレットまたはテンプレートからツールを追加してください",
+    "actionShare": "共有",
+    "actionShareTitle": "パイプライン共有リンクをコピー",
+    "actionSave": "マイ保存",
+    "actionSaveTitle": "マイ保存リストに保管",
+    "actionSaving": "保存中...",
+    "actionCancel": "キャンセル",
+    "actionChainName": "チェーン名",
+    "actionChainDesc": "簡単な説明（任意）",
+    "flyoutPipelines": "パイプライン",
+    "flyoutOfficial": "公式規格",
+    "flyoutSaved": "マイ保存",
+    "flyoutOfficialCats": "公式規格カテゴリ",
+    "flyoutAllSpecs": "すべての公式規格",
+    "flyoutCountUnit": "件",
+    "flyoutScrollHint": "上下スクロール探索",
+    "flyoutMoreTitle": "さらにパイプラインを探す",
+    "flyoutMoreDesc": "クリエイター広場で実践ノウハウを探索",
+    "flyoutGoPlaza": "広場へ移動",
+    "flyoutSavedList": "マイ保存リスト",
+    "flyoutSavedCount": "{count}件保存中",
+    "flyoutSavedEmpty": "保存されたカスタムパイプラインはありません。",
+    "flyoutStepsCount": "{count}ステップ",
+    "flyoutSendToManager": "管理ハブへ送信",
+    "flyoutSent": "送信済み",
+    "flyoutDelete": "削除"
+  },
+  "community": {
+    "pageTitle": "クリエイター広場 | SNAP CUT",
+    "sidebarHeader": "ツールカテゴリ",
+    "categories": {
+      "all": "全パイプライン",
+      "ecommerce": "EC・セラー",
+      "video": "ショート・動画",
+      "document": "PDF・文書処理",
+      "design": "デザイン・写真",
+      "batch": "一括バッチ"
+    },
+    "curated": {
+      "top3": "週間ベスト Top 3",
+      "official": "公式認定規格",
+      "bookmarked": "お気に入りレシピ",
+      "bookmarkedCount": "{count}件保存中"
+    },
+    "walletTitle": "マイクリエイターウォレット",
+    "walletBalance": "{points} P 保有",
+    "walletAdFree": "VIP 広告非表示",
+    "walletShop": "ポイント交換所",
+    "managePipelines": "パイプライン管理",
+    "countUnit": "{count}件",
+    "feedTitles": {
+      "top3": "週間殿堂入り Top 3",
+      "official": "公式認定パイプライン",
+      "bookmarked": "お気に入りレシピ一覧",
+      "default": "実践パイプライン一覧",
+      "categorySuffix": "ノウハウ"
+    },
+    "feedSubtitle": "ワンクリックで作業スペースに複製して即実行可能",
+    "searchPlaceholder": "ノウハウ名、キーワード、作成者を検索...",
+    "sortPopular": "人気順",
+    "sortRuns": "実行順",
+    "sortLatest": "新着順",
+    "emptyBookmarked": "保存したレシピはまだありません",
+    "emptyDefault": "一致するパイプラインがありません",
+    "emptyBookmarkedDesc": "一覧のピン（📌）アイコンを押して実践ノウハウを保存しましょう。",
+    "emptyDefaultDesc": "別のカテゴリを選ぶか、検索キーワードを変更してみてください。",
+    "browseAll": "全パイプラインを見る",
+    "submitNewBtn": "新規ノウハウを投稿 (+100P)",
+    "officialBadge": "公式規格",
+    "inspecting": "インスペクター連動中",
+    "viewInspector": "インスペクター表示",
+    "prevPage": "前へ",
+    "nextPage": "次へ",
+    "authorLabel": "作成者",
+    "channelDefault": "クリエイター公式チャンネル",
+    "nodeStepsTitle": "パイプライン段階別ノード構成 ({count}ステップ)",
+    "estTime": "推定所要時間: ~{sec}秒",
+    "shareX": "Xで共有",
+    "copyLink": "リンクコピー",
+    "copied": "コピー完了!",
+    "forkAndRun": "作業室へ複製＆実行 (Fork & Run)",
+    "viewOriginal": "原文を表示",
+    "viewTranslated": "翻訳を表示",
+    "autoTranslatedTag": "自動翻訳対応",
+    "inspectorTitle": "レシピ・インスペクター",
+    "inspectorSub": "チェーン構造 & メタデータ",
+    "inspectorEmpty": "一覧からレシピを選択すると詳細なパイプラインが表示されます。",
+    "articleBtn": "記事 & バックリンク",
+    "pipelineChainTitle": "パイプライン・チェーン構成",
+    "creatorTipTitle": "クリエイター実践ノウハウ",
+    "forkAndRunBtn": "このパイプラインをワンクリック複製＆実行 (Fork & Run)",
+    "forkHint": "ワークスペース（/automate）へ全ステップがロスレスで自動ロードされます。",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[EC ロケット出品 3秒コンボ]",
+        "description": "EC商品登録で審査落ちしない 1000x1000px 純白背景規格をわずか3秒で自動生成します。",
+        "tags": [
+          "EC",
+          "切り抜き",
+          "白背景"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[ショップ サムネイル正方形切り抜きパック]",
+        "description": "検索アルゴリズムに最適化された被写体中心スマートクロップ後、1000x1000px WebPへ一括変換します。",
+        "tags": [
+          "ショップ",
+          "サムネイル",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[ショート・リール 1分カットパック (9:16)]",
+        "description": "YouTube Shorts、TikTok、Reels に完全対応する 9:16 (1080x1920) セーフゾーン＆動画圧縮を実行します。",
+        "tags": [
+          "ショート動画",
+          "9:16",
+          "圧縮"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K サムネイル鮮明化パック]",
+        "description": "ぼやけた人物の表情やキャプチャ画像をAIで鮮明に復元し、4Kアップスケール後に高画質JPEGで出力します。",
+        "tags": [
+          "YouTube",
+          "サムネイル",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[公的書類提出用 300DPI 署名・EXIF完全削除]",
+        "description": "官公庁や取引先への提出前にGPS位置情報や端末EXIFメタデータを完全消去し、安全な標準フォーマットへ変換します。",
+        "tags": [
+          "セキュリティ",
+          "EXIF削除",
+          "公的書類"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[見積書・領収書 超軽量一括圧縮パック]",
+        "description": "大容量のスキャン領収書や請求書のノイズを除去し、1MB未満の軽量PDF/WebPへ一括圧縮します。",
+        "tags": [
+          "領収書",
+          "PDF圧縮",
+          "オフィス"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[SNS ルックブック 4K アップスケール]",
+        "description": "インフルエンサーやブランド向け。4:5 (1080x1350) 比率クロップ後に4K解像度へ美しく引き上げます。",
+        "tags": [
+          "ルックブック",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[カルーセル投稿 ホワイトボーダー正方形パック]",
+        "description": "SNSカルーセル投稿に最適。1:1 正方形クロップ後に均等な40px余白フレームを追加します。",
+        "tags": [
+          "カルーセル",
+          "1:1",
+          "余白"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC 一括 JPG 変換＆EXIF削除]",
+        "description": "開けない大量のHEIC写真をブラウザ上で汎用JPGへ一括変換し、撮影位置情報も同時に消去します。",
+        "tags": [
+          "HEIC",
+          "JPG変換",
+          "一括処理"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web 掲載用 超軽量 WebP 一括圧縮]",
+        "description": "ブログやWebサイトの表示速度を高速化するため、PNG/JPG画像を画質劣化なしで軽量WebPへ一括変換します。",
+        "tags": [
+          "WebP",
+          "高速化",
+          "一括圧縮"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[韓国 / Naver Smart Store] 公式規格 1秒最適化コンボ",
+        "description": "Naver Smart Store代表サムネイル規格（1000x1000px、1:1、20MB以下）に合わせ、AI背景切り抜き後に#FFFFFF純白キャンバスへ自動整列します。"
+      },
+      "preset-coupang-01": {
+        "title": "[韓国 / Coupang ロケット配送] 公式規格 1秒最適化コンボ",
+        "description": "Coupang代表サムネイル規格（1000x1000px、純白背景、被写体占有率85%、10MB以下）を満たし、出品審査の却下を防止します。"
+      },
+      "preset-11st-01": {
+        "title": "[韓国 / 11st] 公式規格 1秒最適化コンボ",
+        "description": "11st高画質ズーム条件（1000x1000px以上、10MB以下）に最適化し、AI切り抜き・1:1白背景・高画質JPEG圧縮を一括実行します。"
+      },
+      "preset-musinsa-01": {
+        "title": "[韓国 / Musinsa] 公式規格 1秒最適化コンボ",
+        "description": "Musinsa入店審査規格（1000x1000px、1:1、単色・白背景）に準拠し、AI 4x高画質化と切り抜き整列を行います。"
+      },
+      "preset-naverblog-01": {
+        "title": "[韓国 / Naver Blog] 公式規格 1秒最適化コンボ",
+        "description": "Naver Blog最適サムネイル規格（1300x885px、3:2比率、20MB以下）に合わせてセーフゾーンを維持したクロップ＆圧縮を行います。"
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[韓国 / KakaoTalk チャンネル] 公式規格 1秒最適化コンボ",
+        "description": "KakaoTalkワイド画像規格（800x600px、4:3、10MB以下）に合わせ、チャットUIに隠れない視認性を確保します。"
+      },
+      "preset-daangn-01": {
+        "title": "[韓国 / Karrot (Daangn)] 公式規格 1秒最適化コンボ",
+        "description": "地域フリマ・広告サムネイル規格（1000x1000px、1:1正方形）に合わせてAI 4x補正と正方形クロップを行います。"
+      },
+      "preset-hometax-01": {
+        "title": "[韓国 / 国税庁 Hometax] 公式規格 1秒最適化コンボ",
+        "description": "税務証憑提出規格（5〜10MB、300 DPI推奨）を満たすAIスキャン補正・印影切り抜き・JPEG圧縮を実行します。"
+      },
+      "preset-scourt-01": {
+        "title": "[韓国 / 大法院 電子訴訟] 公式規格 1秒最適化コンボ",
+        "description": "電子訴訟の証拠・添付書類規格（20MB以下、300 DPI）に準拠し、文字を隠さない精密な印影切り抜きを仕上げます。"
+      },
+      "preset-gov24-01": {
+        "title": "[韓国 / 政府24] 公式規格 1秒最適化コンボ",
+        "description": "電子申請書類規格（15MB以下、300 DPI推奨）に完全準拠し、AI 4x鮮明化とクリーンなJPEG出力を行います。"
+      },
+      "preset-amazonus-01": {
+        "title": "[米国 / Amazon US] 公式規格 1秒最適化コンボ",
+        "description": "Amazon USメイン画像規定（2000x2000px推奨、RGB 255,255,255純白背景、被写体85%以上、10MB以下）を満たし検索停止を防止します。"
+      },
+      "preset-shopify-01": {
+        "title": "[グローバル / Shopify] 公式規格 1秒最適化コンボ",
+        "description": "Shopify Retina商品画像（2048x2048px、1:1）に最適化し、WebP圧縮でモバイルLCPを高速化します。"
+      },
+      "preset-rakuten-01": {
+        "title": "[日本 / 楽天市場] 公式規格 1秒最適化コンボ",
+        "description": "楽天市場RMS画像規定（2MB以下、1:1正方形、テキスト面積ガイドライン）に対応したAI切り抜き＆スマート圧縮コンボです。"
+      },
+      "preset-instagram-01": {
+        "title": "[グローバル / Instagram] 公式規格 1秒最適化コンボ",
+        "description": "Instagram 4:5縦長フィード投稿（1080x1350px）向けにAI鮮明化と劣化抑制エクスポートを行います。"
+      },
+      "preset-tiktok-01": {
+        "title": "[グローバル / TikTok] 公式規格 1秒最適化コンボ",
+        "description": "TikTok 9:16縦型動画・カバー規格（1080x1920px）に合わせ、UI被りを避けた精密フレーミングを行います。"
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[グローバル / YouTube Shorts] 公式規格 1秒最適化コンボ",
+        "description": "YouTube Shorts 9:16縦型規格（1080x1920px）に最適化し、モバイルフィードでの視認性を高めます。"
+      },
+      "preset-pinterest-01": {
+        "title": "[グローバル / Pinterest] 公式規格 1秒最適化コンボ",
+        "description": "Pinterest標準2:3縦型ピン（1000x1500px）に合わせてAI 4x高画質化と軽量圧縮を実行します。"
+      },
+      "preset-linkedin-01": {
+        "title": "[グローバル / LinkedIn] 公式規格 1秒最適化コンボ",
+        "description": "LinkedIn B2Bフィード・リンクカード規格（1200x627px）に最適なアスペクト調整と鮮明化を行います。"
+      },
+      "preset-upwork-01": {
+        "title": "[グローバル / Upwork] 公式規格 1秒最適化コンボ",
+        "description": "Upworkポートフォリオカバー（1000x750px、4:3）をAIアップスケールと余白整列でプロ仕様に仕上げます。"
+      },
+      "preset-fiverr-01": {
+        "title": "[グローバル / Fiverr] 公式規格 1秒最適化コンボ",
+        "description": "Fiverrギグサムネイル規格（1280x769px、5MB以下）に合わせ、カタログ一覧での見栄えを最大化します。"
+      },
+      "preset-irs-01": {
+        "title": "[米国 / IRS 電子申告書類] 公式規格 1秒最適化コンボ",
+        "description": "米国税務領収書・スキャン書類（300 DPI、15MB以下）を読み取りやすく最適化します。"
+      },
+      "preset-eupdfa-01": {
+        "title": "[欧州 / PDF-A アーカイブ] 公式規格 1秒最適化コンボ",
+        "description": "欧州の長期保存・公的提出基準に沿ったクリーンなドキュメント画像標準化を行います。"
+      },
+      "preset-flipkart-01": {
+        "title": "[インド / Flipkart] 公式規格 1秒最適化コンボ",
+        "description": "Flipkart出品規格（1000x1000px以上、白・ライトスタジオ背景）に合わせAI切り抜きと圧縮を実行します。"
+      },
+      "preset-meesho-01": {
+        "title": "[インド / Meesho] 公式規格 1秒最適化コンボ",
+        "description": "Meeshoカタログ（1000x1000px、1:1）向けに軽量かつ鮮明な商品画像を生成します。"
+      },
+      "preset-noon-01": {
+        "title": "[中東 / Noon] 公式規格 1秒最適化コンボ",
+        "description": "Noonマーケットプレイス規定（白背景・中央配置・高解像度ズーム）に準拠させます。"
+      },
+      "preset-trendyol-01": {
+        "title": "[トルコ・中東 / Trendyol] 公式規格 1秒最適化コンボ",
+        "description": "Trendyolファッションカタログ（1200x1800px、2:3）に合わせたスタジオ品質のリサイズを行います。"
+      },
+      "preset-indiagst-01": {
+        "title": "[インド / India GST ポータル] 公式規格 1秒最適化コンボ",
+        "description": "GSTポータルの厳しいファイルサイズ上限内に請求書・証明画像を鮮明に圧縮します。"
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 公式規格 1秒最適化コンボ",
+        "description": "UAE行政・税務ポータルの添付ファイル要件に即座に適合させます。"
+      },
+      "preset-australiaato-01": {
+        "title": "[豪州 / Australia ATO] 公式規格 1秒最適化コンボ",
+        "description": "オーストラリア税務局ATOの領収書・書類アップロード容量制限に最適化します。"
+      },
+      "preset-shopee-01": {
+        "title": "[東南アジア / Shopee] 公式規格 1秒最適化コンボ",
+        "description": "Shopee 1:1正方形規格（1024x1024px、2MB以下）に合わせAI背景透過と高速圧縮を実行します。"
+      },
+      "preset-lazada-01": {
+        "title": "[東南アジア / Lazada] 公式規格 1秒最適化コンボ",
+        "description": "Lazada・LazMall審査基準（1000x1000px、純白背景）を満たす商品画像を作成します。"
+      },
+      "preset-tokopedia-01": {
+        "title": "[インドネシア / Tokopedia] 公式規格 1秒最適化コンボ",
+        "description": "Tokopediaモバイルフィード向けの鮮明な1:1正方形サムネイル（1000x1000px）を作成します。"
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[東南アジア / TikTok Shop SEA] 公式規格 1秒最適化コンボ",
+        "description": "TikTok Shop商品カード（1200x1200px、1:1）向けに切り抜きと視認性を最適化します。"
+      },
+      "preset-mercadolibre-01": {
+        "title": "[中南米 / Mercado Libre] 公式規格 1秒最適化コンボ",
+        "description": "Mercado Libreメイン画像規定（1200x1200px、純白#FFFFFF背景、枠線・透かし禁止）に完全準拠します。"
+      },
+      "preset-amazonmexico-01": {
+        "title": "[メキシコ / Amazon Mexico] 公式規格 1秒最適化コンボ",
+        "description": "Amazon MXの2000x2000px純白背景・拡大ズーム規定を満たします。"
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[ブラジル / Amazon Brazil] 公式規格 1秒最適化コンボ",
+        "description": "Amazon BRの2000x2000px純白背景・拡大ズーム規定を満たします。"
+      },
+      "preset-falabella-01": {
+        "title": "[中南米 / Falabella] 公式規格 1秒最適化コンボ",
+        "description": "Falabellaマーケットプレイス向けにクリーンな白背景と高画質圧縮を適用します。"
+      },
+      "preset-zalando-01": {
+        "title": "[欧州 / Zalando] 公式規格 1秒最適化コンボ",
+        "description": "Zalandoファッション審査規格（3:4縦型・ニュートラルスタジオ背景）に適合させます。"
+      },
+      "preset-otto-01": {
+        "title": "[ドイツ / OTTO] 公式規格 1秒最適化コンボ",
+        "description": "ドイツOTTOの商品・ファッション画像規定および高品質JPEG出力に準拠します。"
+      },
+      "preset-asos-01": {
+        "title": "[英国・欧州 / ASOS] 公式規格 1秒最適化コンボ",
+        "description": "ASOS 3:4縦型ルックブック画像にAI 4x鮮明化とリサイズを適用します。"
+      },
+      "preset-amazoneu-01": {
+        "title": "[欧州 / Amazon EU] 公式規格 1秒最適化コンボ",
+        "description": "Amazon EU（独/仏/伊/西）の2000x2000px純白背景・被写体85%規定に対応します。"
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[中国 / 小紅書 (RED)] 公式規格 1秒最適化コンボ",
+        "description": "小紅書 3:4縦長カバー画像（1242x1660px）を最適化し、フィードCTRを最大化します。"
+      },
+      "preset-taobaotmall-01": {
+        "title": "[中国 / 淘宝・Tmall] 公式規格 1秒最適化コンボ",
+        "description": "Taobao/Tmall 1:1（800x800px+）および3:4商品メイン画像をAI切り抜きで最適化します。"
+      },
+      "preset-etsy-01": {
+        "title": "[グローバル / Etsy] 公式規格 1秒最適化コンボ",
+        "description": "Etsyショップカバー（長辺2000px以上、4:3 / 1:1）を鮮明なギャラリー品質に仕上げます。"
+      },
+      "preset-musiccover-01": {
+        "title": "[グローバル / Spotify・Apple Music] アルバムカバー最適化コンボ",
+        "description": "音楽配信ストア規定（3000x3000px、完全1:1正方形、RGB）に合わせAI 4x高画質化を行います。"
+      },
+      "preset-youtubethumb-01": {
+        "title": "[グローバル / YouTube 通常動画] 公式サムネイル最適化コンボ",
+        "description": "YouTube 16:9サムネイル（1280x720px、2MB以下）を高コントラスト・軽量仕様で出力します。"
+      },
+      "preset-wadiz-01": {
+        "title": "[韓国 / Wadiz・Tumblbug] クラファン代表サムネイルコンボ",
+        "description": "韓国クラウドファンディング向け16:9カバー（1200x675px、10MB以下）を最適化します。"
+      },
+      "preset-yahooshopping-01": {
+        "title": "[日本 / Yahoo!ショッピング・PayPayモール] 公式規格コンボ",
+        "description": "1:1商品サムネイル（1200x1200px）をクリーンな切り抜きと高速軽量圧縮で仕上げます。"
+      },
+      "preset-aboutyou-01": {
+        "title": "[欧州 / About You・Breuninger] ファッション縦型コンボ",
+        "description": "欧州ラグジュアリー・アパレル向けの3:4縦型フレームをAI 4x補正で高精細化します。"
+      },
+      "preset-alibabacom-01": {
+        "title": "[グローバルB2B / Alibaba.com] 公式規格 1秒最適化コンボ",
+        "description": "Alibaba B2B商品写真（1000x1000px以上、純白背景）を整え、海外バイヤーの問い合わせ率を高めます。"
+      },
+      "preset-appstore-01": {
+        "title": "[グローバル / App Store・Google Play] ASOスクリーンショットコンボ",
+        "description": "アプリストア掲載用スクリーンショットをAI鮮明化とPNG/WebP最適化で仕上げます。"
+      },
+      "preset-gmarketauction-01": {
+        "title": "[韓国 / Gmarket・Auction ESM 2.0] 公式規格コンボ",
+        "description": "ESM 2.0 1:1正方形サムネイル規格（1000x1000px）に合わせて白背景整列を行います。"
+      },
+      "preset-kakaogift-01": {
+        "title": "[韓国 / カカオトーク ギフト] 公式規格 1秒最適化コンボ",
+        "description": "KakaoTalkギフト商品カバー（1000x1000px、1:1）をクリーンな背景切り抜きで最適化します。"
+      },
+      "preset-zigzagably-01": {
+        "title": "[韓国 / Zigzag・Ably] ファッションルックブックコンボ",
+        "description": "韓国アパレルアプリの3:4 / 1:1ルックブック画像をAI 4x補正で鮮明に出力します。"
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[韓国 / Naver ショッピングライブ] 公式規格コンボ",
+        "description": "ライブコマース9:16縦型カバー（1080x1920px、10MB以下）をモバイル向けに最適化します。"
+      },
+      "preset-oliveyoung-01": {
+        "title": "[韓国 / オリーブヤング オンライン] 公式規格コンボ",
+        "description": "Olive Youngコスメカタログ規格（1000x1000px、1:1、#FFFFFF純白背景、300 DPI）に準拠します。"
+      },
+      "preset-producthunt-01": {
+        "title": "[グローバル / Product Hunt & SaaS] ローンチアセットコンボ",
+        "description": "Product Huntギャラリー規格（1270x760px、約5:3、5MB以下）をAI 4x高画質化で仕上げます。"
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[グローバル / ニュースレター・メール] ヒーローバナーコンボ",
+        "description": "メール配信用バナー（1200x630px）を超軽量WebP/JPG圧縮し、受信トレイでの表示遅延を防ぎます。"
+      },
+      "preset-steamstore-01": {
+        "title": "[グローバル / Steam ストア] ヘッダーカプセルコンボ",
+        "description": "Steamストアのメインヘッダー（920x430px）をAI 4x補正で鮮明化しウィッシュリスト登録を促進します。"
+      },
+      "preset-aidataset-01": {
+        "title": "[AIインフラ / Dataset Prep] 学習データ前処理コンボ",
+        "description": "VLM・LoRA学習用の標準正方形データセット（1024x1024px、透過切り抜き）を一括生成します。"
+      },
+      "preset-printondemand-01": {
+        "title": "[グローバル / POD・グッズ制作] 高解像度プリントコンボ",
+        "description": "Printful等のオンデマンド印刷向け4000x4000px（300 DPI相当）透過PNGをAI拡大で作成します。"
+      },
+      "preset-farfetch-01": {
+        "title": "[グローバル / Farfetch] 公式規格 1秒最適化コンボ",
+        "description": "Farfetchラグジュアリーカタログ規定（1000x1333px、3:4縦型、スタジオ背景）に適合させます。"
+      },
+      "preset-kream-01": {
+        "title": "[韓国 / KREAM] 検品・出品規格 1秒最適化コンボ",
+        "description": "限定リセールプラットフォームKREAMのサムネイル規格（1000x1000px、1:1、#FFFFFF純白背景）に準拠します。"
+      },
+      "preset-29cm-01": {
+        "title": "[韓国 / 29CM] 公式規格 1秒最適化コンボ",
+        "description": "29CMライフスタイル商品の正方形サムネイル（1000x1000px、10MB以下）をAI 4x補正で洗練させます。"
+      },
+      "preset-ebayglobal-01": {
+        "title": "[グローバル / eBay] 公式規格 1秒最適化コンボ",
+        "description": "eBayメイン画像規定（1600x1600px、#FFFFFF純白背景、透かし禁止、12MB以下）を満たします。"
+      },
+      "preset-gumroad-01": {
+        "title": "[グローバル / Gumroad] デジタルアセット最適化コンボ",
+        "description": "Gumroad 16:9商品カバー（1280x720px）をWebP高効率圧縮し、購入コンバージョン率を高めます。"
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "パイプライン管理 | SNAP CUT",
+    "studioHeader": "パイプライン管理",
+    "studioSub": "自動化チェーン＆記事ハブ",
+    "navTitle": "スタジオナビゲーション",
+    "navChains": "マイパイプラインチェーン",
+    "navAdsense": "AdSense 記事スタジオ",
+    "navBacklink": "バックリンク収益化ガイド",
+    "quickActions": "クイックスタジオアクション",
+    "assembleNew": "新規パイプライン作成",
+    "openBuilder": "自動化ビルダーを開く",
+    "walletTitle": "マイクリエイターウォレット",
+    "pointsAvailable": "{points} P 利用可能",
+    "vaultTitle": "ブラウザ内ローカル保管庫",
+    "vaultDesc": "パイプラインおよび記事データはお使いのブラウザのローカルストレージに保存されます。",
+    "searchPlaceholder": "パイプライン名またはツールを検索...",
+    "filterAll": "すべて ({count})",
+    "filterPublished": "公式公開 ({count})",
+    "filterDraft": "ローカル保存 ({count})",
+    "filterUnlocked": "記事解除済 ({count})",
+    "foundCount": "検出チェーン {count}件",
+    "sortRecent": "作成日時順",
+    "sortRuns": "実行回数順",
+    "sortRoyalty": "ロイヤルティ順",
+    "sortSteps": "ステップ数順",
+    "sortName": "名前順",
+    "viewGrid": "グリッド",
+    "viewList": "リスト",
+    "expandAll": "すべて展開",
+    "collapseAll": "すべて折りたたむ",
+    "badgePublished": "公式公開",
+    "badgeDraft": "ローカル保存",
+    "badgeUnlocked": "記事解除済",
+    "stepsUnit": "{count}ステップ",
+    "runsUnit": "{count}回",
+    "btnManuscript": "記事・リンク",
+    "btnRun": "実行",
+    "btnRunInBuilder": "ビルダーで実行",
+    "btnPublish": "広場へ公開 (+100 P)",
+    "btnViewInPlaza": "広場で表示",
+    "btnCollapse": "折りたたむ",
+    "btnEditOrder": "ステップ順序を編集",
+    "inspectorTitle": "パイプライン状況",
+    "inspectorSub": "リアルタイム実行実績＆記事サマリー",
+    "managedTitle": "管理パイプライン",
+    "managedSub": "自動化チェーン",
+    "totalRunsTitle": "総複製実行数",
+    "totalRunsSub": "他ユーザーのワークフロー実行",
+    "adsenseTitle": "AdSense 記事アンロック",
+    "adsenseSub": "6種フォーマット＆バックリンク",
+    "royaltyTitle": "累計 PoE ロイヤルティ",
+    "royaltySub": "実行ごとに 공유 링크 自動付与",
+    "creditTitle": "利用可能クレジット",
+    "creditSub": "記事アンロック {count}回分利用可能"
+  },
+  "subpages": {
+    "backToHome": "ホームへ戻る",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "メディア編集の新基準、",
+      "titleHighlight": "オールインワン Webメディアスイート",
+      "subtitle": "SNAP CUTは、複雑なインストールや高額なサブスクリプションなしで、誰でもブラウザ上で高品質なメディア変換とグラフィック編集を行える次世代プロダクティビティ・プラットフォームです。",
+      "card1Title": "HTTPS転送・自動削除ポリシー",
+      "card1Desc": "多くのツールはHTTPS経由でサーバー処理し約1時間後に自動削除されます。遠近補正・QR生成・PDF署名はブラウザ内で完結します。",
+      "card1Footer": "HTTPS暗号化転送 • 約1時間後に自動削除",
+      "card2Title": "インストール不要の高速ワークフロー",
+      "card2Desc": "ソフトのインストール不要で、高解像度画像やPDF、動画・音声をWebブラウザから手軽に処理できます。",
+      "card2Footer": "最適化処理 • スムーズなプレビュー",
+      "card3Title": "21言語グローバル対応",
+      "card3Desc": "日本語・英語・韓国語をはじめ世界の主要21言語をネイティブ水準でサポートし、あらゆる地域のユーザーが快適に利用できます。",
+      "card3Footer": "21言語対応 高精度ローカル辞書搭載",
+      "archTitle": "エンジニアリング・アーキテクチャ",
+      "archSub": "C++高性能コアとWeb標準技術の融合",
+      "archP1": "SNAP CUTはFFmpegやImageMagick、ブラウザAPIを組み合わせ、画像・動画・音声・PDF処理をWebブラウザから直接実行できる統合メディアツールです。",
+      "archP2": "さらに大量バッチ処理が必要なプロユーザー向けにローカル最適化パイプラインを備え、モバイル端末からハイエンドデスクトップまで一貫した最高速度を提供します。"
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "サポート & お問い合わせ",
+      "subtitle": "SNAP CUTチームは皆様からのフィードバックや機能改善のご提案をいつでも歓迎しています。",
+      "ch1Title": "一般サポート窓口",
+      "ch1Sub": "24時間以内に返信",
+      "ch2Title": "法務・プライバシー窓口",
+      "ch2Sub": "3営業日以内に対応",
+      "ch3Title": "提携・広告のお問い合わせ",
+      "ch3Sub": "ビジネス協業のご相談",
+      "sentTitle": "メッセージを送信しました！",
+      "sentDesc": "お問い合わせありがとうございます。ご入力いただいたメールアドレス宛に1営業日以内にご返信いたします。",
+      "sentAnother": "別のお問い合わせを送る",
+      "formTitle": "メッセージを送信",
+      "nameLabel": "お名前（任意）",
+      "namePlaceholder": "山田 太郎",
+      "emailLabel": "返信先メールアドレス（必須）",
+      "subjectLabel": "件名",
+      "subjectPlaceholder": "ツールに関するご質問・不具合報告",
+      "messageLabel": "お問い合わせ内容",
+      "messagePlaceholder": "ご質問内容や発生した状況を詳しくご記入いただくとスムーズに対応できます。",
+      "submitBtn": "送信する"
+    },
+    "legal": {
+      "navPrivacy": "プライバシーポリシー",
+      "navTerms": "利用規約",
+      "navCookies": "クッキーポリシー",
+      "lastUpdated": "最終改定日: {date} · HTTPS転送・約1時間後自動削除ポリシー",
+      "dualActive": "英語原文と並べて表示 (Dual View) 有効",
+      "dualToggle": "英語原文と並べて表示 (Dual View)",
+      "prevailingTitle": "英語原文優先効力のご案内 (Prevailing Language Notice · {lang})",
+      "openDual": "英語原文を開く",
+      "koColHeader": "韓国語基準版 (Korean Reference)",
+      "enColHeader": "英語原文 (English Master Original)",
+      "addendaTitle": "地域別法的特則 (Jurisdiction-Specific Addenda)",
+      "addendaSub": "EU、日本、ブラジル、米国など主要地域の強行法規に基づくユーザー権利を保護するための特別規定です。",
+      "legalContact": "法務窓口: legal@snapcut.io · プライバシー担当: privacy@snapcut.io",
+      "slaText": "受付日から3営業日以内に迅速対応（GDPR第12条および各国個人情報保護法準拠）",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT ガイド — オンライン・メディアツール",
+      "badge": "SNAP CUT オンラインメディアガイド",
+      "h1": "ブラウザから使えるオンライン・メディアツール集",
+      "lead": "画像の背景切り抜き・リサイズ、動画カット・圧縮、音声変換、PDF結合・ロック解除まで、ソフトのインストール不要でWebから利用できます。",
+      "ctaBrowse": "全254+ツール一覧を見る",
+      "pillarsTitle": "SNAP CUTが選ばれる5つの理由",
+      "pillars": [
+        {
+          "title": "HTTPS暗号化・約1時間後に自動削除",
+          "desc": "サーバーで処理されるアップロードおよび結果ファイルは約1時間保管された後、順次自動削除されます。"
+        },
+        {
+          "title": "日次無料枠とPRO一括処理",
+          "desc": "日次の無料回数枠ですぐに試せ、PROでは回数制限解除や複数ファイルの一括ZIPダウンロードに対応します。"
+        },
+        {
+          "title": "ハイブリッド処理アーキテクチャ",
+          "desc": "遠近補正・QR生成・PDF署名はブラウザ内で完結し、背景除去はWebGPU優先試行後にサーバーへフォールバックします。"
+        },
+        {
+          "title": "ワンクリック・パイプライン連携",
+          "desc": "背景切り抜き → リサイズ → WebP圧縮など、複数ツールを直列連結して一括実行できます。"
+        },
+        {
+          "title": "全21言語・モバイル対応",
+          "desc": "PC・スマートフォンを問わず、アプリインストール不要でブラウザから利用できます。"
+        }
+      ],
+      "matrixTitle": "SNAP CUT の処理方式と保管ポリシー",
+      "colMetric": "比較項目",
+      "colCloud": "従来のクラウド型SaaS",
+      "colSnap": "SNAP CUT",
+      "matrixRows": [
+        [
+          "処理方式",
+          "外部サーバーへのアップロード必須",
+          "主にサーバー処理（HTTPS転送・約1時間後に自動削除）"
+        ],
+        [
+          "ファイル保管期間",
+          "サービスにより保管期間が異なる",
+          "アップロード・結果ファイルは約1時間保管後に順次自動削除"
+        ],
+        [
+          "通信セキュリティ",
+          "HTTPS通信",
+          "HTTPS暗号化転送"
+        ],
+        [
+          "インストール",
+          "専用ソフトが必要な場合あり",
+          "不要（PC・モバイルのWebブラウザで利用可能）"
+        ],
+        [
+          "利用プラン",
+          "月額課金・クレジット消費制",
+          "日次無料回数枠あり／PROで回数制限解除・一括ZIP対応"
+        ]
+      ],
+      "workflowTitle": "4ステップ連続チェーン実践ワークフロー",
+      "workflowSteps": [
+        {
+          "title": "超高精度AI背景切り抜き",
+          "desc": "AIモデルで髪の毛や輪郭まで精密に分離します（WebGPU優先試行・非対応時はサーバー処理）。"
+        },
+        {
+          "title": "EC公式規格へ自動リサイズ",
+          "desc": "Amazon・楽天・Shopify等の推奨正方形（1000〜2000px）へ比率維持リサイズ。"
+        },
+        {
+          "title": "ブランドロゴ・電子印影合成",
+          "desc": "透過ロゴや署名を配置し、商品画像の無断転載を抑止。"
+        },
+        {
+          "title": "次世代WebP超軽量圧縮",
+          "desc": "画質を保ったままファイル容量を70%以上削減し高速表示を実現。"
+        }
+      ],
+      "faqTitle": "よくある質問 (FAQ 8選)",
+      "faqs": [
+        {
+          "q": "無料で利用できますか？",
+          "a": "はい、日次の無料回数枠内でご利用いただけます。日次回数制限の解除や一括ZIPダウンロードにはPROプランをご利用ください。"
+        },
+        {
+          "q": "アップロードした画像やPDFはサーバーに保存されますか？",
+          "a": "多くのツールはファイルをサーバーへ送信して処理します。アップロードおよび結果ファイルはダウンロード提供のため約1時間保管された後、順次自動削除されます。"
+        },
+        {
+          "q": "ブラウザ内のみで処理されるツールはありますか？",
+          "a": "はい。遠近補正、QR生成、PDF署名の3ツールはブラウザ内のみで処理されます。背景除去はWebGPUを優先試行し、非対応時はサーバーで処理します。"
+        },
+        {
+          "q": "1日の利用回数制限はありますか？",
+          "a": "無料プランでは日次の利用回数制限があります。PROプランでは日次回数制限の解除、一括処理・ZIPダウンロード、広告待機なしダウンロードに対応します。"
+        },
+        {
+          "q": "iPhone SafariやAndroid Chromeでも動作しますか？",
+          "a": "はい、モバイルレスポンシブに最適化されており、専用アプリ不要でカメラロールから直接編集できます。"
+        },
+        {
+          "q": "複数のツールを連続して自動実行できますか？",
+          "a": "はい、自動化ビルダー(/automate)で最大複数ステップを連結し、ワンクリックで一括適用できます。"
+        },
+        {
+          "q": "写真以外に印鑑や手書き署名の背景透過もできますか？",
+          "a": "はい、紙に押した印鑑や署名を撮影するだけで綺麗な透過PNGを作成でき、PDF電子契約書へ即座に挿入できます。"
+        },
+        {
+          "q": "目的のツールを最速で見つける方法は？",
+          "a": "画面上部の高速検索バーにキーワード（切り抜き、圧縮、PDF等）を入力すると即座にジャンプできます。"
+        }
+      ],
+      "bottomCtaTitle": "今すぐ254+のツールをブラウザで無料体験",
+      "bottomCtaDesc": "会員登録・カード登録・ファイル送信なしで、クリックひとつで即座に起動します。",
+      "bottomCtaBtn": "254+ ツールカタログを探索する"
+    },
+    "files": {
+      "vaultTitle": "オフライン保管庫",
+      "vaultSub": "ブラウザ内 IndexedDB 保存",
+      "assetsTitle": "保管済みメディア資産",
+      "uploadWaiting": "アップロード待機中",
+      "itemsUnit": "{count} 件",
+      "assetsSubRecent": "すべてのファイルはブラウザのIndexedDBへローカル保存されます",
+      "assetsSubUpload": "ドラッグ＆ドロップで新しいファイルをローカル保管",
+      "inspectorTitle": "ファイル・インスペクター",
+      "inspectorSub": "メタデータ & メディアプレビュー",
+      "inspectorEmpty": "一覧からファイルを選択するとプレビューと詳細メタデータが表示されます。",
+      "storageStatusLabel": "保管ステータス",
+      "storageStatusValue": "HTTPS暗号化処理・約1時間後自動削除",
+      "savedAtLabel": "保存日時",
+      "openInEditor": "ツール / エディターで開く",
+      "selectAll": "すべて選択",
+      "selectedCount": "{count}件選択中",
+      "download": "ダウンロード",
+      "zipSelectedTitle": "選択したファイルをZIPバックアップ",
+      "delete": "削除",
+      "zipAllTitle": "保管庫全体をZIPバックアップ",
+      "zipAllBtn": "全体ZIPバックアップ",
+      "emptyTitle": "保管庫にファイルがありません",
+      "emptyDesc": "パイプラインやツールで保存したメディアファイルがブラウザのIndexedDBに保管されます。",
+      "addFromPc": "PCからファイルを追加",
+      "dropHint": "またはこのウィンドウへ直接ドラッグ＆ドロップ",
+      "navMenu": "ナビゲーション",
+      "filterByType": "ファイル種別",
+      "localVaultTitle": "ブラウザ IndexedDB 保管庫",
+      "localVaultDesc": "保管庫に保存したファイルはブラウザのIndexedDBにローカル保管されます。",
+      "usedSpace": "使用容量",
+      "navRecent": "保管済みファイル一覧",
+      "navUpload": "新規追加 / ドロップ",
+      "filterAll": "すべて",
+      "filterImage": "画像",
+      "filterVideo": "動画",
+      "filterAudio": "音声",
+      "filterDoc": "ドキュメント/その他"
+    },
+    "favorites": {
+      "pageTitle": "マイ・お気に入りスタジオ | SNAP CUT",
+      "allFavorites": "すべてのお気に入り",
+      "unclassified": "未分類ツール",
+      "customFolder": "カスタムフォルダ",
+      "sectionSuffix": "ツール集",
+      "boardTab": "ツールボード ({count})",
+      "folderTab": "フォルダ管理 ({count})",
+      "detailMemo": "ツール詳細 & メモ",
+      "vaultTitle": "お気に入り保管庫",
+      "vaultSub": "カスタムフォルダ整理",
+      "dragHint": "ツールをドラッグして並べ替えたり、左側のフォルダへ分類できます",
+      "inspectorTitle": "ツール・インスペクター",
+      "inspectorSub": "フォルダ指定 & 個人メモ",
+      "basicNav": "基本ナビ",
+      "myFolders": "マイフォルダ ({count})",
+      "newFolderTitle": "新規カスタムフォルダ追加",
+      "newFolder": "新規フォルダ",
+      "folderPlaceholder": "フォルダ名（例: YouTubeショート）",
+      "addBtn": "追加",
+      "noFolders": "作成されたフォルダがありません。",
+      "createFirstFolder": "+ 最初のフォルダを作成",
+      "renameTitle": "名前変更",
+      "deleteConfirm": "「{name}」フォルダを削除しますか？（含まれるツールは未分類として残ります）",
+      "deleteTitle": "フォルダ削除",
+      "byCategory": "カテゴリ別まとめ",
+      "catImage": "画像ツール",
+      "catVideo": "動画ツール",
+      "catAudio": "音声ツール",
+      "catPdf": "PDF・文書ツール",
+      "catFiles": "ファイル・圧縮ツール",
+      "localSecureTitle": "ブラウザ内 IndexedDB 保管",
+      "localSecureDesc": "カスタムフォルダとお気に入り設定はお使いのブラウザ内のみに保存されます。",
+      "noSelectedTitle": "選択されたツールはありません",
+      "noSelectedDesc": "中央ボードからツールをクリックするとフォルダ移動・作業メモ・即実行を管理できます。",
+      "assignedFolder": "所属フォルダ",
+      "quickNewFolder": "+ 新規フォルダ",
+      "newFolderInput": "新規フォルダ名...",
+      "moveBtn": "移動",
+      "unclassifiedDefault": "未分類（デフォルト保管）",
+      "memoTitle": "個人作業メモ (Tips & Presets)",
+      "memoPlaceholder": "よく使う設定値やコツを記録できます（例: 横1080px, 品質92%固定）",
+      "memoAutoSave": "入力後、外側をクリックするとブラウザへ自動保存されます。",
+      "runNow": "このツールを今すぐ実行",
+      "removeFav": "お気に入りから削除",
+      "searchInFolder": "{name} 内で検索...",
+      "sortCustom": "カスタム順",
+      "sortRecent": "追加順",
+      "sortName": "名前順",
+      "viewGrid": "グリッド表示",
+      "viewList": "リスト表示",
+      "emptySearch": "検索結果がありません",
+      "emptyFav": "お気に入りツールがありません",
+      "emptySearchDesc": "「{query}」に一致するツールが見つかりませんでした。",
+      "emptyFavDesc": "ツール一覧画面でピン（📌）アイコンをクリックすると自分専用フォルダへ保存できます。",
+      "browseAllBtn": "全ツール一覧を見る",
+      "unpinTitle": "お気に入り解除",
+      "runBtn": "実行"
+    },
+    "wallet": {
+      "pageTitle": "クリエイターウォレット | SNAP CUT",
+      "walletStudio": "ウォレットスタジオ",
+      "myAssets": "マイ資産 ({points} P)",
+      "navTitle": "ナビゲーション",
+      "sidebarTitle": "クリエイターウォレット",
+      "vaultSub": "ブラウザ内ローカル保管庫",
+      "vaultDesc": "クレジット残高と台帳はブラウザ内に暗号化保存されます。",
+      "availablePoints": "{points} P 利用可能",
+      "assetsBoardTitle": "マイ資産 & パス状況",
+      "assetsBoardSub": "リアルタイムクレジット & メンバーパス",
+      "tabStore": "リワード交換ストア",
+      "tabLedger": "PoE ロイヤリティ台帳",
+      "tabBrand": "クリエイターブランド設定",
+      "tabGuide": "クレジット＆パスガイド",
+      "badge4": "4種",
+      "badge4Steps": "4ステップ",
+      "badgeRecords": "{count}件の記録",
+      "tierMaster": "MASTER ランク",
+      "tierPro": "PRO ランク",
+      "tierStarter": "STARTER ランク",
+      "active": "有効",
+      "subStore": "獲得ポイントで広告なしダウンロード・フィードブースト・100枚一括パスを即座に有効化できます",
+      "subLedger": "ワークフロー実行履歴およびリワード交換履歴",
+      "subBrand": "広場に表示されるニックネームと公式プロモーションURLを管理",
+      "subGuide": "ポイントとオーガニック流入を積み上げるWebベースのロイヤリティ構造",
+      "quickStudios": "連携スタジオへ",
+      "plazaTitle": "クリエイター広場",
+      "plazaSub": "コミュニティ・パイプラインハブ",
+      "managerTitle": "パイプライン管理",
+      "managerSub": "記事アンロック & 公開管理",
+      "builderTitle": "自動化ビルダー",
+      "builderSub": "新しいチェーンを組む",
+      "countUnit": "{count}件",
+      "heroCredits": "保有クレジット",
+      "totalEarned": "累計獲得 {points} P",
+      "storeExchange": "ストア交換",
+      "instantUse": "即時利用可能",
+      "summaryTitle": "活動 & パス要約",
+      "realtime": "リアルタイム",
+      "poeRoyalty": "PoE 累計ロイヤリティ",
+      "poeRoyaltySub": "他者実行ごとに 공유 링크 還元",
+      "viewLedger": "台帳を見る ↗",
+      "managedPipes": "管理パイプライン",
+      "managedPipesSub": "公開 {pub}件 · 記事解除 {unl}件",
+      "manageChains": "チェーン管理 ↗",
+      "adFreeTitle": "広告なしダウンロード",
+      "adFreeIdle": "全ツール 0秒スキップ",
+      "statusActive": "有効中",
+      "statusInactive": "未適用",
+      "vipBatchTitle": "100枚バッチ & ブースト",
+      "boostPinned": "フィード固定 · {remain}",
+      "defaultEngine": "基本3ファイル一括処理モード",
+      "statusVip": "VIP有効",
+      "statusBoost": "ブースト中",
+      "statusDefault": "基本",
+      "earnInPlazaBtn": "クリエイター広場でポイント獲得",
+      "storeHeader": "4大メンバーリワード ワンクリック交換",
+      "storeSubHeader": "各カードの特典と予想残高を確認して即座に有効化できます",
+      "voucherAdFreeTitle": "24時間 広告なし高速パス",
+      "voucherAdFreeSub": "0秒ダウンロード · 待機広告を完全スキップ",
+      "voucherArticleTitle": "AdSense記事 & バックリンク解除",
+      "voucherArticleSub": "SEO記事 · 永続ロイヤリティディープリンク",
+      "voucherBoostTitle": "広場フィード 24h 最上部ブースト",
+      "voucherBoostSub": "最上部ピン固定 · BOOST専用バッジ",
+      "voucherVipTitle": "30日間 VIP 無制限フリーパス",
+      "voucherVipSub": "30日間完全広告なし · 100枚並列バッチ",
+      "expectedBalance": "交換後の予想残高",
+      "neededCredits": "不足クレジット",
+      "remainingPoints": "{points} P 残り",
+      "shortPoints": "{points} P 不足 · 獲得方法 →",
+      "unlockInManager": "パイプライン管理で記事解除",
+      "activateFor": "{cost} P で即時有効化",
+      "needPointsBtn": "{cost} P 必要（保有 {points} P）",
+      "extend24h": "24時間延長する ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "電子署名を新しいレイヤーに配置しました。ドラッグして位置を調整できます。",
+      "toolboxTitle": "ツールボックス",
+      "toolboxSub": "標準ショートカット & 精密ブラシ",
+      "layersTitle": "レイヤー & 属性",
+      "layersSub": "ブレンドモード・不透明度・階層管理",
+      "presetHeader": "ワンクリック・キャンバス規格",
+      "presetSub": "クリックで即座に開始",
+      "dropZoneAria": "画像ドロップゾーン",
+      "undoTitle": "元に戻す (Ctrl+Z)",
+      "redoTitle": "やり直す (Ctrl+Shift+Z)",
+      "zoomOutTitle": "縮小 (Ctrl -)",
+      "zoomInTitle": "拡大 (Ctrl +)",
+      "exportBtn": "書き出し",
+      "tabLayers": "レイヤー",
+      "tabAdjustments": "色調補正",
+      "tabHistory": "履歴",
+      "expandPanel": "パネルを開く",
+      "activeColor": "選択色",
+      "bgColorTitle": "背景色: {color}",
+      "fgColorTitle": "前景色: {color}",
+      "swapColors": "色を入れ替え (X)",
+      "resetColors": "白黒にリセット (D)",
+      "tools": {
+        "move": "移動 (Move)",
+        "transform": "自由変形",
+        "marquee-rect": "長方形選択",
+        "lasso-free": "なげなわ",
+        "magic-wand": "自動選択",
+        "crop": "切り抜き",
+        "eyedropper": "スポイト",
+        "brush": "ブラシ",
+        "pencil": "鉛筆",
+        "clone-stamp": "コピースタンプ",
+        "signature-stamp": "署名スタンプ",
+        "eraser": "消しゴム",
+        "fill": "塗りつぶし",
+        "gradient": "グラデーション",
+        "blur-brush": "ぼかし (Blur)",
+        "sharpen-brush": "シャープ",
+        "smudge": "指先",
+        "dodge": "覆い焼き (明)",
+        "burn": "焼き込み (暗)",
+        "shape-rect": "シェイプ",
+        "text": "文字 (Text)",
+        "hand": "手のひら (Pan)",
+        "zoom": "ズーム (Zoom)"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "Webベースエンジン・インストール不要",
+    "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由",
+    "badgeLabel": "インストール不要 · 約1時間で自動削除",
+    "ctaDefault": "ブラウザで今すぐ実行",
+    "beforeBadge": "処理前",
+    "afterBadge": "処理後",
+    "beforeLabel": "元ファイル",
+    "afterLabel": "最適化済み",
+    "metricTag": "HTTPS・約1時間後自動削除",
+    "colLegacy": "従来のクラウドサイト",
+    "colSnapcut": "SnapCut Web",
+    "pipelineEyebrow": "Web処理アーキテクチャ",
+    "pipelineTitle": "5段階 Web処理パイプライン",
+    "faqEyebrow": "よくある質問 (FAQ)",
+    "faqTitle": "{toolName} よくある質問と回答"
+  },
+  "categories": {
+    "essentials": "基本ツール",
+    "adjustments": "調整",
+    "enhance": "補正 & AI",
+    "watermark": "ウォーターマークとオーバーレイ",
+    "layout": "レイアウトと構図",
+    "utilities": "ユーティリティ",
+    "optimization": "最適化",
+    "format": "フォーマットと変換",
+    "video-edit": "Video",
+    "video-convert": "変換",
+    "video-effects": "エフェクト & 合成",
+    "video-subtitles": "字幕",
+    "video-metadata": "メタデータ",
+    "audio-edit": "編集",
+    "audio-convert": "変換",
+    "audio-effects": "エフェクト & 合成",
+    "audio-metadata": "メタデータ",
+    "pdf-organize": "整理",
+    "pdf-edit": "編集 & 注釈",
+    "pdf-security": "セキュリティ",
+    "pdf-optimize": "最適化",
+    "doc-convert": "変換",
+    "data": "ファイル",
+    "archives": "アーカイブ"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AACをFLACに変換",
+      "title": "AACをFLACに変換",
+      "subtitle": "AACをFLACにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AACをMP3に変換",
+      "title": "AACをMP3に変換",
+      "subtitle": "AACをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AACをWAVに変換",
+      "title": "AACをWAVに変換",
+      "subtitle": "AACをWAVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "色調整",
+      "title": "色調整",
+      "subtitle": "明るさ、コントラスト、露出、彩度、色温度、シャープネス、エフェクト",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "AIキャンバス拡張",
+      "title": "AIキャンバス拡張",
+      "subtitle": "AIフィルでキャンバスを拡張",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "アスペクトパディング",
+      "title": "アスペクトパディング",
+      "subtitle": "目標のアスペクト比に合わせて単色バーを追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "音声チャンネル",
+      "title": "音声チャンネル",
+      "subtitle": "モノラル・ステレオの切り替えや左右チャンネルの入れ替え",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "音声メタデータ",
+      "title": "音声メタデータ",
+      "subtitle": "音声タグ (ID3) の表示、編集、削除",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "音声速度",
+      "title": "音声速度",
+      "subtitle": "音声の再生速度を加速または減速",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "自動字幕",
+      "title": "自動字幕",
+      "subtitle": "動画の音声トラックから字幕ファイルを生成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVIをGIFに変換",
+      "title": "AVIをGIFに変換",
+      "subtitle": "AVIをGIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVIをMKVに変換",
+      "title": "AVIをMKVに変換",
+      "subtitle": "AVIをMKVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVIをMOVに変換",
+      "title": "AVIをMOVに変換",
+      "subtitle": "AVIをMOVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVIをMP3に変換",
+      "title": "AVIをMP3に変換",
+      "subtitle": "AVIをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVIをMP4に変換",
+      "title": "AVIをMP4に変換",
+      "subtitle": "AVIをMP4にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "背景置換",
+      "title": "背景置換",
+      "subtitle": "画像の背景を単色に置き換えます",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "バーコード生成",
+      "title": "バーコード生成",
+      "subtitle": "Code 128、EAN-13、UPC-A、Code 39、ITF-14、Data Matrix のバーコードを生成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "バーコードリーダー",
+      "title": "バーコードリーダー",
+      "subtitle": "画像からQRコード、バーコード、二次元コードをスキャン",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "スクリーンショット美化",
+      "title": "スクリーンショット美化",
+      "subtitle": "スクリーンショットにグラデーション背景、デバイスフレーム、シャドウ、SNSサイズを追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "背景ぼかし",
+      "title": "背景ぼかし",
+      "subtitle": "被写体を鮮明に保ちながら背景をぼかします",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "顔/個人情報ぼかし",
+      "title": "顔/個人情報ぼかし",
+      "subtitle": "顔と機密情報を自動検出してぼかし",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "ぼかしパディング",
+      "title": "ぼかしパディング",
+      "subtitle": "ぼかした動画のコピーで余白を埋める",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF 小冊子",
+      "title": "PDF 小冊子",
+      "subtitle": "折り込み小冊子用にページを配置",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "ボーダーとフレーム",
+      "title": "ボーダーとフレーム",
+      "subtitle": "ボーダー、パディング、角丸、シャドウをワンクリックプリセットで追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop border to add",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "一括リネーム",
+      "title": "一括リネーム",
+      "subtitle": "パターンで複数ファイルを一括リネーム",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "字幕焼き込み",
+      "title": "字幕焼き込み",
+      "subtitle": "動画フレームに字幕を恒久的に焼き込む",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "FPS 変更",
+      "title": "FPS 変更",
+      "subtitle": "動画のフレームレートを変更",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "チャート作成",
+      "title": "チャート作成",
+      "subtitle": "CSV または JSON データから棒グラフ、折れ線グラフ、円グラフを作成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "円形クロップ",
+      "title": "円形クロップ",
+      "subtitle": "画像を中央の円形にクロップし、角を透明にする",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "コラージュ / グリッド",
+      "title": "コラージュ / グリッド",
+      "subtitle": "25以上のテンプレートで画像を美しいグリッドコラージュに合成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop collage to create",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "色覚シミュレーション",
+      "title": "色覚シミュレーション",
+      "subtitle": "さまざまな色覚特性での画像の見え方をシミュレート",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "カラーパレット",
+      "title": "カラーパレット",
+      "subtitle": "画像からドミナントカラーを抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "AIカラー化",
+      "title": "AIカラー化",
+      "subtitle": "AIディープラーニングモデルで白黒写真をフルカラーに変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "画像比較",
+      "title": "画像比較",
+      "subtitle": "2枚の画像を並べて比較",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop images to compare",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "PDF文書比較",
+      "title": "PDF文書比較",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "画像合成",
+      "title": "画像合成",
+      "subtitle": "位置と不透明度で画像をレイヤー合成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "圧縮",
+      "title": "圧縮",
+      "subtitle": "品質またはターゲットサイズでファイルサイズを削減",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "画像をドロップして圧縮",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF 圧縮",
+      "title": "PDF 圧縮",
+      "subtitle": "PDF のファイルサイズを圧縮",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "動画圧縮",
+      "title": "動画圧縮",
+      "subtitle": "品質を調整して動画のファイルサイズを圧縮",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "コンテンツ認識リサイズ",
+      "title": "コンテンツ認識リサイズ",
+      "subtitle": "重要なコンテンツを保護しながらインテリジェントにリサイズ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "変換",
+      "title": "変換",
+      "subtitle": "画像フォーマット間の変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "音声変換",
+      "title": "音声変換",
+      "subtitle": "MP3、WAV、OGG などの音声形式を相互変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "文書変換",
+      "title": "文書変換",
+      "subtitle": "Word、OpenDocument、RTF、プレーンテキスト形式を相互変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "プレゼンテーション変換",
+      "title": "プレゼンテーション変換",
+      "subtitle": "PowerPoint と OpenDocument プレゼンテーション形式を相互変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "スプレッドシート変換",
+      "title": "スプレッドシート変換",
+      "subtitle": "Excel、OpenDocument、CSV 形式を相互変換。複数シートのブックは最初のシートを CSV に出力します。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "動画変換",
+      "title": "動画変換",
+      "subtitle": "MP4、MOV、WebM 間で動画を変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "ZIP 作成",
+      "title": "ZIP 作成",
+      "subtitle": "複数のファイルを1つの ZIP アーカイブにまとめる",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "クロップ",
+      "title": "クロップ",
+      "subtitle": "自由クロップ、アスペクト比プリセット、シェイプクロップ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop image to crop",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF クロップ",
+      "title": "PDF クロップ",
+      "subtitle": "全ページを均一な余白でクロップ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "動画クロップ",
+      "title": "動画クロップ",
+      "subtitle": "動画の一部分をクロップ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV / Excel 変換",
+      "title": "CSV / Excel 変換",
+      "subtitle": "CSV と Excel (XLSX) を双方向で変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV / JSON 変換",
+      "title": "CSV / JSON 変換",
+      "subtitle": "CSV と JSON を双方向で変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "デュオトーン",
+      "title": "デュオトーン",
+      "subtitle": "カスタムのシャドウとハイライト色で2色デュオトーン効果を適用",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "メタデータ編集",
+      "title": "メタデータ編集",
+      "subtitle": "EXIF、IPTC、XMP、GPS、キーワード、日付を編集",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "字幕埋め込み",
+      "title": "字幕埋め込み",
+      "subtitle": "動画コンテナに字幕トラックを埋め込む",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "顔エンハンスメント",
+      "title": "顔エンハンスメント",
+      "subtitle": "AIで顔を修復・エンハンス",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPSをJPGに変換",
+      "title": "EPSをJPGに変換",
+      "subtitle": "EPSをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPSをPDFに変換",
+      "title": "EPSをPDFに変換",
+      "subtitle": "EPSをPDFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPSをPNGに変換",
+      "title": "EPSをPNGに変換",
+      "subtitle": "EPSをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPSをSVGに変換",
+      "title": "EPSをSVGに変換",
+      "subtitle": "EPSをSVGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "EPUB 変換",
+      "title": "EPUB 変換",
+      "subtitle": "EPUB を PDF、DOCX、HTML、Markdown に変換。書籍内の外部リソースは取得されません。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "オブジェクト消去",
+      "title": "オブジェクト消去",
+      "subtitle": "AIで不要なオブジェクトを除去",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "ExcelをCSVに変換",
+      "title": "ExcelをCSVに変換",
+      "subtitle": "ExcelをCSVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel を PDF に変換",
+      "title": "Excel を PDF に変換",
+      "subtitle": "スプレッドシートを PDF に変換。幅の広いシートは複数ページに分割されることがあります。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "音声抽出",
+      "title": "音声抽出",
+      "subtitle": "動画から音声トラックを抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "ページ抽出",
+      "title": "ページ抽出",
+      "subtitle": "選択したページを新しい PDF に抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "字幕抽出",
+      "title": "字幕抽出",
+      "subtitle": "動画から字幕トラックを SRT ファイルとして抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "ZIP 展開",
+      "title": "ZIP 展開",
+      "subtitle": "爆弾保護付きで ZIP アーカイブからファイルを安全に展開。単一ファイルのアーカイブはそのまま返します。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "音声フェード",
+      "title": "音声フェード",
+      "subtitle": "音声にフェードイン・フェードアウト効果を追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "Faviconジェネレーター",
+      "title": "Faviconジェネレーター",
+      "subtitle": "すべてのFaviconとアプリアイコンサイズを生成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "重複検出",
+      "title": "重複検出",
+      "subtitle": "重複および類似画像を検出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLACをMP3に変換",
+      "title": "FLACをMP3に変換",
+      "subtitle": "FLACをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "PDF フラット化",
+      "title": "PDF フラット化",
+      "subtitle": "フォームと注釈をページコンテンツに固定",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIFをJPGに変換",
+      "title": "GIFをJPGに変換",
+      "subtitle": "GIFをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIFをMOVに変換",
+      "title": "GIFをMOVに変換",
+      "subtitle": "GIFをMOVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIFをMP4に変換",
+      "title": "GIFをMP4に変換",
+      "subtitle": "GIFをMP4にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIFをPDFに変換",
+      "title": "GIFをPDFに変換",
+      "subtitle": "GIFをPDFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIFをPNGに変換",
+      "title": "GIFをPNGに変換",
+      "subtitle": "GIFをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF を動画に変換",
+      "title": "GIF を動画に変換",
+      "subtitle": "アニメーション GIF を MP4 または WebM 動画に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIFをWEBMに変換",
+      "title": "GIFをWEBMに変換",
+      "subtitle": "GIFをWEBMにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "GIFツール",
+      "title": "GIFツール",
+      "subtitle": "アニメーションGIFのリサイズ、最適化、速度変更、逆再生、フレーム抽出、回転",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "GIF/WebP コンバーター",
+      "title": "GIF/WebP コンバーター",
+      "subtitle": "アニメーション GIF と WebP を全フレーム保持で相互変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF グレースケール化",
+      "title": "PDF グレースケール化",
+      "subtitle": "すべての色をグレースケールに変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEICをAVIFに変換",
+      "title": "HEICをAVIFに変換",
+      "subtitle": "HEICをAVIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEICをJPGに変換",
+      "title": "HEICをJPGに変換",
+      "subtitle": "HEICをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "HEICファイルをドロップ",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEICをPDFに変換",
+      "title": "HEICをPDFに変換",
+      "subtitle": "HEICをPDFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEICをPNGに変換",
+      "title": "HEICをPNGに変換",
+      "subtitle": "HEICをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "ヒストグラム",
+      "title": "ヒストグラム",
+      "subtitle": "画像から RGB ヒストグラムチャートを生成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML から画像",
+      "title": "HTML から画像",
+      "subtitle": "ウェブページを高品質な画像としてキャプチャ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML を PDF に変換",
+      "title": "HTML を PDF に変換",
+      "subtitle": "HTML ファイルを PDF に変換。プライバシー保護のため外部リソースは無効です。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "画像エンハンスメント",
+      "title": "画像エンハンスメント",
+      "subtitle": "ワンクリックで露出、コントラスト、カラー、シャープネスをスマート補正",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "画像パディング",
+      "title": "画像パディング",
+      "subtitle": "単色背景で画像を目標のアスペクト比にパディング",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "画像からBase64",
+      "title": "画像からBase64",
+      "subtitle": "画像をBase64文字列に変換してHTML、CSS等に埋め込み",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop image to encode",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "画像からPDF",
+      "title": "画像からPDF",
+      "subtitle": "複数の画像をPDFドキュメントに結合",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop images to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "画像から動画",
+      "title": "画像から動画",
+      "subtitle": "複数の画像からスライドショー動画を作成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "画像情報",
+      "title": "画像情報",
+      "subtitle": "すべてのメタデータと画像プロパティを表示",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPGをAVIFに変換",
+      "title": "JPGをAVIFに変換",
+      "subtitle": "JPGをAVIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPGをEPSに変換",
+      "title": "JPGをEPSに変換",
+      "subtitle": "JPGをEPSにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPGをGIFに変換",
+      "title": "JPGをGIFに変換",
+      "subtitle": "JPGをGIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPGをPDFに変換",
+      "title": "JPGをPDFに変換",
+      "subtitle": "JPGをPDFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPGをPNGに変換",
+      "title": "JPGをPNGに変換",
+      "subtitle": "JPGをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPGをSVGに変換",
+      "title": "JPGをSVGに変換",
+      "subtitle": "JPGをSVGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPGをTIFFに変換",
+      "title": "JPGをTIFFに変換",
+      "subtitle": "JPGをTIFFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPGをWebPに変換",
+      "title": "JPGをWebPに変換",
+      "subtitle": "JPGをWebPにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON / XML 変換",
+      "title": "JSON / XML 変換",
+      "subtitle": "JSON と XML を双方向で変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF Web 最適化",
+      "title": "PDF Web 最適化",
+      "subtitle": "Web 表示用に PDF をリニアライズ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "動画ループ作成",
+      "title": "動画ループ作成",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "LQIP プレースホルダー",
+      "title": "LQIP プレースホルダー",
+      "subtitle": "base64 データ URI 付きの低品質プレースホルダー画像を生成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4AをMP3に変換",
+      "title": "M4AをMP3に変換",
+      "subtitle": "M4AをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4AをWAVに変換",
+      "title": "M4AをWAVに変換",
+      "subtitle": "M4AをWAVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown を Word に変換",
+      "title": "Markdown を Word に変換",
+      "subtitle": "Markdown ファイルを Word 文書 (DOCX) に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown を HTML に変換",
+      "title": "Markdown を HTML に変換",
+      "subtitle": "Markdown ファイルを単独の HTML ページに変換。ソース内の外部画像はそのまま出力されます。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop MD to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown を PDF に変換",
+      "title": "Markdown を PDF に変換",
+      "subtitle": "Markdown ファイルをスタイル付き PDF に変換。プライバシー保護のため外部リソースは無効です。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "Memeジェネレーター",
+      "title": "Memeジェネレーター",
+      "subtitle": "人気テンプレートまたは自分の画像でMemeを作成。クラシックなImpactスタイルのテキストで、フォント、色、位置をカスタマイズ可能。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop meme to create",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "音声結合",
+      "title": "音声結合",
+      "subtitle": "複数の音声ファイルを1つに結合",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "CSV 結合",
+      "title": "CSV 結合",
+      "subtitle": "列が一致する複数の CSV または TSV ファイルを1つに結合",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "PDF 結合",
+      "title": "PDF 結合",
+      "subtitle": "複数の PDF を1つに結合",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "動画結合",
+      "title": "動画結合",
+      "subtitle": "複数の動画クリップを1つのファイルに結合",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKVをAVIに変換",
+      "title": "MKVをAVIに変換",
+      "subtitle": "MKVをAVIにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKVをGIFに変換",
+      "title": "MKVをGIFに変換",
+      "subtitle": "MKVをGIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKVをMOVに変換",
+      "title": "MKVをMOVに変換",
+      "subtitle": "MKVをMOVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKVをMP3に変換",
+      "title": "MKVをMP3に変換",
+      "subtitle": "MKVをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKVをMP4に変換",
+      "title": "MKVをMP4に変換",
+      "subtitle": "MKVをMP4にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOVをAVIに変換",
+      "title": "MOVをAVIに変換",
+      "subtitle": "MOVをAVIにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOVをGIFに変換",
+      "title": "MOVをGIFに変換",
+      "subtitle": "MOVをGIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOVをMP3に変換",
+      "title": "MOVをMP3に変換",
+      "subtitle": "MOVをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOVをMP4に変換",
+      "title": "MOVをMP4に変換",
+      "subtitle": "MOVをMP4にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOVをWAVに変換",
+      "title": "MOVをWAVに変換",
+      "subtitle": "MOVをWAVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3をWAVに変換",
+      "title": "MP3をWAVに変換",
+      "subtitle": "MP3をWAVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4をAVIに変換",
+      "title": "MP4をAVIに変換",
+      "subtitle": "MP4をAVIにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4をGIFに変換",
+      "title": "MP4をGIFに変換",
+      "subtitle": "MP4をGIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4をMOVに変換",
+      "title": "MP4をMOVに変換",
+      "subtitle": "MP4をMOVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4をMP3に変換",
+      "title": "MP4をMP3に変換",
+      "subtitle": "MP4をMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "MP4をドロップして音声抽出",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4をOGGに変換",
+      "title": "MP4をOGGに変換",
+      "subtitle": "MP4をOGGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4をWAVに変換",
+      "title": "MP4をWAVに変換",
+      "subtitle": "MP4をWAVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4をWEBMに変換",
+      "title": "MP4をWEBMに変換",
+      "subtitle": "MP4をWEBMにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "動画ミュート",
+      "title": "動画ミュート",
+      "subtitle": "動画から音声トラックを削除",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "ノイズ低減",
+      "title": "ノイズ低減",
+      "subtitle": "FFT ベースのノイズ除去で背景ノイズを低減",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "ノイズ除去",
+      "title": "ノイズ除去",
+      "subtitle": "AIによるノイズ・粒子除去",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "音声ノーマライズ",
+      "title": "音声ノーマライズ",
+      "subtitle": "音量を放送基準レベルに均一化",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF 面付け",
+      "title": "PDF 面付け",
+      "subtitle": "1枚のシートに複数ページを配置",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "画像から文字を抽出 (OCR)",
+      "title": "画像から文字を抽出 (OCR)",
+      "subtitle": "AIで画像からテキストを高精度に抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop text to extract",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "PDFから文字を抽出 (OCR)",
+      "title": "PDFから文字を抽出 (OCR)",
+      "subtitle": "AI搭載のOCRでPDF文書からテキストを抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGGをMP3に変換",
+      "title": "OGGをMP3に変換",
+      "subtitle": "OGGをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGGをWAVに変換",
+      "title": "OGGをWAVに変換",
+      "subtitle": "OGGをWAVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "Web最適化",
+      "title": "Web最適化",
+      "subtitle": "フォーマット変換、品質調整、ライブプレビューでWeb向けに画像を最適化",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "PDF 整理",
+      "title": "PDF 整理",
+      "subtitle": "ページ順を指定して並べ替え",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "証明写真",
+      "title": "証明写真",
+      "subtitle": "顔自動検出付き、政府規格準拠のパスポート、ビザ、身分証写真を作成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop passport to crop",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "PDF メタデータ",
+      "title": "PDF メタデータ",
+      "subtitle": "PDF 文書のメタデータを読み書き",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "PDF ページ番号",
+      "title": "PDF ページ番号",
+      "subtitle": "全ページにページ番号を追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDFをExcelに変換",
+      "title": "PDFをExcelに変換",
+      "subtitle": "Online PDF to Excel converter for tables. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop tables to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDFをHTMLに変換",
+      "title": "PDFをHTMLに変換",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDFから画像",
+      "title": "PDFから画像",
+      "subtitle": "PDFページを画像に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop pages to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDFをJPGに変換",
+      "title": "PDFをJPGに変換",
+      "subtitle": "PDFをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDFをPNGに変換",
+      "title": "PDFをPNGに変換",
+      "subtitle": "PDFをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDFをPowerPointに変換",
+      "title": "PDFをPowerPointに変換",
+      "subtitle": "Online PDF to PowerPoint converter for slides. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop slides to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF からテキスト",
+      "title": "PDF からテキスト",
+      "subtitle": "PDF からプレーンテキストを抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDFをTIFFに変換",
+      "title": "PDFをTIFFに変換",
+      "subtitle": "PDFをTIFFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF を Word に変換",
+      "title": "PDF を Word に変換",
+      "subtitle": "テキストベースの PDF に最適。スキャンページには OCR が必要です。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "PDFをドロップしてWord変換",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDFをXMLに変換",
+      "title": "PDFをXMLに変換",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "PDF/A 変換",
+      "title": "PDF/A 変換",
+      "subtitle": "長期保存用 PDF/A-2 に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "透視・傾き補正",
+      "title": "透視・傾き補正",
+      "subtitle": "斜めに撮影されたレシートや書類を4点ピンで水平に補正しスキャン",
+      "badge": "インストール不要 · ブラウザ内で処理",
+      "cta": "書類・レシート写真をここにドロップ",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "ピッチシフト",
+      "title": "ピッチシフト",
+      "subtitle": "速度を変えずに半音単位でピッチを上下",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "ピクセル化",
+      "title": "ピクセル化",
+      "subtitle": "画像全体または特定の領域にピクセル化効果を適用",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNGをAVIFに変換",
+      "title": "PNGをAVIFに変換",
+      "subtitle": "PNGをAVIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNGをEPSに変換",
+      "title": "PNGをEPSに変換",
+      "subtitle": "PNGをEPSにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNGをGIFに変換",
+      "title": "PNGをGIFに変換",
+      "subtitle": "PNGをGIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNGをJPGに変換",
+      "title": "PNGをJPGに変換",
+      "subtitle": "PNGをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNGをPDFに変換",
+      "title": "PNGをPDFに変換",
+      "subtitle": "PNGをPDFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNGをSVGに変換",
+      "title": "PNGをSVGに変換",
+      "subtitle": "PNGをSVGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNGをTIFFに変換",
+      "title": "PNGをTIFFに変換",
+      "subtitle": "PNGをTIFFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNGをWebPに変換",
+      "title": "PNGをWebPに変換",
+      "subtitle": "PNGをWebPにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint を PDF に変換",
+      "title": "PowerPoint を PDF に変換",
+      "subtitle": "プレゼンテーションを PDF に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPointをPDFに変換",
+      "title": "PowerPointをPDFに変換",
+      "subtitle": "Online PPTX to PDF converter. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "PDF 保護",
+      "title": "PDF 保護",
+      "subtitle": "パスワード保護を追加 (AES-256 暗号化)",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSDをJPGに変換",
+      "title": "PSDをJPGに変換",
+      "subtitle": "PSDをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSDをPNGに変換",
+      "title": "PSDをPNGに変換",
+      "subtitle": "PSDをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSDをSVGに変換",
+      "title": "PSDをSVGに変換",
+      "subtitle": "PSDをSVGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "QRコードジェネレーター",
+      "title": "QRコードジェネレーター",
+      "subtitle": "カスタムカラー、パターン、ロゴ付きのQRコードを生成",
+      "badge": "インストール不要 · ブラウザ内で処理",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "赤目補正",
+      "title": "赤目補正",
+      "subtitle": "AIによるフラッシュ写真の赤目検出と補正",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "PDF 墨消し",
+      "title": "PDF 墨消し",
+      "subtitle": "テキストを完全に削除 (検証済みの墨消し)",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "背景除去",
+      "title": "背景除去",
+      "subtitle": "AIによる背景除去",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "ページ削除",
+      "title": "ページ削除",
+      "subtitle": "PDF から指定ページを削除",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF 修復",
+      "title": "PDF 修復",
+      "subtitle": "破損した PDF の修復を試行",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "音声差し替え",
+      "title": "音声差し替え",
+      "subtitle": "動画の音声トラックを別のファイルに差し替え",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "色の置換と反転",
+      "title": "色の置換と反転",
+      "subtitle": "特定の色を置換または反転",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "リサイズ",
+      "title": "リサイズ",
+      "subtitle": "ピクセル、パーセント、SNSプリセットでリサイズ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop image to resize",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "動画リサイズ",
+      "title": "動画リサイズ",
+      "subtitle": "動画を新しい解像度やプリセットサイズに拡大縮小",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "写真修復",
+      "title": "写真修復",
+      "subtitle": "AIで古い写真の傷、破れ、ダメージを修復",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "音声逆再生",
+      "title": "音声逆再生",
+      "subtitle": "音声を逆方向に再生",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "動画逆再生",
+      "title": "動画逆再生",
+      "subtitle": "動画クリップを逆方向に再生",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "着信音作成",
+      "title": "着信音作成",
+      "subtitle": "音声ファイルから着信音クリップを作成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "回転と反転",
+      "title": "回転と反転",
+      "subtitle": "画像の回転、反転、傾き補正",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop image to rotate",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "PDF 回転",
+      "title": "PDF 回転",
+      "subtitle": "PDF のページを回転",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "動画回転",
+      "title": "動画回転",
+      "subtitle": "動画を回転または反転",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "シャープニング",
+      "title": "シャープニング",
+      "subtitle": "アダプティブ、アンシャープマスク、ハイパスシャープニング（プリセット付き）",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "インストール不要 · ブラウザ内で処理",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "無音除去",
+      "title": "無音除去",
+      "subtitle": "音声から無音部分を除去",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "スマートクロップ",
+      "title": "スマートクロップ",
+      "subtitle": "被写体、顔、トリミングベースのスマートクロップ",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "画像分割",
+      "title": "画像分割",
+      "subtitle": "グリッドまたはピクセルサイズで画像を分割（ライブプレビュー付き）",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "音声分割",
+      "title": "音声分割",
+      "subtitle": "時間、均等分割、または無音検出で音声を分割",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "CSV 分割",
+      "title": "CSV 分割",
+      "subtitle": "行数を指定して CSV を小さなファイルに分割",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "PDF 分割",
+      "title": "PDF 分割",
+      "subtitle": "ページを抽出または分割",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "スプライトシート",
+      "title": "スプライトシート",
+      "subtitle": "複数の画像を1枚のスプライトシートに結合",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "動画手ブレ補正",
+      "title": "動画手ブレ補正",
+      "subtitle": "2パス処理でカメラの手ブレを軽減",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "画像結合",
+      "title": "画像結合",
+      "subtitle": "画像を横並び、縦並び、またはグリッドで結合",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "メタデータ削除",
+      "title": "メタデータ削除",
+      "subtitle": "EXIF、GPS、カメラ情報を削除",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVGをJPGに変換",
+      "title": "SVGをJPGに変換",
+      "subtitle": "SVGをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVGをPNGに変換",
+      "title": "SVGをPNGに変換",
+      "subtitle": "SVGをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop SVG to render",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVGからラスター",
+      "title": "SVGからラスター",
+      "subtitle": "SVGをPNG、JPEG、WebP、AVIF、TIFF、GIF、HEIFにカスタムスケール・DPIで変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "テキストオーバーレイ",
+      "title": "テキストオーバーレイ",
+      "subtitle": "画像にスタイル付きテキストを追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFFをJPGに変換",
+      "title": "TIFFをJPGに変換",
+      "subtitle": "TIFFをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFFをPDFに変換",
+      "title": "TIFFをPDFに変換",
+      "subtitle": "TIFFをPDFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFFをPNGに変換",
+      "title": "TIFFをPNGに変換",
+      "subtitle": "TIFFをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFFをSVGに変換",
+      "title": "TIFFをSVGに変換",
+      "subtitle": "TIFFをSVGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "EPUB に変換",
+      "title": "EPUB に変換",
+      "subtitle": "Word、Markdown、HTML、プレーンテキストファイルを EPUB に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "音声文字起こし",
+      "title": "音声文字起こし",
+      "subtitle": "AI搭載の文字起こしで音声をテキストに変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "PNG透過修正",
+      "title": "PNG透過修正",
+      "subtitle": "偽の透過PNGをワンクリックで修正",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "音声トリミング",
+      "title": "音声トリミング",
+      "subtitle": "音声ファイルの一部を切り出す",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "動画トリミング",
+      "title": "動画トリミング",
+      "subtitle": "動画から必要な部分を切り出す",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "テキストをPDFに変換",
+      "title": "テキストをPDFに変換",
+      "subtitle": "Online TXT to PDF converter. Processed over HTTPS with no software install and auto-deleted after ~1 hour.",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "PDF ロック解除",
+      "title": "PDF ロック解除",
+      "subtitle": "PDF のパスワード保護を解除",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "画像アップスケール",
+      "title": "画像アップスケール",
+      "subtitle": "AI超解像エンハンスメント",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "写真をドロップして4倍拡大",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "画像からSVG",
+      "title": "画像からSVG",
+      "subtitle": "画像をスケーラブルベクターグラフィックスに変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "動画カラー調整",
+      "title": "動画カラー調整",
+      "subtitle": "明るさ、コントラスト、彩度、ガンマを調整",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "音声ノーマライズ",
+      "title": "音声ノーマライズ",
+      "subtitle": "動画の音声を放送基準の音量に正規化",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "動画メタデータ削除",
+      "title": "動画メタデータ削除",
+      "subtitle": "動画のメタデータを削除し、検出内容をレポート",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "動画速度",
+      "title": "動画速度",
+      "subtitle": "動画を加速または減速",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "動画をフレームに変換",
+      "title": "動画をフレームに変換",
+      "subtitle": "動画からフレームを画像の ZIP として抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "動画を GIF に変換",
+      "title": "動画を GIF に変換",
+      "subtitle": "動画クリップをアニメーション GIF に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop video to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "動画を WebP に変換",
+      "title": "動画を WebP に変換",
+      "subtitle": "動画クリップをアニメーション WebP 画像に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "ビネット",
+      "title": "ビネット",
+      "subtitle": "強さと色を調整できるビネット効果を追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "音量調整",
+      "title": "音量調整",
+      "subtitle": "固定ゲインで音声の音量を増減",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "画像ウォーターマーク",
+      "title": "画像ウォーターマーク",
+      "subtitle": "ロゴをウォーターマークとして重ねる",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "PDF 透かし",
+      "title": "PDF 透かし",
+      "subtitle": "全ページにテキストの透かしを追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "テキストウォーターマーク",
+      "title": "テキストウォーターマーク",
+      "subtitle": "テキストウォーターマークを追加",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "動画に透かし",
+      "title": "動画に透かし",
+      "subtitle": "動画フレームにテキストの透かしを焼き込む",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAVをMP3に変換",
+      "title": "WAVをMP3に変換",
+      "subtitle": "WAVをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "波形画像",
+      "title": "波形画像",
+      "subtitle": "波形ビジュアライゼーションを PNG 画像として生成",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBMをMOVに変換",
+      "title": "WEBMをMOVに変換",
+      "subtitle": "WEBMをMOVにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBMをMP3に変換",
+      "title": "WEBMをMP3に変換",
+      "subtitle": "WEBMをMP3にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBMをMP4に変換",
+      "title": "WEBMをMP4に変換",
+      "subtitle": "WEBMをMP4にオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebPをAVIFに変換",
+      "title": "WebPをAVIFに変換",
+      "subtitle": "WebPをAVIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebPをGIFに変換",
+      "title": "WebPをGIFに変換",
+      "subtitle": "WebPをGIFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebPをJPGに変換",
+      "title": "WebPをJPGに変換",
+      "subtitle": "WebPをJPGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebPをPDFに変換",
+      "title": "WebPをPDFに変換",
+      "subtitle": "WebPをPDFにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebPをPNGに変換",
+      "title": "WebPをPNGに変換",
+      "subtitle": "WebPをPNGにオンラインで変換。高速、無料、プライベート。",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word を PDF に変換",
+      "title": "Word を PDF に変換",
+      "subtitle": "Word 文書を PDF に変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML を CSV に変換",
+      "title": "XML を CSV に変換",
+      "subtitle": "XML から繰り返し要素を CSV テーブルに抽出",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON 変換",
+      "title": "YAML / JSON 変換",
+      "subtitle": "YAML と JSON を双方向で変換",
+      "badge": "インストール不要 · 約1時間で自動削除",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "Webベースエンジン・インストール不要",
+      "differentiatorsHeadline": "SnapCutがブラウザ作業を効率化する理由"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "インストール不要の高速Web処理",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "{toolName} の使用時、ファイルはサーバーにアップロードされますか？",
+        "a": "多くのツールはファイルをサーバーへ送信して処理し、アップロードおよび結果ファイルは約1時間保管された後、順次自動削除されます。ブラウザ内のみで処理するツールは遠近補正・QR生成・PDF署名の3種です（背景除去はWebGPUを優先試行し、非対応時はサーバーで処理します）。"
+      },
+      {
+        "q": "{toolName} は透かし（ウォーターマーク）なしで出力できますか？",
+        "a": "はい。SNAP CUTは出力ファイルに透かしや広告ロゴを入れません。"
+      },
+      {
+        "q": "{toolName} はWindows・Mac・モバイルブラウザでも使えますか？",
+        "a": "はい。Chrome・Safari・Edge・Firefoxなどの最新デスクトップおよびモバイルブラウザでインストール不要で動作します。"
+      },
+      {
+        "q": "処理中に画像・動画・音声の品質は維持されますか？",
+        "a": "選択したフォーマットと品質設定に合わせて、元の解像度や鮮明さを可能な限り維持して処理します。"
+      },
+      {
+        "q": "利用回数や一括処理（バッチ）の制限はありますか？",
+        "a": "日次の無料利用枠があり、PROプランでは日次回数制限の解除、複数ファイルの一括処理・ZIPダウンロード、広告待機なしでのダウンロードに対応します。"
+      },
+      {
+        "q": "オフライン環境でも {toolName} を使えますか？",
+        "a": "多くのツールはサーバー上で処理を行うため、インターネット接続が必要です。"
+      },
+      {
+        "q": "アップロードしたファイルや結果ファイルはどのくらい保管されますか？",
+        "a": "サーバーへ送信されたアップロードおよび結果ファイルは、ダウンロード提供のため約1時間保管された後、順次自動削除されます。"
+      },
+      {
+        "q": "ブラウザ内のみで処理されるツールはどれですか？",
+        "a": "遠近補正、QR生成、PDF署名の3つのツールはブラウザ内のみで処理されます。背景除去はWebGPUを優先試行し、非対応環境ではサーバーで処理します。"
+      }
+    ]
+  }
+}

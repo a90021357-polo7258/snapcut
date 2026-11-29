@@ -1,0 +1,406 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css');
+@import "tailwindcss";
+@import "./humbleops_com.scoped.css";
+
+html,
+body {
+  min-height: 100%;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background-color: #FAFAFA;
+  color: #0F172A;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Swiss Minimal Precision Scrollbar (Replaces Windows native bulky scrollbars) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+  transition: background-color 0.2s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.6);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+:root {
+  font-family:
+    "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
+    system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo",
+    "Noto Sans KR", "Malgun Gothic", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+@theme {
+  --font-sans:
+    "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
+    system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo",
+    "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-mono:
+    "JetBrains Mono", "Pretendard Variable", "Pretendard", ui-monospace,
+    SFMono-Regular, Consolas, monospace;
+
+  --color-primary: #0F172A;
+  --color-primary-foreground: #FFFFFF;
+  --color-primary-light: #1E293B;
+  --color-primary-dark: #020617;
+  --color-primary-subtle: #F1F5F9;
+  --color-background: #FAFAFA;
+  --color-foreground: #0F172A;
+  --color-muted: #F1F5F9;
+  --color-muted-foreground: #64748B;
+  --color-border: #E2E8F0;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #0F172A;
+  --color-sidebar: #FFFFFF;
+  --color-sidebar-foreground: #334155;
+  --color-accent: #2563EB;
+  --color-accent-emerald: #10B981;
+  --color-destructive: #EF4444;
+  --color-success: #10B981;
+
+  /* SNAP CUT Brand Design Tokens */
+  --color-snap-cut-orange: #FF4200;
+  --color-snap-cut-orange-50: #FFF3EE;
+  --color-snap-cut-orange-100: #FFE4D8;
+  --color-snap-cut-orange-200: #FFC5AD;
+  --color-snap-cut-orange-500: #FF4200;
+  --color-snap-cut-orange-600: #E63B00;
+  --color-snap-cut-slate-800: #2F353B;
+  --color-snap-cut-slate-900: #0F172A;
+  --color-snap-cut-canvas: #FFFFFF;
+  --color-snap-cut-canvas-alt: #F8FAFC;
+}
+
+.dark {
+  /* Enforce clean light-mode fallback to prevent dark-mode contrast breakage */
+  --color-background: #FAFAFA;
+  --color-foreground: #0F172A;
+  --color-muted: #F1F5F9;
+  --color-muted-foreground: #64748B;
+  --color-border: #E2E8F0;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #0F172A;
+  --color-sidebar: #FFFFFF;
+  --color-sidebar-foreground: #334155;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--color-muted);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-foreground);
+  cursor: pointer;
+  border: 2px solid var(--color-background);
+  box-shadow: 0 0 0 1px var(--color-border);
+  transition: transform 0.1s;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-foreground);
+  cursor: pointer;
+  border: 2px solid var(--color-background);
+  box-shadow: 0 0 0 1px var(--color-border);
+}
+
+input[type="range"]::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--color-muted);
+}
+
+/* RTL-specific overrides for Arabic layout */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] input[type="text"],
+[dir="rtl"] input[type="password"],
+[dir="rtl"] input[type="email"],
+[dir="rtl"] input[type="number"],
+[dir="rtl"] input[type="search"],
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+}
+
+[dir="rtl"] input[type="range"] {
+  direction: ltr;
+}
+
+[dir="rtl"] pre,
+[dir="rtl"] code {
+  direction: ltr;
+  text-align: left;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(400%); }
+}
+
+/* Slide-in animation for settings panel */
+@keyframes settings-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes settings-slide-in-rtl {
+  from {
+    opacity: 0;
+    transform: translateX(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.settings-slide-in {
+  animation: settings-slide-in 200ms ease-out;
+}
+
+[dir="rtl"] .settings-slide-in {
+  animation-name: settings-slide-in-rtl;
+}
+
+/* Fade-in animation for processed results and review panel */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fade-in 200ms ease-out;
+}
+
+/* Container queries for responsive settings panels */
+.settings-container {
+  container-type: inline-size;
+}
+
+@container (min-width: 400px) {
+  .settings-container .settings-grid-auto {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Touch-friendly targets for coarse pointer devices */
+@media (pointer: coarse) {
+  input[type="range"] { height: 8px; padding: 8px 0; }
+  input[type="range"]::-webkit-slider-thumb { width: 24px; height: 24px; border-width: 3px; }
+  input[type="range"]::-moz-range-thumb { width: 24px; height: 24px; border-width: 3px; }
+  input[type="range"]::-moz-range-track { height: 8px; }
+  input[type="checkbox"] { width: 20px; height: 20px; }
+  button, [role="button"], a { touch-action: manipulation; }
+}
+
+/* ============================================================
+ * 🎬 60FPS COMPOSITOR HARDWARE-ACCELERATED SILK MOTION ENGINE
+ * ============================================================ */
+
+/* 1. 60FPS 실크 스크롤 리빌 (Hardware-Accelerated Composite-Only) */
+.scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 2. 텍스트 라인 마스크 롤링 (Split-Line Masking Reveal) */
+.text-mask-container {
+  overflow: hidden;
+  display: block;
+}
+
+.text-mask-child {
+  display: block;
+  transform: translate3d(0, 105%, 0);
+  transition: transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.is-revealed .text-mask-child,
+.is-revealed.text-mask-child {
+  transform: translate3d(0, 0, 0);
+}
+
+/* 3. 구역 2: 대형 Bento 히어로 카드 실크 리빌 */
+.reveal-bento-hero {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition: opacity 0.48s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-bento-hero.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 4. 고속 감속 정밀 모달 스프링 (Modal Precision Spring Engine) */
+@keyframes modal-spring-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translate3d(0, 8px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-modal-spring {
+  animation: modal-spring-pop 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes backdrop-smooth-fade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-backdrop-smooth {
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: backdrop-smooth-fade 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 5. Frontify 모듈 8 오리지널 모션: 3D 무중력 부양 & 딥 섀도우 마그네틱 호버 */
+.bento-card-interactive {
+  position: relative;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.25s ease-out;
+  will-change: transform, box-shadow;
+  cursor: pointer;
+}
+
+.bento-card-interactive:hover {
+  transform: translate3d(0, -6px, 0);
+  box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.14),
+              0 0 0 1px rgba(59, 130, 246, 0.35);
+  border-color: rgba(96, 165, 250, 0.85);
+  z-index: 30;
+  transition-delay: 0ms !important;
+}
+
+.bento-card-interactive:active {
+  transform: translate3d(0, -2px, 0) scale(0.995);
+  box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.1),
+              0 0 0 1px rgba(59, 130, 246, 0.4);
+}
+
+.dark .bento-card-interactive:hover {
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.7),
+              0 0 0 1px rgba(96, 165, 250, 0.4);
+  border-color: rgba(96, 165, 250, 0.6);
+  z-index: 30;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-spin {
+    animation-duration: 1.5s !important;
+    animation-iteration-count: infinite !important;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────
+   헤더 메가 메뉴는 Framer Motion 하드웨어 가속 물리 엔진(AnimatePresence + motion.div)에 의해
+   60fps 감속 스프링(stiffness 420, damping 32)으로 직접 렌더링됩니다.
+   ───────────────────────────────────────────────────────────────── */
+
+/* 6. Swiss Studio Shimmer Animation (GPU-Accelerated Skeleton) */
+@keyframes swiss-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-swiss-shimmer {
+  animation: swiss-shimmer 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform;
+}
+

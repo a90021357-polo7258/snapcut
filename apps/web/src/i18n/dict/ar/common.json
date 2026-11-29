@@ -1,0 +1,4369 @@
+{
+  "locale": "ar",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "مجموعات الاستوديو",
+    "onDeviceSecurity": "أمان HTTPS",
+    "about": "حول SNAP CUT",
+    "pricing": "الأسعار",
+    "getPro": "ابدأ مع PRO",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الخدمة",
+    "cookies": "سياسة ملفات تعريف الارتباط"
+  },
+  "sidebar": {
+    "categories": "فئات الأدوات",
+    "toolsCount": "{count} أداة",
+    "catAll": "جميع الأدوات",
+    "catAllSub": "All Hub",
+    "catImage": "الصور",
+    "catImageSub": "AI Image",
+    "catPdf": "مستند PDF",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "الفيديو",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "الصوت",
+    "catAudioSub": "High Audio",
+    "catFiles": "الملفات/الأرشيف",
+    "catFilesSub": "File System",
+    "studioSuites": "مجموعات الاستوديو",
+    "pipeline": "أتمتة المسارات",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "محرر صور كانفاس",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "خزينة الملفات دون إنترنت",
+    "vaultSub": "Local Vault",
+    "community": "ملتقى المبدعين",
+    "communitySub": "C2C Pipeline",
+    "favorites": "مفضلاتي",
+    "pinnedCount": "{count} أداة محفوظة",
+    "folderVault": "خزينة المجلدات المخصصة",
+    "privacyTitle": "نقل HTTPS · حذف تلقائي بعد ~1 ساعة",
+    "privacyDesc": "Files are processed on our server and automatically deleted after about 1 hour."
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Online Media Converter & AI Background Remover",
+    "description": "Use 254+ online media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Online Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "نقل HTTPS · حذف تلقائي (~1 ساعة)",
+    "secCardDesc": "تُعالَج الملفات عبر HTTPS وتُحذف تلقائياً بعد حوالي ساعة واحدة.",
+    "secArchTitle": "بنية المعالجة عبر الويب",
+    "secArchDesc": "معالجة عبر HTTPS · حذف تلقائي بعد حوالي ساعة واحدة",
+    "secWasmTitle": "معالجة ويب محسّنة",
+    "secWasmDesc": "معالجة سريعة عبر المتصفح مع معاينة فورية بدون تثبيت",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "خيارات النشر المحلي متاحة عند الطلب",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Processing Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "خطط بطاقة PRO",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "29 PDF tools for converting, merging and editing — right in your web browser.",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Web Tool",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "Web Processing Architecture",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "المهام الفردية متاحة ضمن الحصة المجانية اليومية، ويمكنك اختيار بطاقة مرور لمعالجة عدة ملفات دفعة واحدة.",
+    "monthly": "Monthly",
+    "yearly": "سنوي (قريباً)",
+    "discountBadge": "قريباً",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "بطاقة لمدة 24 ساعة لمرة واحدة بدون حد يومي لعدد العمليات، مع معالجة دفعية وتنزيل فوري",
+        "features": [
+          "إلغاء الحد اليومي لعدد العمليات لمدة 24 ساعة",
+          "معالجة عدة ملفات دفعة واحدة وتنزيلها كملف ZIP",
+          "تنزيل فوري بدون انتظار الإعلانات",
+          "لا يلزم التسجيل · بدون تجديد تلقائي",
+          "دفع لمرة واحدة ₩990 (شامل الضريبة)"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "بطاقة لمدة 30 يومًا للمعالجة الدفعية والمهام المتكررة",
+        "features": [
+          "إلغاء الحد اليومي لعدد العمليات",
+          "معالجة عدة ملفات دفعة واحدة وتنزيل ZIP",
+          "تنزيل فوري بدون انتظار الإعلانات",
+          "الوصول إلى أدوات الصور وPDF والفيديو والصوت"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "للفرق وسير العمل كثيف الوسائط والمستندات",
+        "features": [
+          "إلغاء الحد اليومي لعدد العمليات",
+          "تحويل دفعي لعدة ملفات وتنزيل ZIP",
+          "تنزيل فوري بدون انتظار الإعلانات",
+          "الوصول إلى مسارات معالجة الصور وPDF والفيديو والصوت"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "استشارات سير عمل مخصصة للفرق والمؤسسات",
+        "features": [
+          "معالجة دفعية لعدة ملفات وأدوات مسارات العمل",
+          "استشارات إعداد الإعدادات المسبقة وسير العمل للفريق",
+          "الاتفاق المخصص على نطاق وشروط الاستخدام",
+          "التواصل عبر صفحة الاتصال (/contact)"
+        ]
+      }
+    },
+    "securityFooter": "دفع آمن عبر Toss Payments"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "Privacy-First Hybrid Security",
+      "headlinePrefix": "أنجز مهام الوسائط والمستندات المتكررة بسرعة مع",
+      "headlineHighlight": "بطاقة PRO",
+      "headlineSuffix": "للمعالجة الدفعية",
+      "subtext": "طوال فترة صلاحية البطاقة يتم إلغاء الحد اليومي لعدد العمليات، مع إمكانية معالجة عدة ملفات دفعة واحدة والتنزيل الفوري.",
+      "benefits": [
+        {
+          "title": "معالجة دفعية وتنزيل ZIP",
+          "desc": "تحويل عدة ملفات معًا وتنزيلها في أرشيف ZIP واحد"
+        },
+        {
+          "title": "تنزيل فوري بدون انتظار",
+          "desc": "حفظ الملفات الناتجة فور انتهاء المعالجة دون انتظار إعلان"
+        },
+        {
+          "title": "إلغاء الحد اليومي للعمليات",
+          "desc": "تنفيذ المهام المتكررة بدون سقف يومي طوال صلاحية البطاقة"
+        },
+        {
+          "title": "أدوات الصور وPDF والصوت والفيديو",
+          "desc": "دعم تحويل الصيغ ومسارات المعالجة متعددة الخطوات"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "بطاقة PRO لمدة 30 يوماً",
+      "monthly": "Monthly",
+      "yearly": "سنوي (قريباً)",
+      "save35": "قريباً",
+      "perMonth": "/30 يوماً",
+      "yearlyNote": "الخطة السنوية قريباً · تتوفر حالياً بطاقة 30 يوماً فقط",
+      "monthlyNote": "بطاقة 30 يوماً · بدون تجديد تلقائي · شامل الضريبة",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "بطاقة يوم واحد ₩990",
+      "stripeOneClick": "دفع Toss",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "استرداد كامل خلال 7 أيام إذا لم تُستخدم البطاقة. لا يمكن الاسترداد بعد أول معالجة."
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "بطاقة SNAP CUT بدون تسجيل",
+      "localBadge": "Web Workspace",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "يلغي الحد اليومي للعمليات ويتيح التنزيل الفوري بدون انتظار الإعلانات طوال فترة صلاحية البطاقة.",
+      "emailLabel": "البريد الإلكتروني للإيصال",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com (اختياري · للإيصال)",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "الدفع الدولي (قريباً)",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[تطوير] فتح نافذة اختبار Toss"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "يُعاد التعيين يومياً منتصف الليل بتوقيت كوريا: 10 للزوار، 25 للأعضاء.",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24 ساعة",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "بطاقة يوم واحد ₩990",
+      "midnightNote": "يُعاد التعيين يومياً منتصف الليل بتوقيت كوريا: 10 للزوار، 25 للأعضاء.",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "Web Processing Architecture",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Your sensitive documents are never stored on servers and are processed safely in your browser.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Stored in Browser IndexedDB Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Automated Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Automated Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "All-in-One Online Media Suite",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Complete Guide — 254+ Online Media Tools",
+      "badge": "SNAP CUT Web Processing Guide",
+      "h1": "254+ Ultra-Fast Media Tools with no permanent server storage",
+      "lead": "From AI background removal and 4K upscaling to video trimming, audio denoising, and PDF security — every task runs locally inside your browser.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or choose a pass for batch processing."
+        },
+        {
+          "title": "Fast Web Processing Engine",
+          "desc": "Uses optimized server and browser engines depending on each tool's processing path."
+        },
+        {
+          "title": "1-Click Tool Chaining",
+          "desc": "Chain cutout → resize → watermark → WebP compression into automated web recipes."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works smoothly on desktop and mobile Safari/Chrome without installing any software."
+        }
+      ],
+      "matrixTitle": "Traditional Tools vs. SNAP CUT Web Suite",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT Web Suite",
+      "matrixRows": [
+        [
+          "Data Transfer",
+          "Mandatory upload to external servers",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Transfer & Retention Policy",
+          "Stored on cloud disks / AI training risk",
+          "Processed in memory and immediately unlinked"
+        ],
+        [
+          "Quality & Resolution",
+          "Free tier capped at 500px downscale",
+          "Preserves aspect ratio and chosen format options"
+        ],
+        [
+          "Wait Time",
+          "10-20s queue + upload/download latency",
+          "HTTPS server & browser hybrid processing"
+        ],
+        [
+          "Commercial Use & Cost",
+          "Monthly subscriptions or credit limits",
+          "Daily free quota (optional pass available)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Are all 254+ tools free for commercial use?",
+          "a": "Single tasks are available within the daily free quota, and optional passes remove daily count limits."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the free tier downscale image or video quality?",
+          "a": "Results are exported according to your selected format and quality options."
+        },
+        {
+          "q": "Are there daily usage or file size caps?",
+          "a": "Free usage includes a daily quota; active passes remove the daily count limit."
+        },
+        {
+          "q": "Does it work on mobile browsers like iPhone Safari or Android Chrome?",
+          "a": "Yes, all editors and converters are responsive for touch screens with no app install."
+        },
+        {
+          "q": "Can I chain multiple tools in one workflow?",
+          "a": "Yes, use the Automation Builder (/automate) to chain steps and run them together."
+        },
+        {
+          "q": "Can I remove paper backgrounds from stamps or handwritten signatures?",
+          "a": "Yes, snap a photo of a stamp or signature and export a crisp transparent PNG for PDFs."
+        },
+        {
+          "q": "How do I quickly find a specific tool among 254+ utilities?",
+          "a": "Type any keyword (cutout, compress, PDF, GIF) in the top fuzzy search bar to jump instantly."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Browser IndexedDB Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Member Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Credits & Pass Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web batch mode",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Member Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "محرك ويب · بدون تثبيت",
+    "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية",
+    "badgeLabel": "بدون تثبيت · 0 رفع للخادم",
+    "ctaDefault": "تشغيل فوري في المتصفح",
+    "beforeBadge": "قبل",
+    "afterBadge": "بعد",
+    "beforeLabel": "الملف الأصلي",
+    "afterLabel": "النتيجة المحسّنة",
+    "metricTag": "HTTPS · حذف تلقائي (~1 ساعة)",
+    "colLegacy": "الأدوات السحابية",
+    "colSnapcut": "SnapCut المحلي",
+    "pipelineEyebrow": "البنية المحلية",
+    "pipelineTitle": "خط معالجة محلي من 5 مراحل",
+    "faqEyebrow": "الأسئلة الشائعة",
+    "faqTitle": "{toolName} — الأسئلة والأجوبة"
+  },
+  "categories": {
+    "essentials": "الأساسيات",
+    "adjustments": "التعديلات",
+    "enhance": "تحسين و AI",
+    "watermark": "العلامة المائية والتراكب",
+    "layout": "التخطيط والتكوين",
+    "utilities": "الأدوات المساعدة",
+    "optimization": "التحسين",
+    "format": "التنسيق والتحويل",
+    "video-edit": "Video",
+    "video-convert": "تحويل",
+    "video-effects": "تأثيرات ودمج",
+    "video-subtitles": "ترجمات",
+    "video-metadata": "بيانات وصفية",
+    "audio-edit": "تحرير",
+    "audio-convert": "تحويل",
+    "audio-effects": "تأثيرات ودمج",
+    "audio-metadata": "بيانات وصفية",
+    "pdf-organize": "ترتيب",
+    "pdf-edit": "تحرير وتعليق",
+    "pdf-security": "الأمان",
+    "pdf-optimize": "تحسين",
+    "doc-convert": "تحويل",
+    "data": "ملفات",
+    "archives": "أرشيفات"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC إلى FLAC",
+      "title": "AAC إلى FLAC",
+      "subtitle": "حوّل AAC إلى FLAC عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC إلى MP3",
+      "title": "AAC إلى MP3",
+      "subtitle": "حوّل AAC إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC إلى WAV",
+      "title": "AAC إلى WAV",
+      "subtitle": "حوّل AAC إلى WAV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "تعديل الألوان",
+      "title": "تعديل الألوان",
+      "subtitle": "السطوع والتباين والتعريض والتشبع ودرجة الحرارة والحدة والتأثيرات",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "توسيع اللوحة بـ AI",
+      "title": "توسيع اللوحة بـ AI",
+      "subtitle": "توسيع اللوحة مع ملء مدعوم بـ AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "حشو النسبة",
+      "title": "حشو النسبة",
+      "subtitle": "إضافة أشرطة بلون موحد لمطابقة نسبة العرض إلى الارتفاع المطلوبة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "قنوات الصوت",
+      "title": "قنوات الصوت",
+      "subtitle": "التحويل بين أحادي وستيريو أو تبديل القناتين اليمنى واليسرى",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "بيانات الصوت الوصفية",
+      "title": "بيانات الصوت الوصفية",
+      "subtitle": "عرض أو تعديل أو إزالة وسوم الصوت (ID3)",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "سرعة الصوت",
+      "title": "سرعة الصوت",
+      "subtitle": "تسريع أو إبطاء تشغيل الصوت",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "ترجمة تلقائية",
+      "title": "ترجمة تلقائية",
+      "subtitle": "إنشاء ملفات ترجمة من المسارات الصوتية للفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI إلى GIF",
+      "title": "AVI إلى GIF",
+      "subtitle": "حوّل AVI إلى GIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI إلى MKV",
+      "title": "AVI إلى MKV",
+      "subtitle": "حوّل AVI إلى MKV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI إلى MOV",
+      "title": "AVI إلى MOV",
+      "subtitle": "حوّل AVI إلى MOV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI إلى MP3",
+      "title": "AVI إلى MP3",
+      "subtitle": "حوّل AVI إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI إلى MP4",
+      "title": "AVI إلى MP4",
+      "subtitle": "حوّل AVI إلى MP4 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "استبدال الخلفية",
+      "title": "استبدال الخلفية",
+      "subtitle": "استبدال خلفية الصورة بلون واحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "مولّد الباركود",
+      "title": "مولّد الباركود",
+      "subtitle": "إنشاء باركود بصيغ Code 128 وEAN-13 وUPC-A وCode 39 وITF-14 وData Matrix",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "قارئ الباركود",
+      "title": "قارئ الباركود",
+      "subtitle": "مسح الصور بحثًا عن رموز QR والباركود والرموز ثنائية الأبعاد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "تجميل لقطة الشاشة",
+      "title": "تجميل لقطة الشاشة",
+      "subtitle": "إضافة خلفيات متدرجة وإطارات أجهزة وظلال وأحجام وسائل التواصل للقطات الشاشة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "تمويه الخلفية",
+      "title": "تمويه الخلفية",
+      "subtitle": "تمويه الخلفية مع الحفاظ على وضوح الهدف",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "تمويه الوجوه / المعلومات الحساسة",
+      "title": "تمويه الوجوه / المعلومات الحساسة",
+      "subtitle": "اكتشاف تلقائي وتمويه الوجوه والمعلومات الحساسة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "حشو ضبابي",
+      "title": "حشو ضبابي",
+      "subtitle": "ملء الأشرطة بنسخة ضبابية من الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "كتيّب PDF",
+      "title": "كتيّب PDF",
+      "subtitle": "ترتيب الصفحات للطي ككتيّب",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "إطار وحدود",
+      "title": "إطار وحدود",
+      "subtitle": "إضافة حدود وحشو وزوايا مستديرة وظلال مع قوالب جاهزة بنقرة واحدة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop border to add",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "إعادة تسمية جماعية",
+      "title": "إعادة تسمية جماعية",
+      "subtitle": "إعادة تسمية ملفات متعددة باستخدام أنماط",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "حرق الترجمات",
+      "title": "حرق الترجمات",
+      "subtitle": "حرق الترجمات بشكل دائم على إطارات الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "تغيير FPS",
+      "title": "تغيير FPS",
+      "subtitle": "تغيير معدل إطارات الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "صانع المخططات",
+      "title": "صانع المخططات",
+      "subtitle": "إنشاء مخططات أعمدة أو خطية أو دائرية من بيانات CSV أو JSON",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "اقتصاص دائري",
+      "title": "اقتصاص دائري",
+      "subtitle": "اقتصاص الصورة بشكل دائري في المنتصف مع زوايا شفافة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "صورة مجمّعة / شبكة",
+      "title": "صورة مجمّعة / شبكة",
+      "subtitle": "دمج الصور في شبكات مجمّعة جميلة مع أكثر من 25 قالبًا",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop collage to create",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "محاكاة عمى الألوان",
+      "title": "محاكاة عمى الألوان",
+      "subtitle": "محاكاة كيف تبدو الصور لأنواع مختلفة من قصور رؤية الألوان",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "لوحة الألوان",
+      "title": "لوحة الألوان",
+      "subtitle": "استخراج الألوان السائدة من الصورة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "تلوين بـ AI",
+      "title": "تلوين بـ AI",
+      "subtitle": "تحويل الصور بالأبيض والأسود إلى صور ملونة باستخدام نماذج التعلم العميق",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "مقارنة الصور",
+      "title": "مقارنة الصور",
+      "subtitle": "مقارنة صورتين جنبًا إلى جنب",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop images to compare",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "Compare PDF Documents",
+      "title": "Compare PDF Documents",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "تركيب الصور",
+      "title": "تركيب الصور",
+      "subtitle": "تراكب الصور مع التحكم بالموضع والشفافية",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "ضغط",
+      "title": "ضغط",
+      "subtitle": "تقليل حجم الملف حسب الجودة أو الحجم المستهدف",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop images to compress",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "ضغط PDF",
+      "title": "ضغط PDF",
+      "subtitle": "تقليل حجم ملف PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "ضغط الفيديو",
+      "title": "ضغط الفيديو",
+      "subtitle": "تقليل حجم ملف الفيديو مع التحكم بالجودة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "تغيير حجم ذكي",
+      "title": "تغيير حجم ذكي",
+      "subtitle": "تغيير حجم الصور بذكاء مع الحفاظ على المحتوى المهم",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "تحويل",
+      "title": "تحويل",
+      "subtitle": "التحويل بين صيغ الصور",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "تحويل الصوت",
+      "title": "تحويل الصوت",
+      "subtitle": "تحويل الصوت بين MP3 وWAV وOGG والمزيد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "تحويل مستند",
+      "title": "تحويل مستند",
+      "subtitle": "التحويل بين صيغ Word وOpenDocument وRTF والنص العادي",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "تحويل عرض تقديمي",
+      "title": "تحويل عرض تقديمي",
+      "subtitle": "التحويل بين صيغ عروض PowerPoint وOpenDocument",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "تحويل جدول بيانات",
+      "title": "تحويل جدول بيانات",
+      "subtitle": "التحويل بين صيغ Excel وOpenDocument وCSV. المصنفات متعددة الأوراق تصدّر الورقة الأولى إلى CSV.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "تحويل الفيديو",
+      "title": "تحويل الفيديو",
+      "subtitle": "تحويل الفيديو بين MP4 وMOV وWebM",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "إنشاء ZIP",
+      "title": "إنشاء ZIP",
+      "subtitle": "تجميع ملفات متعددة في أرشيف ZIP واحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "قص",
+      "title": "قص",
+      "subtitle": "قص حر، قوالب نسب أبعاد، قص بأشكال",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop image to crop",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "اقتصاص PDF",
+      "title": "اقتصاص PDF",
+      "subtitle": "اقتصاص جميع الصفحات بهامش موحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "اقتصاص الفيديو",
+      "title": "اقتصاص الفيديو",
+      "subtitle": "اقتصاص منطقة من الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV إلى Excel",
+      "title": "CSV إلى Excel",
+      "subtitle": "التحويل بين CSV وExcel (XLSX) في الاتجاهين",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV إلى JSON",
+      "title": "CSV إلى JSON",
+      "subtitle": "التحويل بين CSV وJSON في الاتجاهين",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "ثنائي اللون",
+      "title": "ثنائي اللون",
+      "subtitle": "تطبيق تأثير ثنائي اللون مع ألوان ظلال وإبراز مخصصة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "تعديل البيانات الوصفية",
+      "title": "تعديل البيانات الوصفية",
+      "subtitle": "تعديل بيانات EXIF و IPTC و XMP و GPS والكلمات المفتاحية والتواريخ",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "تضمين الترجمات",
+      "title": "تضمين الترجمات",
+      "subtitle": "تضمين مسار الترجمة في حاوية الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "تحسين الوجوه",
+      "title": "تحسين الوجوه",
+      "subtitle": "استعادة وتحسين الوجوه بتقنية AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS إلى JPG",
+      "title": "EPS إلى JPG",
+      "subtitle": "حوّل EPS إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS إلى PDF",
+      "title": "EPS إلى PDF",
+      "subtitle": "حوّل EPS إلى PDF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS إلى PNG",
+      "title": "EPS إلى PNG",
+      "subtitle": "حوّل EPS إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS إلى SVG",
+      "title": "EPS إلى SVG",
+      "subtitle": "حوّل EPS إلى SVG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "تحويل EPUB",
+      "title": "تحويل EPUB",
+      "subtitle": "تحويل EPUB إلى PDF أو DOCX أو HTML أو Markdown. الموارد الخارجية داخل الكتاب لا يتم جلبها.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "ممحاة الكائنات",
+      "title": "ممحاة الكائنات",
+      "subtitle": "إزالة الكائنات غير المرغوبة بتقنية AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel إلى CSV",
+      "title": "Excel إلى CSV",
+      "subtitle": "حوّل Excel إلى CSV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel إلى PDF",
+      "title": "Excel إلى PDF",
+      "subtitle": "تحويل جداول البيانات إلى PDF. الأوراق العريضة قد تمتد على عدة صفحات.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "استخراج الصوت",
+      "title": "استخراج الصوت",
+      "subtitle": "استخراج المسار الصوتي من الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "استخراج صفحات",
+      "title": "استخراج صفحات",
+      "subtitle": "استخراج الصفحات المحددة إلى ملف PDF جديد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "استخراج الترجمات",
+      "title": "استخراج الترجمات",
+      "subtitle": "استخراج مسار الترجمة من الفيديو كملف SRT",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "استخراج ZIP",
+      "title": "استخراج ZIP",
+      "subtitle": "استخراج الملفات بأمان من أرشيف ZIP مع حماية من الأرشيفات الضارة. الأرشيفات ذات الملف الواحد تعيد الملف مباشرة.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "تلاشي الصوت",
+      "title": "تلاشي الصوت",
+      "subtitle": "إضافة تأثيرات تلاشي الدخول والخروج للصوت",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "مولّد Favicon",
+      "title": "مولّد Favicon",
+      "subtitle": "إنشاء جميع أحجام Favicon وأيقونات التطبيقات",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "البحث عن المتكررات",
+      "title": "البحث عن المتكررات",
+      "subtitle": "اكتشاف الصور المكررة والمتشابهة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC إلى MP3",
+      "title": "FLAC إلى MP3",
+      "subtitle": "حوّل FLAC إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "تسطيح PDF",
+      "title": "تسطيح PDF",
+      "subtitle": "دمج النماذج والتعليقات في محتوى الصفحة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF إلى JPG",
+      "title": "GIF إلى JPG",
+      "subtitle": "حوّل GIF إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF إلى MOV",
+      "title": "GIF إلى MOV",
+      "subtitle": "حوّل GIF إلى MOV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF إلى MP4",
+      "title": "GIF إلى MP4",
+      "subtitle": "حوّل GIF إلى MP4 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF إلى PDF",
+      "title": "GIF إلى PDF",
+      "subtitle": "حوّل GIF إلى PDF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF إلى PNG",
+      "title": "GIF إلى PNG",
+      "subtitle": "حوّل GIF إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF إلى فيديو",
+      "title": "GIF إلى فيديو",
+      "subtitle": "تحويل GIF متحرك إلى فيديو MP4 أو WebM",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF إلى WEBM",
+      "title": "GIF إلى WEBM",
+      "subtitle": "حوّل GIF إلى WEBM عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "أدوات GIF",
+      "title": "أدوات GIF",
+      "subtitle": "تغيير الحجم والتحسين وتغيير السرعة والعكس واستخراج الإطارات وتدوير صور GIF المتحركة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "محوّل GIF/WebP",
+      "title": "محوّل GIF/WebP",
+      "subtitle": "تحويل GIF المتحرك إلى WebP والعكس مع الحفاظ على جميع الإطارات",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF بتدرج رمادي",
+      "title": "PDF بتدرج رمادي",
+      "subtitle": "تحويل جميع الألوان إلى تدرج رمادي",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC إلى AVIF",
+      "title": "HEIC إلى AVIF",
+      "subtitle": "حوّل HEIC إلى AVIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC إلى JPG",
+      "title": "HEIC إلى JPG",
+      "subtitle": "حوّل HEIC إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC إلى PDF",
+      "title": "HEIC إلى PDF",
+      "subtitle": "حوّل HEIC إلى PDF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC إلى PNG",
+      "title": "HEIC إلى PNG",
+      "subtitle": "حوّل HEIC إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "مخطط الألوان",
+      "title": "مخطط الألوان",
+      "subtitle": "إنشاء مخطط بياني RGB للألوان من صورة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML إلى صورة",
+      "title": "HTML إلى صورة",
+      "subtitle": "التقاط صفحات الويب كصور عالية الجودة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML إلى PDF",
+      "title": "HTML إلى PDF",
+      "subtitle": "تحويل ملف HTML إلى PDF. الموارد الخارجية معطّلة لحماية الخصوصية.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "تحسين الصور",
+      "title": "تحسين الصور",
+      "subtitle": "تحسين تلقائي بنقرة واحدة مع تصحيح ذكي للتعريض والتباين واللون والحدة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "حشو الصورة",
+      "title": "حشو الصورة",
+      "subtitle": "حشو الصورة لنسبة عرض إلى ارتفاع محددة بخلفية لون موحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "صورة إلى Base64",
+      "title": "صورة إلى Base64",
+      "subtitle": "تحويل الصور إلى سلاسل Base64 لتضمينها في HTML و CSS والمزيد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop image to encode",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "صورة إلى PDF",
+      "title": "صورة إلى PDF",
+      "subtitle": "دمج الصور في مستند PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop images to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "صور إلى فيديو",
+      "title": "صور إلى فيديو",
+      "subtitle": "تحويل مجموعة صور إلى فيديو عرض شرائح",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "معلومات الصورة",
+      "title": "معلومات الصورة",
+      "subtitle": "عرض جميع البيانات الوصفية وخصائص الصورة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG إلى AVIF",
+      "title": "JPG إلى AVIF",
+      "subtitle": "حوّل JPG إلى AVIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG إلى EPS",
+      "title": "JPG إلى EPS",
+      "subtitle": "حوّل JPG إلى EPS عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG إلى GIF",
+      "title": "JPG إلى GIF",
+      "subtitle": "حوّل JPG إلى GIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG إلى PDF",
+      "title": "JPG إلى PDF",
+      "subtitle": "حوّل JPG إلى PDF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG إلى PNG",
+      "title": "JPG إلى PNG",
+      "subtitle": "حوّل JPG إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG إلى SVG",
+      "title": "JPG إلى SVG",
+      "subtitle": "حوّل JPG إلى SVG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG إلى TIFF",
+      "title": "JPG إلى TIFF",
+      "subtitle": "حوّل JPG إلى TIFF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG إلى WebP",
+      "title": "JPG إلى WebP",
+      "subtitle": "حوّل JPG إلى WebP عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON إلى XML",
+      "title": "JSON إلى XML",
+      "subtitle": "التحويل بين JSON وXML في الاتجاهين",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "تحسين PDF للويب",
+      "title": "تحسين PDF للويب",
+      "subtitle": "تحسين ملف PDF للعرض السريع على الويب",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "Loop Video",
+      "title": "Loop Video",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "عنصر نائب LQIP",
+      "title": "عنصر نائب LQIP",
+      "subtitle": "إنشاء عنصر نائب صغير منخفض الجودة بصيغة base64 data URI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A إلى MP3",
+      "title": "M4A إلى MP3",
+      "subtitle": "حوّل M4A إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A إلى WAV",
+      "title": "M4A إلى WAV",
+      "subtitle": "حوّل M4A إلى WAV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown إلى Word",
+      "title": "Markdown إلى Word",
+      "subtitle": "تحويل ملف Markdown إلى مستند Word (DOCX)",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown إلى HTML",
+      "title": "Markdown إلى HTML",
+      "subtitle": "تحويل ملف Markdown إلى صفحة HTML مستقلة. الصور الخارجية في المصدر تبقى كما هي في المخرجات.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop MD to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown إلى PDF",
+      "title": "Markdown إلى PDF",
+      "subtitle": "تحويل ملف Markdown إلى PDF منسّق. الموارد الخارجية معطّلة لحماية الخصوصية.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "صانع Meme",
+      "title": "صانع Meme",
+      "subtitle": "إنشاء Meme باستخدام القوالب الشائعة أو صورك الخاصة. نص بنمط Impact الكلاسيكي مع خطوط وألوان ومواضع قابلة للتخصيص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop meme to create",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "دمج الصوت",
+      "title": "دمج الصوت",
+      "subtitle": "دمج ملفات صوتية متعددة في ملف واحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "دمج ملفات CSV",
+      "title": "دمج ملفات CSV",
+      "subtitle": "دمج ملفات CSV أو TSV متعددة ذات أعمدة متطابقة في ملف واحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "دمج ملفات PDF",
+      "title": "دمج ملفات PDF",
+      "subtitle": "دمج ملفات PDF متعددة في ملف واحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "دمج الفيديوهات",
+      "title": "دمج الفيديوهات",
+      "subtitle": "دمج مقاطع فيديو متعددة في ملف واحد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV إلى AVI",
+      "title": "MKV إلى AVI",
+      "subtitle": "حوّل MKV إلى AVI عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV إلى GIF",
+      "title": "MKV إلى GIF",
+      "subtitle": "حوّل MKV إلى GIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV إلى MOV",
+      "title": "MKV إلى MOV",
+      "subtitle": "حوّل MKV إلى MOV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV إلى MP3",
+      "title": "MKV إلى MP3",
+      "subtitle": "حوّل MKV إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV إلى MP4",
+      "title": "MKV إلى MP4",
+      "subtitle": "حوّل MKV إلى MP4 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV إلى AVI",
+      "title": "MOV إلى AVI",
+      "subtitle": "حوّل MOV إلى AVI عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV إلى GIF",
+      "title": "MOV إلى GIF",
+      "subtitle": "حوّل MOV إلى GIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV إلى MP3",
+      "title": "MOV إلى MP3",
+      "subtitle": "حوّل MOV إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV إلى MP4",
+      "title": "MOV إلى MP4",
+      "subtitle": "حوّل MOV إلى MP4 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV إلى WAV",
+      "title": "MOV إلى WAV",
+      "subtitle": "حوّل MOV إلى WAV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 إلى WAV",
+      "title": "MP3 إلى WAV",
+      "subtitle": "حوّل MP3 إلى WAV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 إلى AVI",
+      "title": "MP4 إلى AVI",
+      "subtitle": "حوّل MP4 إلى AVI عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 إلى GIF",
+      "title": "MP4 إلى GIF",
+      "subtitle": "حوّل MP4 إلى GIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 إلى MOV",
+      "title": "MP4 إلى MOV",
+      "subtitle": "حوّل MP4 إلى MOV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 إلى MP3",
+      "title": "MP4 إلى MP3",
+      "subtitle": "حوّل MP4 إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 إلى OGG",
+      "title": "MP4 إلى OGG",
+      "subtitle": "حوّل MP4 إلى OGG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 إلى WAV",
+      "title": "MP4 إلى WAV",
+      "subtitle": "حوّل MP4 إلى WAV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 إلى WEBM",
+      "title": "MP4 إلى WEBM",
+      "subtitle": "حوّل MP4 إلى WEBM عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "كتم صوت الفيديو",
+      "title": "كتم صوت الفيديو",
+      "subtitle": "إزالة المسار الصوتي من الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "تقليل الضوضاء",
+      "title": "تقليل الضوضاء",
+      "subtitle": "تقليل ضوضاء الخلفية باستخدام إزالة ضوضاء FFT",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "إزالة التشويش",
+      "title": "إزالة التشويش",
+      "subtitle": "إزالة التشويش والحبيبات بتقنية AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "تسوية الصوت",
+      "title": "تسوية الصوت",
+      "subtitle": "تسوية مستوى الصوت وفق معايير البث",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "تجميع صفحات PDF",
+      "title": "تجميع صفحات PDF",
+      "subtitle": "ترتيب عدة صفحات في ورقة واحدة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "استخراج النص من صورة (OCR)",
+      "title": "استخراج النص من صورة (OCR)",
+      "subtitle": "استخراج النصوص من الصور بدقة مدعومة بـ AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop text to extract",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "OCR للمستندات PDF",
+      "title": "OCR للمستندات PDF",
+      "subtitle": "استخراج النصوص من مستندات PDF باستخدام OCR مدعوم بـ AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG إلى MP3",
+      "title": "OGG إلى MP3",
+      "subtitle": "حوّل OGG إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG إلى WAV",
+      "title": "OGG إلى WAV",
+      "subtitle": "حوّل OGG إلى WAV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "تحسين للويب",
+      "title": "تحسين للويب",
+      "subtitle": "تحسين الصور للويب مع تحويل الصيغة والتحكم بالجودة والمعاينة المباشرة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "ترتيب PDF",
+      "title": "ترتيب PDF",
+      "subtitle": "إعادة ترتيب الصفحات بتسلسل محدد",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "صورة جواز السفر",
+      "title": "صورة جواز السفر",
+      "subtitle": "إنشاء صور جواز سفر وتأشيرة وهوية متوافقة مع المتطلبات الحكومية مع اكتشاف تلقائي للوجه",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop passport to crop",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "بيانات PDF الوصفية",
+      "title": "بيانات PDF الوصفية",
+      "subtitle": "قراءة وكتابة البيانات الوصفية لمستند PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "ترقيم صفحات PDF",
+      "title": "ترقيم صفحات PDF",
+      "subtitle": "إضافة أرقام الصفحات لكل صفحة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF to Excel",
+      "title": "PDF to Excel",
+      "subtitle": "Online PDF to Excel converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop tables to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF to HTML",
+      "title": "PDF to HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF إلى صورة",
+      "title": "PDF إلى صورة",
+      "subtitle": "تحويل صفحات PDF إلى صور",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop pages to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF إلى JPG",
+      "title": "PDF إلى JPG",
+      "subtitle": "حوّل PDF إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF إلى PNG",
+      "title": "PDF إلى PNG",
+      "subtitle": "حوّل PDF إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF to PowerPoint",
+      "title": "PDF to PowerPoint",
+      "subtitle": "Online PDF to PPT converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop slides to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF إلى نص",
+      "title": "PDF إلى نص",
+      "subtitle": "استخراج النص العادي من ملف PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF إلى TIFF",
+      "title": "PDF إلى TIFF",
+      "subtitle": "حوّل PDF إلى TIFF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF إلى Word",
+      "title": "PDF إلى Word",
+      "subtitle": "الأفضل لملفات PDF النصية؛ الصفحات الممسوحة تحتاج OCR",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF to XML",
+      "title": "PDF to XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "تحويل PDF/A",
+      "title": "تحويل PDF/A",
+      "subtitle": "التحويل إلى صيغة الأرشفة PDF/A-2",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "Perspective Crop",
+      "title": "Perspective Crop",
+      "subtitle": "4-point perspective warp and document scanner for askew photos",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop skewed document here to straighten",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "تغيير طبقة الصوت",
+      "title": "تغيير طبقة الصوت",
+      "subtitle": "رفع أو خفض طبقة الصوت بأنصاف نغمات دون تغيير السرعة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "بكسلة",
+      "title": "بكسلة",
+      "subtitle": "تطبيق تأثير البكسلة على الصورة بالكامل أو منطقة محددة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG إلى AVIF",
+      "title": "PNG إلى AVIF",
+      "subtitle": "حوّل PNG إلى AVIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG إلى EPS",
+      "title": "PNG إلى EPS",
+      "subtitle": "حوّل PNG إلى EPS عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG إلى GIF",
+      "title": "PNG إلى GIF",
+      "subtitle": "حوّل PNG إلى GIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG إلى JPG",
+      "title": "PNG إلى JPG",
+      "subtitle": "حوّل PNG إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG إلى PDF",
+      "title": "PNG إلى PDF",
+      "subtitle": "حوّل PNG إلى PDF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG إلى SVG",
+      "title": "PNG إلى SVG",
+      "subtitle": "حوّل PNG إلى SVG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG إلى TIFF",
+      "title": "PNG إلى TIFF",
+      "subtitle": "حوّل PNG إلى TIFF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG إلى WebP",
+      "title": "PNG إلى WebP",
+      "subtitle": "حوّل PNG إلى WebP عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint إلى PDF",
+      "title": "PowerPoint إلى PDF",
+      "subtitle": "تحويل العروض التقديمية إلى PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Online PPTX to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "حماية PDF",
+      "title": "حماية PDF",
+      "subtitle": "إضافة حماية بكلمة مرور (تشفير AES-256)",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD إلى JPG",
+      "title": "PSD إلى JPG",
+      "subtitle": "حوّل PSD إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD إلى PNG",
+      "title": "PSD إلى PNG",
+      "subtitle": "حوّل PSD إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD إلى SVG",
+      "title": "PSD إلى SVG",
+      "subtitle": "حوّل PSD إلى SVG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "مولّد رمز QR",
+      "title": "مولّد رمز QR",
+      "subtitle": "إنشاء رموز QR مخصصة بألوان وأنماط وشعارات مميزة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "إزالة العين الحمراء",
+      "title": "إزالة العين الحمراء",
+      "subtitle": "اكتشاف وتصحيح العين الحمراء بتقنية AI لصور الفلاش",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "تنقيح PDF",
+      "title": "تنقيح PDF",
+      "subtitle": "إزالة النصوص بشكل دائم (تنقيح حقيقي مُتحقّق منه)",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "إزالة الخلفية",
+      "title": "إزالة الخلفية",
+      "subtitle": "إزالة الخلفية بتقنية AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "حذف صفحات",
+      "title": "حذف صفحات",
+      "subtitle": "حذف صفحات محددة من ملف PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "إصلاح PDF",
+      "title": "إصلاح PDF",
+      "subtitle": "محاولة إصلاح ملف PDF تالف أو معطوب",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "استبدال الصوت",
+      "title": "استبدال الصوت",
+      "subtitle": "استبدال المسار الصوتي للفيديو بملف آخر",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "استبدال وعكس الألوان",
+      "title": "استبدال وعكس الألوان",
+      "subtitle": "استبدال ألوان محددة أو عكسها",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "تغيير الحجم",
+      "title": "تغيير الحجم",
+      "subtitle": "تغيير الحجم بالبكسل أو النسبة المئوية أو قوالب وسائل التواصل",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop image to resize",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "تغيير حجم الفيديو",
+      "title": "تغيير حجم الفيديو",
+      "subtitle": "تغيير دقة الفيديو إلى حجم جديد أو حجم مُعدّ مسبقاً",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "استعادة الصور",
+      "title": "استعادة الصور",
+      "subtitle": "إصلاح الخدوش والتمزقات والأضرار في الصور القديمة بتقنية AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "عكس الصوت",
+      "title": "عكس الصوت",
+      "subtitle": "تشغيل الصوت بالعكس",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "عكس الفيديو",
+      "title": "عكس الفيديو",
+      "subtitle": "تشغيل مقطع الفيديو بالعكس",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "صانع النغمات",
+      "title": "صانع النغمات",
+      "subtitle": "إنشاء مقطع نغمة رنين من أي ملف صوتي",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "تدوير وعكس",
+      "title": "تدوير وعكس",
+      "subtitle": "تدوير الصور وعكسها وتعديل استقامتها",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop image to rotate",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "تدوير PDF",
+      "title": "تدوير PDF",
+      "subtitle": "تدوير صفحات PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "تدوير الفيديو",
+      "title": "تدوير الفيديو",
+      "subtitle": "تدوير الفيديو أو قلبه",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "زيادة الحدة",
+      "title": "زيادة الحدة",
+      "subtitle": "حدة تكيفية وقناع إخفاء الحدة والحدة العالية مع قوالب جاهزة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "إزالة الصمت",
+      "title": "إزالة الصمت",
+      "subtitle": "إزالة المقاطع الصامتة من الصوت",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "قص ذكي",
+      "title": "قص ذكي",
+      "subtitle": "قص ذكي حسب الموضوع أو الوجه أو التقليم",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "تقسيم الصور",
+      "title": "تقسيم الصور",
+      "subtitle": "تقسيم الصور إلى مربعات شبكية أو حسب حجم البكسل مع معاينة مباشرة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "تقسيم الصوت",
+      "title": "تقسيم الصوت",
+      "subtitle": "تقسيم الصوت حسب الوقت أو أجزاء متساوية أو كشف الصمت",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "تقسيم CSV",
+      "title": "تقسيم CSV",
+      "subtitle": "تقسيم ملف CSV إلى ملفات أصغر حسب عدد الصفوف",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "تقسيم PDF",
+      "title": "تقسيم PDF",
+      "subtitle": "استخراج صفحات أو تقسيم إلى أجزاء",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "ورقة سبرايت",
+      "title": "ورقة سبرايت",
+      "subtitle": "دمج صور متعددة في شبكة سبرايت واحدة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "تثبيت الفيديو",
+      "title": "تثبيت الفيديو",
+      "subtitle": "تقليل اهتزاز الكاميرا بتثبيت ثنائي المرور",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "دمج / تجميع",
+      "title": "دمج / تجميع",
+      "subtitle": "ربط الصور جنبًا إلى جنب أو فوق بعضها أو في شبكة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "إزالة البيانات الوصفية",
+      "title": "إزالة البيانات الوصفية",
+      "subtitle": "إزالة بيانات EXIF و GPS ومعلومات الكاميرا",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG إلى JPG",
+      "title": "SVG إلى JPG",
+      "subtitle": "حوّل SVG إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG إلى PNG",
+      "title": "SVG إلى PNG",
+      "subtitle": "حوّل SVG إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop SVG to render",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG إلى صورة نقطية",
+      "title": "SVG إلى صورة نقطية",
+      "subtitle": "تحويل SVG إلى PNG أو JPEG أو WebP أو AVIF أو TIFF أو GIF أو HEIF بمقياس و DPI مخصص",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "نص فوق الصورة",
+      "title": "نص فوق الصورة",
+      "subtitle": "إضافة نص منسق فوق الصور",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF إلى JPG",
+      "title": "TIFF إلى JPG",
+      "subtitle": "حوّل TIFF إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF إلى PDF",
+      "title": "TIFF إلى PDF",
+      "subtitle": "حوّل TIFF إلى PDF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF إلى PNG",
+      "title": "TIFF إلى PNG",
+      "subtitle": "حوّل TIFF إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF إلى SVG",
+      "title": "TIFF إلى SVG",
+      "subtitle": "حوّل TIFF إلى SVG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "التحويل إلى EPUB",
+      "title": "التحويل إلى EPUB",
+      "subtitle": "تحويل ملفات Word أو Markdown أو HTML أو النص العادي إلى EPUB",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "تحويل الصوت إلى نص",
+      "title": "تحويل الصوت إلى نص",
+      "subtitle": "تحويل الكلام إلى نص باستخدام النسخ المدعوم بالذكاء الاصطناعي",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "إصلاح شفافية PNG",
+      "title": "إصلاح شفافية PNG",
+      "subtitle": "إصلاح ملفات PNG ذات الشفافية المزيفة بنقرة واحدة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "قص الصوت",
+      "title": "قص الصوت",
+      "subtitle": "قص جزء من ملف صوتي",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "قص الفيديو",
+      "title": "قص الفيديو",
+      "subtitle": "قص مقطع من الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "Text to PDF",
+      "title": "Text to PDF",
+      "subtitle": "Online TXT to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "فتح قفل PDF",
+      "title": "فتح قفل PDF",
+      "subtitle": "إزالة حماية كلمة المرور من ملف PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "تكبير الصور",
+      "title": "تكبير الصور",
+      "subtitle": "تحسين الدقة الفائقة بتقنية AI",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "صورة إلى SVG",
+      "title": "صورة إلى SVG",
+      "subtitle": "تحويل الصور إلى رسومات متجهية قابلة للتحجيم",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "ألوان الفيديو",
+      "title": "ألوان الفيديو",
+      "subtitle": "ضبط السطوع والتباين والتشبع وغاما",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "تسوية الصوت",
+      "title": "تسوية الصوت",
+      "subtitle": "تسوية مستوى صوت الفيديو وفق معيار البث",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "تنظيف بيانات الفيديو الوصفية",
+      "title": "تنظيف بيانات الفيديو الوصفية",
+      "subtitle": "إزالة البيانات الوصفية من الفيديو وعرض ما تم العثور عليه",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "سرعة الفيديو",
+      "title": "سرعة الفيديو",
+      "subtitle": "تسريع أو إبطاء الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "فيديو إلى إطارات",
+      "title": "فيديو إلى إطارات",
+      "subtitle": "استخراج إطارات من الفيديو كملف ZIP من الصور",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "فيديو إلى GIF",
+      "title": "فيديو إلى GIF",
+      "subtitle": "تحويل مقطع فيديو إلى GIF متحرك",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop video to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "فيديو إلى WebP",
+      "title": "فيديو إلى WebP",
+      "subtitle": "تحويل مقطع فيديو إلى صورة WebP متحركة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "تعتيم الحواف",
+      "title": "تعتيم الحواف",
+      "subtitle": "إضافة تأثير تعتيم الحواف بقوة ولون قابلين للتعديل",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "ضبط مستوى الصوت",
+      "title": "ضبط مستوى الصوت",
+      "subtitle": "رفع أو خفض مستوى الصوت بمقدار ثابت",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "علامة مائية بصورة",
+      "title": "علامة مائية بصورة",
+      "subtitle": "إضافة شعار كعلامة مائية",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "علامة مائية PDF",
+      "title": "علامة مائية PDF",
+      "subtitle": "إضافة علامة مائية نصية لكل صفحة",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "علامة مائية نصية",
+      "title": "علامة مائية نصية",
+      "subtitle": "إضافة علامة مائية نصية",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "علامة مائية للفيديو",
+      "title": "علامة مائية للفيديو",
+      "subtitle": "حرق علامة مائية نصية على إطارات الفيديو",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV إلى MP3",
+      "title": "WAV إلى MP3",
+      "subtitle": "حوّل WAV إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "صورة شكل الموجة",
+      "title": "صورة شكل الموجة",
+      "subtitle": "إنشاء تصوير شكل الموجة كصورة PNG",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM إلى MOV",
+      "title": "WEBM إلى MOV",
+      "subtitle": "حوّل WEBM إلى MOV عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM إلى MP3",
+      "title": "WEBM إلى MP3",
+      "subtitle": "حوّل WEBM إلى MP3 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM إلى MP4",
+      "title": "WEBM إلى MP4",
+      "subtitle": "حوّل WEBM إلى MP4 عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP إلى AVIF",
+      "title": "WebP إلى AVIF",
+      "subtitle": "حوّل WebP إلى AVIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP إلى GIF",
+      "title": "WebP إلى GIF",
+      "subtitle": "حوّل WebP إلى GIF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP إلى JPG",
+      "title": "WebP إلى JPG",
+      "subtitle": "حوّل WebP إلى JPG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP إلى PDF",
+      "title": "WebP إلى PDF",
+      "subtitle": "حوّل WebP إلى PDF عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP إلى PNG",
+      "title": "WebP إلى PNG",
+      "subtitle": "حوّل WebP إلى PNG عبر الإنترنت. سريع ومجاني وخاص.",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word إلى PDF",
+      "title": "Word إلى PDF",
+      "subtitle": "تحويل مستندات Word إلى PDF",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML إلى CSV",
+      "title": "XML إلى CSV",
+      "subtitle": "استخراج العناصر المتكررة من XML إلى جدول CSV",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "التحويل بين YAML وJSON في الاتجاهين",
+      "badge": "بدون تثبيت · 0 رفع للخادم",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "محرك ويب · بدون تثبيت",
+      "differentiatorsHeadline": "لماذا يتفوق SnapCut المحلي على الأدوات السحابية"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}

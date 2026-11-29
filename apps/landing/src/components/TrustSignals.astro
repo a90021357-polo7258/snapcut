@@ -1,0 +1,58 @@
+---
+// biome-ignore-all lint/correctness/noUnusedVariables: Astro template consumes frontmatter values.
+import { t } from "@/i18n";
+import { formatCompact, getImagePulls, getStarCount } from "@/lib/stats";
+
+interface Props {
+  locale?: string;
+}
+const { locale = "en" } = Astro.props;
+
+// Fetched at build time; refreshed by the scheduled landing rebuild.
+const starCount = await getStarCount();
+const { display: pullsDisplay } = await getImagePulls();
+
+const stats = [
+  {
+    value: formatCompact(starCount),
+    label: t(locale, "home.stats.stars.label"),
+    sublabel: t(locale, "home.stats.stars.sublabel"),
+  },
+  {
+    value: pullsDisplay,
+    label: t(locale, "home.stats.pulls.label"),
+    sublabel: t(locale, "home.stats.pulls.sublabel"),
+  },
+  {
+    value: t(locale, "home.stats.tools.value"),
+    label: t(locale, "home.stats.tools.label"),
+    sublabel: t(locale, "home.stats.tools.sublabel"),
+  },
+  {
+    value: t(locale, "home.stats.languages.value"),
+    label: t(locale, "home.stats.languages.label"),
+    sublabel: t(locale, "home.stats.languages.sublabel"),
+  },
+];
+---
+
+<div class="relative mx-auto mt-6 max-w-5xl">
+
+    <!-- Stats grid -->
+    <div class="reveal grid grid-cols-2 gap-10 sm:gap-12 lg:grid-cols-4">
+      {stats.map((stat) => {
+        const inner = (
+          <div class="text-center">
+            <p class="font-display text-5xl font-extrabold tracking-tight text-primary md:text-6xl">
+              {stat.value}
+            </p>
+            <p class="mt-2 text-sm font-semibold text-foreground">{stat.label}</p>
+            <p class="mt-0.5 text-xs text-muted">{stat.sublabel}</p>
+          </div>
+        );
+
+        return <div class="p-3">{inner}</div>;
+      })}
+    </div>
+
+</div>

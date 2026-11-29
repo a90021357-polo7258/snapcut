@@ -1,0 +1,195 @@
+import type { Tool } from "@snapotter/shared";
+import {
+  getRequiredBundlesForTool,
+  PYTHON_SIDECAR_TOOLS,
+  SECTIONS,
+  toolSection,
+} from "@snapotter/shared";
+import { Clock, Download, FileImage, Loader2, Pin } from "lucide-react";
+import { useMemo } from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "@/contexts/i18n-context";
+import { ICON_MAP } from "@/lib/icon-map";
+import { getToolDescription, getToolName } from "@/lib/tool-i18n";
+import { cn } from "@/lib/utils";
+import { useFeaturesStore } from "@/stores/features-store";
+import { usePinnedToolsStore } from "@/stores/pinned-tools-store";
+
+interface ToolCardProps {
+  tool: Tool;
+  variant?: "compact" | "descriptive";
+  showModalityBadge?: boolean;
+  showPin?: boolean;
+  onSelectTool?: (toolId: string, modality: string) => void;
+}
+
+function PinButton({ toolId }: { toolId: string }) {
+  const { t } = useTranslation();
+  const pinned = usePinnedToolsStore((s) => s.pinnedTools.includes(toolId));
+  const pin = usePinnedToolsStore((s) => s.pin);
+  const unpin = usePinnedToolsStore((s) => s.unpin);
+  const label = pinned ? t.toolCard.unpin : t.toolCard.pin;
+  return (
+    <button
+      type="button"
+      data-testid={`pin-toggle-${toolId}`}
+      onClick={(e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        if (pinned) unpin(toolId);
+        else pin(toolId);
+      }}
+      aria-pressed={pinned}
+      aria-label={label}
+      title={label}
+      className={cn(
+        "absolute top-2 end-2 z-10 p-1.5 rounded-lg transition-colors duration-200 cursor-pointer",
+        pinned
+          ? "text-slate-900 dark:text-white hover:text-[#FF4200] hover:bg-orange-50/70 dark:hover:bg-orange-950/30"
+          : "text-slate-300 dark:text-slate-600 hover:text-[#FF4200] hover:bg-orange-50/50 dark:hover:bg-white/5",
+      )}
+    >
+      <Pin className={cn("h-4 w-4", pinned && "fill-current")} aria-hidden="true" />
+    </button>
+  );
+}
+
+const SECTION_COLOR_MAP: Record<string, string> = Object.fromEntries(
+  SECTIONS.map((s) => [s.id, s.color]),
+);
+
+export function ToolCard({
+  tool,
+  variant = "compact",
+  showModalityBadge,
+  showPin,
+  onSelectTool,
+}: ToolCardProps) {
+  const { t } = useTranslation();
+  const IconComponent =
+    (ICON_MAP[tool.icon] as React.ComponentType<{ className?: string }>) ?? FileImage;
+
+  const isAiTool = (PYTHON_SIDECAR_TOOLS as readonly string[]).includes(tool.id);
+  const bundles = useFeaturesStore((s) => s.bundles);
+  const installing = useFeaturesStore((s) => s.installing);
+  const queued = useFeaturesStore((s) => s.queued);
+  const aiStatus = useMemo(() => {
+    if (!isAiTool) return "installed";
+    const requiredBundleIds = getRequiredBundlesForTool(tool.id);
+    if (requiredBundleIds.length === 0) return "installed";
+    if (requiredBundleIds.some((bundleId) => queued.includes(bundleId))) return "queued";
+    if (requiredBundleIds.some((bundleId) => installing[bundleId])) return "installing";
+    return requiredBundleIds.every(
+      (bundleId) => bundles.find((bundle) => bundle.id === bundleId)?.status === "installed",
+    )
+      ? "installed"
+      : "not_installed";
+  }, [isAiTool, tool.id, bundles, installing, queued]);
+
+  const section = toolSection(tool);
+  const sectionColor = SECTION_COLOR_MAP[section] ?? "#6B7280";
+
+  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (onSelectTool) {
+      e.preventDefault();
+      onSelectTool(tool.id, section);
+    }
+  };
+
+  const sectionBadge = showModalityBadge ? (
+    <span
+      className="text-[10px] px-1.5 py-0.5 rounded-full font-medium shrink-0"
+      style={{
+        backgroundColor: `${sectionColor}20`,
+        color: sectionColor,
+      }}
+    >
+      {SECTIONS.find((s) => s.id === section)?.name ?? section}
+    </span>
+  ) : null;
+
+  const aiStatusIcon =
+    aiStatus === "not_installed" ? (
+      <Download className="h-3.5 w-3.5 text-muted-foreground shrink-0" aria-hidden="true" />
+    ) : aiStatus === "queued" ? (
+      <Clock className="h-3.5 w-3.5 text-muted-foreground shrink-0" aria-hidden="true" />
+    ) : aiStatus === "installing" ? (
+      <Loader2
+        className="h-3.5 w-3.5 text-muted-foreground animate-spin shrink-0"
+        aria-hidden="true"
+      />
+    ) : null;
+
+  if (variant === "descriptive") {
+    const card = (
+      <Link
+        to={tool.route}
+        onClick={handleClick}
+        className={cn(
+          "group relative flex items-start gap-3 p-3 rounded-xl border border-slate-200/80 dark:border-white/10 bg-white dark:bg-[#1a1b1e] shadow-2xs transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] cursor-pointer",
+          "hover:-translate-y-0.5 hover:border-[#FF4200]/40 hover:ring-1 hover:ring-[#FF4200]/20 hover:shadow-[0_4px_16px_-2px_rgba(255,66,0,0.10)] z-10",
+          "active:translate-y-0 active:scale-[0.99] active:shadow-2xs",
+          showPin && "pe-10",
+          tool.disabled && "opacity-50 pointer-events-none",
+        )}
+      >
+        <div
+          className="p-2 rounded-lg shrink-0 mt-0.5 transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
+          style={{ backgroundColor: `${sectionColor}12`, color: sectionColor }}
+        >
+          <IconComponent className="h-5 w-5" />
+        </div>
+        <div className="flex-1 min-w-0">
+          <div className="flex items-center gap-2">
+            <span className="text-sm font-semibold text-foreground group-hover:text-[#FF4200] transition-colors duration-200">
+              {getToolName(t, tool.id, tool.name)}
+            </span>
+            {sectionBadge}
+            {tool.experimental && (
+              <span className="text-[10px] px-1.5 py-0.5 rounded bg-orange-100 text-orange-600 font-medium">
+                {t.common.experimental}
+              </span>
+            )}
+            {aiStatusIcon}
+          </div>
+          <p className="text-xs text-muted-foreground mt-0.5 line-clamp-1 group-hover:text-slate-600 transition-colors duration-200">
+            {getToolDescription(t, tool.id, tool.description)}
+          </p>
+        </div>
+      </Link>
+    );
+
+    if (!showPin) return card;
+
+    return (
+      <div className="relative group/pin">
+        {card}
+        <PinButton toolId={tool.id} />
+      </div>
+    );
+  }
+
+  return (
+    <Link
+      to={tool.route}
+      onClick={handleClick}
+      className={cn(
+        "group flex items-center gap-3 p-2.5 px-3 rounded-xl border border-transparent transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)]",
+        "hover:border-[#FF4200]/30 hover:bg-orange-50/30 dark:hover:bg-white/[0.04]",
+        tool.disabled && "opacity-50 pointer-events-none",
+      )}
+    >
+      <IconComponent className="h-5 w-5 text-muted-foreground shrink-0 transition-transform duration-200 group-hover:scale-105 group-hover:text-[#FF4200]" />
+      <span className="text-sm font-medium text-foreground group-hover:text-[#FF4200] transition-colors">
+        {getToolName(t, tool.id, tool.name)}
+      </span>
+      {sectionBadge}
+      {tool.experimental && (
+        <span className="text-[10px] px-1.5 py-0.5 rounded bg-orange-100 text-orange-600 font-medium">
+          {t.common.experimental}
+        </span>
+      )}
+      {aiStatusIcon}
+    </Link>
+  );
+}

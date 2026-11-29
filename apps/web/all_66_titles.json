@@ -1,0 +1,398 @@
+[
+  {
+    "id": "adjust-colors",
+    "title": "프로급 색상 보정 & WebGPU AI 리터칭 엔진",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "trim-video",
+    "title": "밀리초 단위 초정밀 비디오 트림 & 컷편집 랩",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "compress-video",
+    "title": "4K 시각적 무손실 비디오 압축 & 지능형 용량 다이어트",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "video-to-gif",
+    "title": "초고화질 GIF 움짤 변환 & 지능형 팔레트 양자화",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "convert-video",
+    "title": "4K 비디오 포맷 무손실 변환 & 코덱 트랜스코더",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "extract-audio",
+    "title": "비디오 무손실 음원 추출 & 320kbps MP3 사운드 분리",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "mute-video",
+    "title": "비디오 완전 음소거 & 무재인코딩 오디오 제거",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "rotate-video",
+    "title": "비디오 90·180·270도 무손실 회전 & 화면 반전",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "stabilize-video",
+    "title": "4K 비디오 흔들림 보정 & 2-Pass 자이로 스태빌라이저",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "convert-audio",
+    "title": "Hi-Fi 스튜디오급 오디오 무손실 코덱 변환기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "sign-pdf",
+    "title": "보안 전자 계약 & 디지털 서명·인감 날인 스위트",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "create-zip",
+    "title": "초고속 멀티스레드 ZIP 무손실 아카이브 생성기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "remove-bg",
+    "title": "AI 온디바이스 배경 제거 & 초정밀 알파 누끼",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "heic-to-jpg",
+    "title": "아이폰 HEIC to JPG 초고속 무손실 일괄 변환기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "image-compress",
+    "title": "시각적 무손실 웹 이미지 용량 90% 다이어트 압축기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "image-upscale",
+    "title": "AI 4K/8K Real-ESRGAN 초해상도 업스케일러 · 300 DPI 디테일 복원",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "crop-image",
+    "title": "쇼핑몰 & SNS 맞춤 비율 무손실 이미지 크롭기 · 황금분할 그리드",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "resize-image",
+    "title": "스마트 비율 락 Lanczos-3 초정밀 이미지 리사이저 · 가로세로 픽셀 조정",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "trim-audio",
+    "title": "Hi-Fi 320kbps 무손실 오디오 컷터 · 벨소리 및 구간 추출기",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "volume-adjust",
+    "title": "스마트 클리핑 방지 오디오 볼륨 부스터 · 음량 최대 300% 증폭",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "normalize-audio",
+    "title": "EBU R128 방송 표준 음압 평준화기 · 유튜브 & 넷플릭스 LUFS 최적화",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "merge-pdf",
+    "title": "순서 보존 무손실 초고속 PDF 병합기 · 드래그 앤 드롭 문서 합치기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "split-pdf",
+    "title": "특정 페이지 정밀 추출 및 분할기 · 다중 구간 분리 익스포트",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "compress-pdf",
+    "title": "텍스트 무손실 PDF 스마트 용량 압축기 · 이메일 첨부 90% 다이어트",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "video-speed",
+    "title": "0.25x~16x 가변 배속 비디오 컨트롤러 · 음성 피치 보존 슬로우 모션",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "reverse-video",
+    "title": "60fps 무손실 비디오 역재생 렌더러 · 틱톡 & 릴스 마법 리버스",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "watermark-video",
+    "title": "영상 불펌 방지 로고 워터마크 버닝 · 투명도 & 위치 정밀 제어",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "erase-object",
+    "title": "AI 오브젝트 마법 지우개 · 행인 & 전깃줄 & 워터마크 흔적 없는 삭제",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "blur-faces",
+    "title": "AI 얼굴 & 자동차 번호판 자동 모자이크 · 개인정보 블러",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "watermark-image",
+    "title": "이미지 저작권 로고 워터마크 합성기 · 투명도 & 패턴 타일링",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "video-filters",
+    "title": "동영상 시네마틱 필터 & 3D LUT 색감 보정기",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "video-crop",
+    "title": "동영상 화면 비율 크롭기 · 9:16 쇼츠 & 1:1 인스타 맞춤",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "loop-video",
+    "title": "동영상 무한 반복 루프 & 핑퐁 바운스 생성기",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "convert",
+    "title": "초고화질 이미지 포맷 변환기 · WebP, PNG, JPG, AVIF, TIFF",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "rotate",
+    "title": "이미지 무손실 90도 회전 & 상하좌우 대칭 반전기",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "color-picker",
+    "title": "이미지 정밀 픽셀 컬러 피커 & 팬톤/HEX 팔레트 추출기",
+    "has_mic": false,
+    "has_amp": true
+  },
+  {
+    "id": "fade-audio",
+    "title": "프로급 오디오 페이드 인/아웃 곡선 엔진",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "merge-audio",
+    "title": "무손실 멀티트랙 오디오 결속 및 시퀀서",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "audio-speed",
+    "title": "고정밀 위상 보존 오디오 템포 및 배속 제어",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "pdf-to-word",
+    "title": "원본 서식 완벽 보존 PDF to Word (DOCX) 변환기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "pdf-to-text",
+    "title": "고속 무손실 PDF 텍스트 및 유니코드 데이터 추출기",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "extract-zip",
+    "title": "한글 깨짐 없는 온디바이스 ZIP-64 초고속 압축 해제",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "protect-pdf",
+    "title": "AES-256 군사 등급 PDF 암호 보호 및 문서 잠금",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "unlock-pdf",
+    "title": "비밀번호 입력으로 즉시 해제하는 로컬 PDF 암호 제거",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "rotate-pdf",
+    "title": "벡터 보존 무손실 PDF 페이지 회전 및 방향 교정",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "reverse-audio",
+    "title": "원음 음질 그대로 만드는 초고속 오디오 역재생",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "pitch-shift",
+    "title": "재생 속도 유지 반음 단위 정밀 피치 조절",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "noise-reduction",
+    "title": "FFT 기반 배경 소음 제거로 맑아지는 녹음 음성",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "strip-metadata",
+    "title": "EXIF 및 GPS 위치 정보 영구 삭제 프라이버시 엔진",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "smart-crop",
+    "title": "AI 인물 및 주요 피사체 자동 인식 스마트 크롭",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "noise-removal",
+    "title": "고감도 야간 사진 질감 보존 AI 노이즈 제거",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "sharpening",
+    "title": "윤곽선 할로 없는 고정밀 언샵 마스크 선명화",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "blur-background",
+    "title": "DSLR 보케 효과 AI 피사체 분리 배경 블러",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "watermark-text",
+    "title": "무단 도용 방지 벡터 텍스트 워터마크 브랜딩",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "silence-removal",
+    "title": "팟캐스트 및 강의 녹음 스마트 무음 구간 자동 컷팅",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "audio-channels",
+    "title": "모노·스테레오 상호 변환 및 L/R 채널 스왑",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "split-audio",
+    "title": "시간·등분·침묵 감지 기반 스마트 오디오 분할",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "ringtone-maker",
+    "title": "아이폰 및 안드로이드 맞춤형 스마트폰 벨소리 제작",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "audio-metadata",
+    "title": "재인코딩 없는 초고속 ID3 태그 및 음원 정보 편집기",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "csv-json",
+    "title": "타입 보존 무손실 CSV ↔ JSON 양방향 상호 변환기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "transcribe-audio",
+    "title": "Whisper AI 음성 텍스트 자동 변환 및 타임코드 자막 생성",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "waveform-image",
+    "title": "초고해상도 음원 파형(Waveform) 이미지 시각화 생성기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "csv-excel",
+    "title": "CSV ↔ Excel(XLSX) 양방향 무손실 초고속 스프레드시트 변환기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "yaml-json",
+    "title": "YAML ↔ JSON 양방향 상호 변환 및 스키마 유효성 검증기",
+    "has_mic": true,
+    "has_amp": false
+  },
+  {
+    "id": "json-xml",
+    "title": "JSON ↔ XML 양방향 구조화 데이터 상호 변환기",
+    "has_mic": false,
+    "has_amp": false
+  },
+  {
+    "id": "merge-csvs",
+    "title": "다중 CSV 파일 컬럼 자동 정렬 및 수직 스마트 병합기",
+    "has_mic": true,
+    "has_amp": false
+  }
+]

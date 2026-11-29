@@ -1,0 +1,4369 @@
+{
+  "locale": "uk",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "Студійні пакети",
+    "onDeviceSecurity": "Безпека HTTPS",
+    "about": "Про SNAP CUT",
+    "pricing": "Тарифи",
+    "getPro": "Почати з PRO",
+    "privacy": "Політика конфіденційності",
+    "terms": "Умови використання",
+    "cookies": "Політика файлів cookie"
+  },
+  "sidebar": {
+    "categories": "Категорії інструментів",
+    "toolsCount": "{count} Інструментів",
+    "catAll": "Усі інструменти",
+    "catAllSub": "All Hub",
+    "catImage": "Зображення",
+    "catImageSub": "AI Image",
+    "catPdf": "Документ PDF",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "Відео",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "Аудіо",
+    "catAudioSub": "High Audio",
+    "catFiles": "Файли/Архіви",
+    "catFilesSub": "File System",
+    "studioSuites": "Студійні пакети",
+    "pipeline": "Автоматизація конвеєра",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "Фоторедактор Canvas",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "Офлайн-сховище файлів",
+    "vaultSub": "Local Vault",
+    "community": "Простір авторів",
+    "communitySub": "C2C Pipeline",
+    "favorites": "Моє обране",
+    "pinnedCount": "{count} інструментів збережено",
+    "folderVault": "Користувацьке сховище папок",
+    "privacyTitle": "HTTPS · Автовидалення (~1 год)",
+    "privacyDesc": "Files are processed on our server and automatically deleted after about 1 hour."
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Online Media Converter & AI Background Remover",
+    "description": "Use 254+ online media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Online Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "Передача HTTPS · Автовидалення (~1 год)",
+    "secCardDesc": "Файли обробляються через HTTPS та автоматично видаляються приблизно через 1 годину.",
+    "secArchTitle": "Веб-архітектура обробки",
+    "secArchDesc": "Обробка через HTTPS · автовидалення приблизно через 1 годину",
+    "secWasmTitle": "Оптимізована веб-обробка",
+    "secWasmDesc": "Швидка обробка у браузері з попереднім переглядом без встановлення",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "Варіанти on-premise доступні за запитом",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Processing Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "Тарифи PRO-пасу",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "29 PDF tools for converting, merging and editing — right in your web browser.",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Web Tool",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "Web Processing Architecture",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "Одиночні завдання доступні в межах денного безкоштовного ліміту, а для пакетної обробки можна обрати перепустку.",
+    "monthly": "Monthly",
+    "yearly": "Річний (Незабаром)",
+    "discountBadge": "Незабаром",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "Разова перепустка на 24 години без денного ліміту з пакетною обробкою та миттєвим завантаженням",
+        "features": [
+          "Зняття денного ліміту операцій на 24 години",
+          "Пакетна обробка кількох файлів і завантаження ZIP",
+          "Миттєве завантаження без очікування реклами",
+          "Без реєстрації · Без автоподовження",
+          "Разовий платіж ₩990 (з ПДВ)"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "Перепустка на 30 днів для регулярної пакетної обробки файлів",
+        "features": [
+          "Зняття денного ліміту операцій",
+          "Пакетна обробка кількох файлів і завантаження ZIP",
+          "Миттєве завантаження без очікування реклами",
+          "Доступ до інструментів для зображень, PDF, відео та аудіо"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "Для команд і регулярної пакетної обробки медіа та документів",
+        "features": [
+          "Зняття денного ліміту операцій",
+          "Пакетна конвертація кількох файлів і завантаження ZIP",
+          "Миттєве завантаження без очікування реклами",
+          "Доступ до конвеєрів обробки зображень, PDF, відео та аудіо"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "Консультація щодо налаштування робочих процесів для команд",
+        "features": [
+          "Пакетна обробка кількох файлів та конвеєрні інструменти",
+          "Консультація щодо налаштування командних пресетів",
+          "Індивідуальне узгодження обсягу та умов використання",
+          "Звернення через сторінку контактів (/contact)"
+        ]
+      }
+    },
+    "securityFooter": "Безпечна оплата Toss Payments"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "Privacy-First Hybrid Security",
+      "headlinePrefix": "Пришвидшіть регулярну обробку файлів із",
+      "headlineHighlight": "PRO-перепусткою",
+      "headlineSuffix": "для пакетних завдань",
+      "subtext": "Протягом дії перепустки знімається денний ліміт операцій, доступна пакетна обробка кількох файлів і завантаження без очікування.",
+      "benefits": [
+        {
+          "title": "Пакетна обробка та ZIP",
+          "desc": "Обробляйте кілька файлів одночасно та завантажуйте одним ZIP-архівом"
+        },
+        {
+          "title": "Завантаження без очікування",
+          "desc": "Зберігайте готові файли одразу після завершення обробки"
+        },
+        {
+          "title": "Без денного ліміту операцій",
+          "desc": "Виконуйте повторювані завдання без денних обмежень"
+        },
+        {
+          "title": "Зображення, PDF, аудіо та відео",
+          "desc": "Конвертація форматів і багатоступеневі конвеєри обробки"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "PRO-пас на 30 днів",
+      "monthly": "Monthly",
+      "yearly": "Річний (Незабаром)",
+      "save35": "Незабаром",
+      "perMonth": "/30 днів",
+      "yearlyNote": "Річний план незабаром · Зараз доступний лише пас на 30 днів",
+      "monthlyNote": "Пас на 30 днів · Без автопродовження · З ПДВ",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "Пас на 1 день ₩990",
+      "stripeOneClick": "Оплата Toss",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "Повне повернення протягом 7 днів, якщо пас не використовувався. Після першої обробки повернення неможливе."
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "Пас без реєстрації SNAP CUT",
+      "localBadge": "Web Workspace",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "Знімає денний ліміт операцій і вмикає завантаження без очікування реклами на час дії перепустки.",
+      "emailLabel": "Email для квитанції",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com (Необов'язково · квитанція)",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "Міжнародна оплата (Незабаром)",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[Dev] Відкрити тест Toss"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "Оновлення щодня о 00:00 KST: 10 для гостей, 25 для учасників.",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24г",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "Пас 1 день ₩990",
+      "midnightNote": "Оновлення щодня о 00:00 KST: 10 для гостей, 25 для учасників.",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "Web Processing Architecture",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Your sensitive documents are never stored on servers and are processed safely in your browser.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Stored in Browser IndexedDB Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Automated Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Automated Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "All-in-One Online Media Suite",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Complete Guide — 254+ Online Media Tools",
+      "badge": "SNAP CUT Web Processing Guide",
+      "h1": "254+ Ultra-Fast Media Tools with no permanent server storage",
+      "lead": "From AI background removal and 4K upscaling to video trimming, audio denoising, and PDF security — every task runs locally inside your browser.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or choose a pass for batch processing."
+        },
+        {
+          "title": "Fast Web Processing Engine",
+          "desc": "Uses optimized server and browser engines depending on each tool's processing path."
+        },
+        {
+          "title": "1-Click Tool Chaining",
+          "desc": "Chain cutout → resize → watermark → WebP compression into automated web recipes."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works smoothly on desktop and mobile Safari/Chrome without installing any software."
+        }
+      ],
+      "matrixTitle": "Traditional Tools vs. SNAP CUT Web Suite",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT Web Suite",
+      "matrixRows": [
+        [
+          "Data Transfer",
+          "Mandatory upload to external servers",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Transfer & Retention Policy",
+          "Stored on cloud disks / AI training risk",
+          "Processed in memory and immediately unlinked"
+        ],
+        [
+          "Quality & Resolution",
+          "Free tier capped at 500px downscale",
+          "Preserves aspect ratio and chosen format options"
+        ],
+        [
+          "Wait Time",
+          "10-20s queue + upload/download latency",
+          "HTTPS server & browser hybrid processing"
+        ],
+        [
+          "Commercial Use & Cost",
+          "Monthly subscriptions or credit limits",
+          "Daily free quota (optional pass available)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Are all 254+ tools free for commercial use?",
+          "a": "Single tasks are available within the daily free quota, and optional passes remove daily count limits."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the free tier downscale image or video quality?",
+          "a": "Results are exported according to your selected format and quality options."
+        },
+        {
+          "q": "Are there daily usage or file size caps?",
+          "a": "Free usage includes a daily quota; active passes remove the daily count limit."
+        },
+        {
+          "q": "Does it work on mobile browsers like iPhone Safari or Android Chrome?",
+          "a": "Yes, all editors and converters are responsive for touch screens with no app install."
+        },
+        {
+          "q": "Can I chain multiple tools in one workflow?",
+          "a": "Yes, use the Automation Builder (/automate) to chain steps and run them together."
+        },
+        {
+          "q": "Can I remove paper backgrounds from stamps or handwritten signatures?",
+          "a": "Yes, snap a photo of a stamp or signature and export a crisp transparent PNG for PDFs."
+        },
+        {
+          "q": "How do I quickly find a specific tool among 254+ utilities?",
+          "a": "Type any keyword (cutout, compress, PDF, GIF) in the top fuzzy search bar to jump instantly."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Browser IndexedDB Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Member Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Credits & Pass Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web batch mode",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Member Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "Веб-рушій · без встановлення",
+    "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері",
+    "badgeLabel": "Без встановлення · 0 завантажень на сервер",
+    "ctaDefault": "Запустити у браузері",
+    "beforeBadge": "ДО",
+    "afterBadge": "ПІСЛЯ",
+    "beforeLabel": "Оригінальний файл",
+    "afterLabel": "Оптимізований результат",
+    "metricTag": "HTTPS · Автоудаление (~1 ч)",
+    "colLegacy": "Хмарні інструменти",
+    "colSnapcut": "SnapCut Web",
+    "pipelineEyebrow": "ВЕБ-АРХІТЕКТУРА",
+    "pipelineTitle": "5-етапний веб-конвеєр обробки",
+    "faqEyebrow": "ЧАСТІ ЗАПИТАННЯ",
+    "faqTitle": "{toolName} — Запитання та відповіді"
+  },
+  "categories": {
+    "essentials": "Основні",
+    "adjustments": "Корекція",
+    "enhance": "Покращення та AI",
+    "watermark": "Водяний знак і накладання",
+    "layout": "Компонування та композиція",
+    "utilities": "Утиліти",
+    "optimization": "Оптимізація",
+    "format": "Формат і конвертація",
+    "video-edit": "Video",
+    "video-convert": "Конвертація",
+    "video-effects": "Ефекти та композиція",
+    "video-subtitles": "Субтитри",
+    "video-metadata": "Метадані",
+    "audio-edit": "Редагування",
+    "audio-convert": "Конвертація",
+    "audio-effects": "Ефекти та композиція",
+    "audio-metadata": "Метадані",
+    "pdf-organize": "Впорядкування",
+    "pdf-edit": "Редагування та анотації",
+    "pdf-security": "Безпека",
+    "pdf-optimize": "Оптимізація",
+    "doc-convert": "Конвертація",
+    "data": "Файли",
+    "archives": "Архіви"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC у FLAC",
+      "title": "AAC у FLAC",
+      "subtitle": "Конвертуйте AAC у FLAC онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC у MP3",
+      "title": "AAC у MP3",
+      "subtitle": "Конвертуйте AAC у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC у WAV",
+      "title": "AAC у WAV",
+      "subtitle": "Конвертуйте AAC у WAV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "Налаштування кольорів",
+      "title": "Налаштування кольорів",
+      "subtitle": "Яскравість, контрастність, експозиція, насиченість, температура, різкість та ефекти",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "AI-розширення полотна",
+      "title": "AI-розширення полотна",
+      "subtitle": "Розширення полотна з AI-заповненням",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "Відступи за пропорціями",
+      "title": "Відступи за пропорціями",
+      "subtitle": "Додати суцільні смуги для цільового співвідношення сторін",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "Аудіоканали",
+      "title": "Аудіоканали",
+      "subtitle": "Конвертувати між моно, стерео або поміняти лівий та правий канали",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "Метадані аудіо",
+      "title": "Метадані аудіо",
+      "subtitle": "Переглянути, змінити або видалити теги аудіо (ID3)",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "Швидкість аудіо",
+      "title": "Швидкість аудіо",
+      "subtitle": "Прискорити або сповільнити відтворення аудіо",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "Автоматичнi субтитри",
+      "title": "Автоматичнi субтитри",
+      "subtitle": "Генерацiя файлiв субтитрiв з аудiодорiжок вiдео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI у GIF",
+      "title": "AVI у GIF",
+      "subtitle": "Конвертуйте AVI у GIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI у MKV",
+      "title": "AVI у MKV",
+      "subtitle": "Конвертуйте AVI у MKV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI у MOV",
+      "title": "AVI у MOV",
+      "subtitle": "Конвертуйте AVI у MOV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI у MP3",
+      "title": "AVI у MP3",
+      "subtitle": "Конвертуйте AVI у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI у MP4",
+      "title": "AVI у MP4",
+      "subtitle": "Конвертуйте AVI у MP4 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "Заміна фону",
+      "title": "Заміна фону",
+      "subtitle": "Замінити фон зображення суцільним кольором",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "Генератор штрихкодів",
+      "title": "Генератор штрихкодів",
+      "subtitle": "Створити штрихкоди у форматах Code 128, EAN-13, UPC-A, Code 39, ITF-14 та Data Matrix",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "Сканер штрихкодів",
+      "title": "Сканер штрихкодів",
+      "subtitle": "Сканування зображень на наявність QR-кодів, штрихкодів та 2D-кодів",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "Прикрашання знімку екрана",
+      "title": "Прикрашання знімку екрана",
+      "subtitle": "Додавання градієнтних фонів, рамок пристроїв, тіней та розмірів для соцмереж до знімків екрана",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "Розмиття фону",
+      "title": "Розмиття фону",
+      "subtitle": "Розмити фон зберігаючи різкість об'єкта",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "Розмиття облич / ПД",
+      "title": "Розмиття облич / ПД",
+      "subtitle": "Автоматичне виявлення та розмиття облич і конфіденційних даних",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "Розмиті відступи",
+      "title": "Розмиті відступи",
+      "subtitle": "Заповнити смуги розмитою копією відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "Буклет PDF",
+      "title": "Буклет PDF",
+      "subtitle": "Розмістити сторінки для згортання в буклет",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "Рамка та обрамлення",
+      "title": "Рамка та обрамлення",
+      "subtitle": "Додавання рамок, відступів, заокруглених кутів та тіней з шаблонами в один клік",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop border to add",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "Масове перейменування",
+      "title": "Масове перейменування",
+      "subtitle": "Перейменування кількох файлів за шаблоном",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "Вшивання субтитрів",
+      "title": "Вшивання субтитрів",
+      "subtitle": "Назавжди накласти субтитри на кадри відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "Зміна FPS",
+      "title": "Зміна FPS",
+      "subtitle": "Змінити частоту кадрів відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "Створення діаграм",
+      "title": "Створення діаграм",
+      "subtitle": "Створити стовпчикові, лінійні або кругові діаграми з даних CSV або JSON",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "Кругове обрізання",
+      "title": "Кругове обрізання",
+      "subtitle": "Обрізати зображення до кола по центру з прозорими кутами",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "Колаж / Сітка",
+      "title": "Колаж / Сітка",
+      "subtitle": "Об'єднання зображень у красиві колажі-сітки з 25+ шаблонами",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop collage to create",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "Симуляція дальтонізму",
+      "title": "Симуляція дальтонізму",
+      "subtitle": "Симуляція сприйняття зображень за різних типів порушення кольорового зору",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "Кольорова палітра",
+      "title": "Кольорова палітра",
+      "subtitle": "Витягування домінуючих кольорів із зображення",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "AI-колоризація",
+      "title": "AI-колоризація",
+      "subtitle": "Перетворення чорно-білих фотографій на кольорові за допомогою AI-моделей глибокого навчання",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "Порівняння зображень",
+      "title": "Порівняння зображень",
+      "subtitle": "Порівняння двох зображень пліч-о-пліч",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop images to compare",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "Compare PDF Documents",
+      "title": "Compare PDF Documents",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "Композиція зображень",
+      "title": "Композиція зображень",
+      "subtitle": "Накладання зображень з налаштуванням позиції та прозорості",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "Стиснення",
+      "title": "Стиснення",
+      "subtitle": "Зменшення розміру файлу за якістю або цільовим розміром",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop images to compress",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "Стиснення PDF",
+      "title": "Стиснення PDF",
+      "subtitle": "Зменшити розмір файлу PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "Стиснення відео",
+      "title": "Стиснення відео",
+      "subtitle": "Зменшити розмір відеофайлу з контролем якості",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "Контентно-залежне масштабування",
+      "title": "Контентно-залежне масштабування",
+      "subtitle": "Інтелектуальна зміна розміру зі збереженням важливого вмісту",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "Конвертація",
+      "title": "Конвертація",
+      "subtitle": "Конвертація між форматами зображень",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "Конвертація аудіо",
+      "title": "Конвертація аудіо",
+      "subtitle": "Конвертувати аудіо між форматами MP3, WAV, OGG та іншими",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "Конвертація документа",
+      "title": "Конвертація документа",
+      "subtitle": "Конвертувати між форматами Word, OpenDocument, RTF та простим текстом",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "Конвертація презентації",
+      "title": "Конвертація презентації",
+      "subtitle": "Конвертувати між форматами PowerPoint та OpenDocument для презентацій",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "Конвертація таблиці",
+      "title": "Конвертація таблиці",
+      "subtitle": "Конвертувати між форматами Excel, OpenDocument та CSV. Для книг з кількома аркушами в CSV експортується перший аркуш.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "Конвертація відео",
+      "title": "Конвертація відео",
+      "subtitle": "Конвертувати відео між форматами MP4, MOV та WebM",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "Створення ZIP",
+      "title": "Створення ZIP",
+      "subtitle": "Запакувати кілька файлів в один архів ZIP",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "Обрізка",
+      "title": "Обрізка",
+      "subtitle": "Довільна обрізка, шаблони пропорцій, фігурна обрізка",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop image to crop",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "Обрізання PDF",
+      "title": "Обрізання PDF",
+      "subtitle": "Обрізати всі сторінки з однаковими полями",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "Кадрування відео",
+      "title": "Кадрування відео",
+      "subtitle": "Обрізати область відеокадру",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV у Excel",
+      "title": "CSV у Excel",
+      "subtitle": "Конвертувати між CSV та Excel (XLSX) в обох напрямках",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV у JSON",
+      "title": "CSV у JSON",
+      "subtitle": "Конвертувати між CSV та JSON в обох напрямках",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "Дуотон",
+      "title": "Дуотон",
+      "subtitle": "Двоколірний ефект дуотону з налаштуванням кольорів тіней та світла",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "Редагування метаданих",
+      "title": "Редагування метаданих",
+      "subtitle": "Редагування EXIF, IPTC, XMP, GPS, ключових слів і дат",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "Вбудовування субтитрів",
+      "title": "Вбудовування субтитрів",
+      "subtitle": "Додати доріжку субтитрів у контейнер відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "Поліпшення облич",
+      "title": "Поліпшення облич",
+      "subtitle": "Відновлення та поліпшення облич за допомогою AI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS у JPG",
+      "title": "EPS у JPG",
+      "subtitle": "Конвертуйте EPS у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS у PDF",
+      "title": "EPS у PDF",
+      "subtitle": "Конвертуйте EPS у PDF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS у PNG",
+      "title": "EPS у PNG",
+      "subtitle": "Конвертуйте EPS у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS у SVG",
+      "title": "EPS у SVG",
+      "subtitle": "Конвертуйте EPS у SVG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "Конвертація EPUB",
+      "title": "Конвертація EPUB",
+      "subtitle": "Конвертувати EPUB у PDF, DOCX, HTML або Markdown. Зовнішні ресурси книги не завантажуються.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "Видалення об'єктів",
+      "title": "Видалення об'єктів",
+      "subtitle": "Видалення небажаних об'єктів за допомогою AI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel у CSV",
+      "title": "Excel у CSV",
+      "subtitle": "Конвертуйте Excel у CSV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel у PDF",
+      "title": "Excel у PDF",
+      "subtitle": "Конвертувати таблиці у PDF. Широкі аркуші можуть розбиватися на кілька сторінок.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "Витягнення аудіо",
+      "title": "Витягнення аудіо",
+      "subtitle": "Витягти аудіодоріжку з відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "Витягнення сторінок",
+      "title": "Витягнення сторінок",
+      "subtitle": "Витягти вибрані сторінки в новий PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "Витягнення субтитрів",
+      "title": "Витягнення субтитрів",
+      "subtitle": "Витягти доріжку субтитрів з відео як файл SRT",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "Розпакування ZIP",
+      "title": "Розпакування ZIP",
+      "subtitle": "Безпечно розпакувати файли з архіву ZIP із захистом від ZIP-бомб. Архіви з одним файлом повертають файл напряму.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "Затухання аудіо",
+      "title": "Затухання аудіо",
+      "subtitle": "Додати ефекти наростання та затухання до аудіо",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "Генератор Favicon",
+      "title": "Генератор Favicon",
+      "subtitle": "Генерація всіх розмірів Favicon та іконок застосунку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "Пошук дублікатів",
+      "title": "Пошук дублікатів",
+      "subtitle": "Виявлення точних та приблизних дублікатів зображень",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC у MP3",
+      "title": "FLAC у MP3",
+      "subtitle": "Конвертуйте FLAC у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "Зведення PDF",
+      "title": "Зведення PDF",
+      "subtitle": "Вбудувати форми та анотації у вміст сторінок",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF у JPG",
+      "title": "GIF у JPG",
+      "subtitle": "Конвертуйте GIF у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF у MOV",
+      "title": "GIF у MOV",
+      "subtitle": "Конвертуйте GIF у MOV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF у MP4",
+      "title": "GIF у MP4",
+      "subtitle": "Конвертуйте GIF у MP4 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF у PDF",
+      "title": "GIF у PDF",
+      "subtitle": "Конвертуйте GIF у PDF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF у PNG",
+      "title": "GIF у PNG",
+      "subtitle": "Конвертуйте GIF у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF у відео",
+      "title": "GIF у відео",
+      "subtitle": "Конвертувати анімований GIF у відео MP4 або WebM",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF у WEBM",
+      "title": "GIF у WEBM",
+      "subtitle": "Конвертуйте GIF у WEBM онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "Інструменти GIF",
+      "title": "Інструменти GIF",
+      "subtitle": "Зміна розміру, оптимізація, швидкості, реверс, витягування кадрів та обертання анімованих GIF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "Конвертер GIF/WebP",
+      "title": "Конвертер GIF/WebP",
+      "subtitle": "Конвертувати анімований GIF у WebP і навпаки зі збереженням усіх кадрів",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF у відтінках сірого",
+      "title": "PDF у відтінках сірого",
+      "subtitle": "Перетворити всі кольори на відтінки сірого",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC у AVIF",
+      "title": "HEIC у AVIF",
+      "subtitle": "Конвертуйте HEIC у AVIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC у JPG",
+      "title": "HEIC у JPG",
+      "subtitle": "Конвертуйте HEIC у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC у PDF",
+      "title": "HEIC у PDF",
+      "subtitle": "Конвертуйте HEIC у PDF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC у PNG",
+      "title": "HEIC у PNG",
+      "subtitle": "Конвертуйте HEIC у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "Гістограма",
+      "title": "Гістограма",
+      "subtitle": "Створити діаграму RGB-гістограми із зображення",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML у зображення",
+      "title": "HTML у зображення",
+      "subtitle": "Захоплення вебсторінок як якісних зображень",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML у PDF",
+      "title": "HTML у PDF",
+      "subtitle": "Конвертувати HTML-файл у PDF. Зовнішні ресурси вимкнені для конфіденційності.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "Поліпшення зображення",
+      "title": "Поліпшення зображення",
+      "subtitle": "Автоматичне поліпшення в один клік: розумна корекція експозиції, контрасту, кольору та різкості",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "Відступи зображення",
+      "title": "Відступи зображення",
+      "subtitle": "Додати відступи до цільового співвідношення сторін із суцільним кольоровим фоном",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "Зображення у Base64",
+      "title": "Зображення у Base64",
+      "subtitle": "Конвертація зображень у рядки Base64 для вбудовування у HTML, CSS та інше",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop image to encode",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "Зображення у PDF",
+      "title": "Зображення у PDF",
+      "subtitle": "Об'єднання зображень у документ PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop images to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "Зображення у відео",
+      "title": "Зображення у відео",
+      "subtitle": "Перетворити набір зображень на слайд-шоу відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "Інформація про зображення",
+      "title": "Інформація про зображення",
+      "subtitle": "Перегляд усіх метаданих та властивостей зображення",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG у AVIF",
+      "title": "JPG у AVIF",
+      "subtitle": "Конвертуйте JPG у AVIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG у EPS",
+      "title": "JPG у EPS",
+      "subtitle": "Конвертуйте JPG у EPS онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG у GIF",
+      "title": "JPG у GIF",
+      "subtitle": "Конвертуйте JPG у GIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG у PDF",
+      "title": "JPG у PDF",
+      "subtitle": "Конвертуйте JPG у PDF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG у PNG",
+      "title": "JPG у PNG",
+      "subtitle": "Конвертуйте JPG у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG у SVG",
+      "title": "JPG у SVG",
+      "subtitle": "Конвертуйте JPG у SVG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG у TIFF",
+      "title": "JPG у TIFF",
+      "subtitle": "Конвертуйте JPG у TIFF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG у WebP",
+      "title": "JPG у WebP",
+      "subtitle": "Конвертуйте JPG у WebP онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON у XML",
+      "title": "JSON у XML",
+      "subtitle": "Конвертувати між JSON та XML в обох напрямках",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "Оптимізація PDF для вебу",
+      "title": "Оптимізація PDF для вебу",
+      "subtitle": "Лінеаризувати PDF для швидкого перегляду в інтернеті",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "Loop Video",
+      "title": "Loop Video",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "LQIP-заповнювач",
+      "title": "LQIP-заповнювач",
+      "subtitle": "Створити мініатюрний заповнювач низької якості з base64 data URI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A у MP3",
+      "title": "M4A у MP3",
+      "subtitle": "Конвертуйте M4A у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A у WAV",
+      "title": "M4A у WAV",
+      "subtitle": "Конвертуйте M4A у WAV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown у Word",
+      "title": "Markdown у Word",
+      "subtitle": "Конвертувати файл Markdown у документ Word (DOCX)",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown у HTML",
+      "title": "Markdown у HTML",
+      "subtitle": "Конвертувати файл Markdown у самостійну HTML-сторінку. Зовнішні зображення залишаються без змін.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop MD to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown у PDF",
+      "title": "Markdown у PDF",
+      "subtitle": "Конвертувати файл Markdown у стилізований PDF. Зовнішні ресурси вимкнені для конфіденційності.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "Генератор Meme",
+      "title": "Генератор Meme",
+      "subtitle": "Створення мемів із популярними шаблонами або власними зображеннями. Класичний текст у стилі Impact з налаштовуваними шрифтами, кольорами та розташуванням.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop meme to create",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "Об'єднання аудіо",
+      "title": "Об'єднання аудіо",
+      "subtitle": "Об'єднати кілька аудіофайлів в один",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "Об'єднання CSV",
+      "title": "Об'єднання CSV",
+      "subtitle": "Об'єднати кілька файлів CSV або TSV з відповідними стовпцями в один",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "Об'єднання PDF",
+      "title": "Об'єднання PDF",
+      "subtitle": "Об'єднати кілька PDF в один",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "Об'єднання відео",
+      "title": "Об'єднання відео",
+      "subtitle": "З'єднати кілька відеокліпів в один файл",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV у AVI",
+      "title": "MKV у AVI",
+      "subtitle": "Конвертуйте MKV у AVI онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV у GIF",
+      "title": "MKV у GIF",
+      "subtitle": "Конвертуйте MKV у GIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV у MOV",
+      "title": "MKV у MOV",
+      "subtitle": "Конвертуйте MKV у MOV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV у MP3",
+      "title": "MKV у MP3",
+      "subtitle": "Конвертуйте MKV у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV у MP4",
+      "title": "MKV у MP4",
+      "subtitle": "Конвертуйте MKV у MP4 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV у AVI",
+      "title": "MOV у AVI",
+      "subtitle": "Конвертуйте MOV у AVI онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV у GIF",
+      "title": "MOV у GIF",
+      "subtitle": "Конвертуйте MOV у GIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV у MP3",
+      "title": "MOV у MP3",
+      "subtitle": "Конвертуйте MOV у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV у MP4",
+      "title": "MOV у MP4",
+      "subtitle": "Конвертуйте MOV у MP4 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV у WAV",
+      "title": "MOV у WAV",
+      "subtitle": "Конвертуйте MOV у WAV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 у WAV",
+      "title": "MP3 у WAV",
+      "subtitle": "Конвертуйте MP3 у WAV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 у AVI",
+      "title": "MP4 у AVI",
+      "subtitle": "Конвертуйте MP4 у AVI онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 у GIF",
+      "title": "MP4 у GIF",
+      "subtitle": "Конвертуйте MP4 у GIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 у MOV",
+      "title": "MP4 у MOV",
+      "subtitle": "Конвертуйте MP4 у MOV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 у MP3",
+      "title": "MP4 у MP3",
+      "subtitle": "Конвертуйте MP4 у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 у OGG",
+      "title": "MP4 у OGG",
+      "subtitle": "Конвертуйте MP4 у OGG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 у WAV",
+      "title": "MP4 у WAV",
+      "subtitle": "Конвертуйте MP4 у WAV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 у WEBM",
+      "title": "MP4 у WEBM",
+      "subtitle": "Конвертуйте MP4 у WEBM онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "Вимкнення звуку відео",
+      "title": "Вимкнення звуку відео",
+      "subtitle": "Видалити аудіодоріжку з відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "Зменшення шуму",
+      "title": "Зменшення шуму",
+      "subtitle": "Зменшити фоновий шум за допомогою FFT-шумозаглушення",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "Видалення шуму",
+      "title": "Видалення шуму",
+      "subtitle": "Видалення шуму та зернистості за допомогою AI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "Нормалізація аудіо",
+      "title": "Нормалізація аудіо",
+      "subtitle": "Вирівняти гучність до ефірного стандарту",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "N-up PDF",
+      "title": "N-up PDF",
+      "subtitle": "Розмістити кілька сторінок на одному аркуші",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "Витягти текст із зображення (OCR)",
+      "title": "Витягти текст із зображення (OCR)",
+      "subtitle": "Витягування тексту із зображень з точністю AI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop text to extract",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "OCR PDF",
+      "title": "OCR PDF",
+      "subtitle": "Витягування тексту з PDF-документiв за допомогою OCR на базi ШI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG у MP3",
+      "title": "OGG у MP3",
+      "subtitle": "Конвертуйте OGG у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG у WAV",
+      "title": "OGG у WAV",
+      "subtitle": "Конвертуйте OGG у WAV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "Оптимізація для вебу",
+      "title": "Оптимізація для вебу",
+      "subtitle": "Оптимізація зображень для вебу з конвертацією формату, контролем якості та попереднім переглядом",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "Впорядкування PDF",
+      "title": "Впорядкування PDF",
+      "subtitle": "Змінити порядок сторінок за вказаною послідовністю",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "Фото на документи",
+      "title": "Фото на документи",
+      "subtitle": "Створення фотографій для паспорта, візи та посвідчень з автоматичним виявленням обличчя",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop passport to crop",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "Метадані PDF",
+      "title": "Метадані PDF",
+      "subtitle": "Читати та записувати метадані документа PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "Нумерація сторінок PDF",
+      "title": "Нумерація сторінок PDF",
+      "subtitle": "Додати номери сторінок на кожну сторінку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF to Excel",
+      "title": "PDF to Excel",
+      "subtitle": "Online PDF to Excel converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop tables to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF to HTML",
+      "title": "PDF to HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF у зображення",
+      "title": "PDF у зображення",
+      "subtitle": "Конвертація сторінок PDF у зображення",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop pages to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF у JPG",
+      "title": "PDF у JPG",
+      "subtitle": "Конвертуйте PDF у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF у PNG",
+      "title": "PDF у PNG",
+      "subtitle": "Конвертуйте PDF у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF to PowerPoint",
+      "title": "PDF to PowerPoint",
+      "subtitle": "Online PDF to PPT converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop slides to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF у текст",
+      "title": "PDF у текст",
+      "subtitle": "Витягти простий текст з PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF у TIFF",
+      "title": "PDF у TIFF",
+      "subtitle": "Конвертуйте PDF у TIFF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF у Word",
+      "title": "PDF у Word",
+      "subtitle": "Найкраще для текстових PDF; скановані сторінки потребують OCR",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF to XML",
+      "title": "PDF to XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "Конвертація у PDF/A",
+      "title": "Конвертація у PDF/A",
+      "subtitle": "Конвертувати в архівний формат PDF/A-2",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "Perspective Crop",
+      "title": "Perspective Crop",
+      "subtitle": "4-point perspective warp and document scanner for askew photos",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop skewed document here to straighten",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "Зміна тону",
+      "title": "Зміна тону",
+      "subtitle": "Підвищити або понизити тон на півтони без зміни швидкості",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "Піксилізація",
+      "title": "Піксилізація",
+      "subtitle": "Ефект піксилізації на все зображення або окрему ділянку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG у AVIF",
+      "title": "PNG у AVIF",
+      "subtitle": "Конвертуйте PNG у AVIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG у EPS",
+      "title": "PNG у EPS",
+      "subtitle": "Конвертуйте PNG у EPS онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG у GIF",
+      "title": "PNG у GIF",
+      "subtitle": "Конвертуйте PNG у GIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG у JPG",
+      "title": "PNG у JPG",
+      "subtitle": "Конвертуйте PNG у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG у PDF",
+      "title": "PNG у PDF",
+      "subtitle": "Конвертуйте PNG у PDF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG у SVG",
+      "title": "PNG у SVG",
+      "subtitle": "Конвертуйте PNG у SVG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG у TIFF",
+      "title": "PNG у TIFF",
+      "subtitle": "Конвертуйте PNG у TIFF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG у WebP",
+      "title": "PNG у WebP",
+      "subtitle": "Конвертуйте PNG у WebP онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint у PDF",
+      "title": "PowerPoint у PDF",
+      "subtitle": "Конвертувати презентації у PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Online PPTX to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "Захист PDF",
+      "title": "Захист PDF",
+      "subtitle": "Додати захист паролем (шифрування AES-256)",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD у JPG",
+      "title": "PSD у JPG",
+      "subtitle": "Конвертуйте PSD у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD у PNG",
+      "title": "PSD у PNG",
+      "subtitle": "Конвертуйте PSD у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD у SVG",
+      "title": "PSD у SVG",
+      "subtitle": "Конвертуйте PSD у SVG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "Генератор QR-кодів",
+      "title": "Генератор QR-кодів",
+      "subtitle": "Генерація стилізованих QR-кодів з налаштовуваними кольорами, візерунками та логотипами",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "Видалення червоних очей",
+      "title": "Видалення червоних очей",
+      "subtitle": "Виявлення та корекція червоних очей на фото зі спалахом за допомогою AI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "Затирання PDF",
+      "title": "Затирання PDF",
+      "subtitle": "Назавжди видалити входження тексту (перевірене справжнє затирання)",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "Видалення фону",
+      "title": "Видалення фону",
+      "subtitle": "Видалення фону за допомогою AI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "Видалення сторінок",
+      "title": "Видалення сторінок",
+      "subtitle": "Видалити певні сторінки з PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "Відновлення PDF",
+      "title": "Відновлення PDF",
+      "subtitle": "Спробувати відновити пошкоджений PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "Заміна аудіо",
+      "title": "Заміна аудіо",
+      "subtitle": "Замінити аудіодоріжку відео іншим файлом",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "Заміна та інверсія кольору",
+      "title": "Заміна та інверсія кольору",
+      "subtitle": "Заміна окремих кольорів або інверсія",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "Зміна розміру",
+      "title": "Зміна розміру",
+      "subtitle": "Зміна розміру в пікселях, відсотках або за шаблонами соцмереж",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop image to resize",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "Зміна розміру відео",
+      "title": "Зміна розміру відео",
+      "subtitle": "Масштабувати відео до нової роздільності або стандартного розміру",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "Відновлення фотографій",
+      "title": "Відновлення фотографій",
+      "subtitle": "Виправлення подряпин, розривів і пошкоджень на старих фото за допомогою AI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "Реверс аудіо",
+      "title": "Реверс аудіо",
+      "subtitle": "Відтворити аудіо у зворотному порядку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "Реверс відео",
+      "title": "Реверс відео",
+      "subtitle": "Відтворити відеокліп у зворотному порядку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "Створення рингтону",
+      "title": "Створення рингтону",
+      "subtitle": "Створити рингтон з будь-якого аудіофайлу",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "Обертання та відображення",
+      "title": "Обертання та відображення",
+      "subtitle": "Обертання, відображення та вирівнювання зображень",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop image to rotate",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "Обертання PDF",
+      "title": "Обертання PDF",
+      "subtitle": "Обернути сторінки в PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "Обертання відео",
+      "title": "Обертання відео",
+      "subtitle": "Обернути або відзеркалити відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "Підвищення різкості",
+      "title": "Підвищення різкості",
+      "subtitle": "Адаптивна, маска нерізкості та високочастотна різкість із шаблонами",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "Видалення тиші",
+      "title": "Видалення тиші",
+      "subtitle": "Видалити тихі ділянки з аудіо",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "Розумна обрізка",
+      "title": "Розумна обрізка",
+      "subtitle": "Розумна обрізка за об'єктом, обличчям або обрізка полів",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "Розділення зображення",
+      "title": "Розділення зображення",
+      "subtitle": "Розділення зображень на плитки сітки або за розміром у пікселях з попереднім переглядом",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "Розділення аудіо",
+      "title": "Розділення аудіо",
+      "subtitle": "Розділити аудіо за часом, на рівні частини або за виявленням тиші",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "Розділення CSV",
+      "title": "Розділення CSV",
+      "subtitle": "Розділити CSV на менші файли за кількістю рядків",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "Розділення PDF",
+      "title": "Розділення PDF",
+      "subtitle": "Витягти сторінки або розділити на частини",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "Спрайт-аркуш",
+      "title": "Спрайт-аркуш",
+      "subtitle": "Об'єднати кілька зображень в один спрайт-аркуш",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "Стабілізація відео",
+      "title": "Стабілізація відео",
+      "subtitle": "Зменшити тремтіння камери двопрохідною стабілізацією",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "Об'єднання / Склейка",
+      "title": "Об'єднання / Склейка",
+      "subtitle": "З'єднання зображень поруч, стопкою або сіткою",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "Видалення метаданих",
+      "title": "Видалення метаданих",
+      "subtitle": "Видалення EXIF, GPS та інформації про камеру",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG у JPG",
+      "title": "SVG у JPG",
+      "subtitle": "Конвертуйте SVG у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG у PNG",
+      "title": "SVG у PNG",
+      "subtitle": "Конвертуйте SVG у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop SVG to render",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG у растр",
+      "title": "SVG у растр",
+      "subtitle": "Конвертація SVG у PNG, JPEG, WebP, AVIF, TIFF, GIF або HEIF з налаштовуваним масштабом та DPI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "Накладання тексту",
+      "title": "Накладання тексту",
+      "subtitle": "Додавання стилізованого тексту на зображення",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF у JPG",
+      "title": "TIFF у JPG",
+      "subtitle": "Конвертуйте TIFF у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF у PDF",
+      "title": "TIFF у PDF",
+      "subtitle": "Конвертуйте TIFF у PDF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF у PNG",
+      "title": "TIFF у PNG",
+      "subtitle": "Конвертуйте TIFF у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF у SVG",
+      "title": "TIFF у SVG",
+      "subtitle": "Конвертуйте TIFF у SVG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "Конвертація в EPUB",
+      "title": "Конвертація в EPUB",
+      "subtitle": "Конвертувати файли Word, Markdown, HTML або простий текст в EPUB",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "Транскрипцiя аудiо",
+      "title": "Транскрипцiя аудiо",
+      "subtitle": "Перетворення мовлення на текст за допомогою ШI",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "Виправлення прозорості PNG",
+      "title": "Виправлення прозорості PNG",
+      "subtitle": "Виправлення хибної прозорості PNG в один клік",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "Обрізка аудіо",
+      "title": "Обрізка аудіо",
+      "subtitle": "Вирізати фрагмент з аудіофайлу",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "Обрізка відео",
+      "title": "Обрізка відео",
+      "subtitle": "Вирізати фрагмент із відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "Text to PDF",
+      "title": "Text to PDF",
+      "subtitle": "Online TXT to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "Розблокування PDF",
+      "title": "Розблокування PDF",
+      "subtitle": "Зняти захист паролем із PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "Збільшення зображення",
+      "title": "Збільшення зображення",
+      "subtitle": "AI-збільшення з надроздільністю",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "Зображення у SVG",
+      "title": "Зображення у SVG",
+      "subtitle": "Конвертація зображень у масштабовану векторну графіку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "Колір відео",
+      "title": "Колір відео",
+      "subtitle": "Налаштувати яскравість, контраст, насиченість та гамму",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "Нормалізація звуку",
+      "title": "Нормалізація звуку",
+      "subtitle": "Нормалізувати гучність аудіо відео до ефірного стандарту",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "Очищення метаданих відео",
+      "title": "Очищення метаданих відео",
+      "subtitle": "Видалити метадані з відео та показати знайдене",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "Швидкість відео",
+      "title": "Швидкість відео",
+      "subtitle": "Прискорити або сповільнити відтворення відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "Відео у кадри",
+      "title": "Відео у кадри",
+      "subtitle": "Витягти кадри з відео як ZIP-архів зображень",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "Відео у GIF",
+      "title": "Відео у GIF",
+      "subtitle": "Перетворити відеокліп на анімований GIF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop video to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "Відео у WebP",
+      "title": "Відео у WebP",
+      "subtitle": "Конвертувати відеокліп в анімоване зображення WebP",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "Віньєтка",
+      "title": "Віньєтка",
+      "subtitle": "Додати ефект віньєтки з регульованою інтенсивністю та кольором",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "Регулювання гучності",
+      "title": "Регулювання гучності",
+      "subtitle": "Збільшити або зменшити гучність аудіо на фіксоване значення",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "Графічний водяний знак",
+      "title": "Графічний водяний знак",
+      "subtitle": "Накладання логотипу як водяного знаку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "Водяний знак PDF",
+      "title": "Водяний знак PDF",
+      "subtitle": "Додати текстовий водяний знак на кожну сторінку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "Текстовий водяний знак",
+      "title": "Текстовий водяний знак",
+      "subtitle": "Додавання текстового водяного знаку",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "Водяний знак на відео",
+      "title": "Водяний знак на відео",
+      "subtitle": "Накласти текстовий водяний знак на кадри відео",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV у MP3",
+      "title": "WAV у MP3",
+      "subtitle": "Конвертуйте WAV у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "Зображення хвильової форми",
+      "title": "Зображення хвильової форми",
+      "subtitle": "Створити візуалізацію хвильової форми як зображення PNG",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM у MOV",
+      "title": "WEBM у MOV",
+      "subtitle": "Конвертуйте WEBM у MOV онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM у MP3",
+      "title": "WEBM у MP3",
+      "subtitle": "Конвертуйте WEBM у MP3 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM у MP4",
+      "title": "WEBM у MP4",
+      "subtitle": "Конвертуйте WEBM у MP4 онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP у AVIF",
+      "title": "WebP у AVIF",
+      "subtitle": "Конвертуйте WebP у AVIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP у GIF",
+      "title": "WebP у GIF",
+      "subtitle": "Конвертуйте WebP у GIF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP у JPG",
+      "title": "WebP у JPG",
+      "subtitle": "Конвертуйте WebP у JPG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP у PDF",
+      "title": "WebP у PDF",
+      "subtitle": "Конвертуйте WebP у PDF онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP у PNG",
+      "title": "WebP у PNG",
+      "subtitle": "Конвертуйте WebP у PNG онлайн. Швидко, безкоштовно та приватно.",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word у PDF",
+      "title": "Word у PDF",
+      "subtitle": "Конвертувати документи Word у PDF",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML у CSV",
+      "title": "XML у CSV",
+      "subtitle": "Витягти повторювані елементи з XML у таблицю CSV",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "Конвертувати між YAML та JSON в обох напрямках",
+      "badge": "Без встановлення · 0 завантажень на сервер",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "Веб-рушій · без встановлення",
+      "differentiatorsHeadline": "Чому SnapCut спрощує роботу в браузері"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}

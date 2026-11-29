@@ -1,0 +1,165 @@
+---
+// biome-ignore-all lint/correctness/noUnusedVariables: Astro template consumes frontmatter values.
+import "@/styles/globals.css";
+import { TOOLS } from "@snapotter/shared";
+import LaunchBanner from "@/components/LaunchBanner.astro";
+import MachineTranslationBanner from "@/components/MachineTranslationBanner.astro";
+import { LANDING_LOCALES, t } from "@/i18n";
+import { altLinks, dirFor, ogLocale } from "@/lib/i18n-page";
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  ogImage?: string;
+  ogType?: string;
+  noindex?: boolean;
+  locale?: string;
+  path?: string; // un-prefixed page path for hreflang, e.g. "/faq" or "/"
+}
+
+const toolCount = TOOLS.length;
+const defaultTitle = `SnapOtter | Self-Hosted File-Processing Infrastructure`;
+const defaultDescription = `Open-source, self-hosted file-processing infrastructure. Convert, compress, OCR, transcribe, and run local AI across image, video, audio, PDF, and documents, via UI, REST API, and pipelines. ${toolCount > 200 ? "200+" : toolCount} tools in one stack. Your files never leave your network.`;
+
+const {
+  title = defaultTitle,
+  description = defaultDescription,
+  canonical = "https://snapotter.com",
+  ogImage = "/og-image.png",
+  ogType = "website",
+  noindex = false,
+  locale = "en",
+  path = "/",
+} = Astro.props;
+
+const alternates = altLinks(path);
+const htmlDir = dirFor(locale);
+---
+
+<!doctype html>
+<html lang={locale} dir={htmlDir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Locale recall: send a returning visitor to the language they explicitly picked
+         (stored on switch in LanguageSwitcher). Render-blocking so there is no flash.
+         Crawler-safe: bots have no localStorage. Only acts on the default English pages,
+         and never on the English-only tool-detail pages (which have no localized version),
+         so it can never redirect to a URL that does not exist. -->
+    <script
+      is:inline
+      define:vars={{
+        recallCurrent: locale,
+        recallPath: path,
+        recallLocales: LANDING_LOCALES.filter((c) => c !== "en"),
+      }}
+    >
+      (function () {
+        try {
+          if (recallCurrent !== "en") return;
+          var stored = localStorage.getItem("snapotter:locale");
+          if (!stored || recallLocales.indexOf(stored) === -1) return;
+          var segs = recallPath.split("/").filter(Boolean);
+          if (segs[0] === "tools" && segs.length === 3) return;
+          var target = "/" + stored + (recallPath === "/" ? "/" : recallPath);
+          if (target.charAt(target.length - 1) !== "/") target += "/";
+          location.replace(target + location.search + location.hash);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- TEMP: 2.0 launch banner dismissal. Render-blocking so a returning visitor
+         who closed the banner never sees it flash. Remove with the banner. -->
+    <script is:inline>
+      try {
+        if (localStorage.getItem("snapotter-v2-banner") === "dismissed") {
+          document.documentElement.setAttribute("data-lb-dismissed", "");
+        }
+      } catch (e) {}
+    </script>
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+
+    <!-- Reciprocal hreflang alternates + x-default (i18n) -->
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Color scheme -->
+    <meta name="color-scheme" content="light only" />
+    <meta name="darkreader-lock" content="true" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="SnapOtter" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content={ogLocale(locale)} />
+    {alternates
+      .filter((a) => a.hreflang !== "x-default" && a.hreflang !== locale)
+      .map((a) => <meta property="og:locale:alternate" content={ogLocale(a.hreflang)} />)}
+    <meta property="og:image" content={`https://snapotter.com${ogImage}`} />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta property="og:image:alt" content="SnapOtter - self-hosted file processing for image, video, audio, PDF, and files" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@SnapOtterHQ" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`https://snapotter.com${ogImage}`} />
+
+    <!-- LLM discovery -->
+    <link rel="llms-txt" href="/llms.txt" />
+
+    <!-- Fonts: self-hosted in /fonts/ (loaded via @font-face in globals.css).
+         Preload the display face used by the LCP heading to cut first paint. -->
+    <link
+      rel="preload"
+      href="/fonts/bricolage-grotesque-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <!-- Structured data slot -->
+    <slot name="head" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">{t(locale, "common.skipToContent")}</a>
+    <MachineTranslationBanner locale={locale} />
+    <LaunchBanner />
+    <slot />
+
+    <!-- Scroll-triggered reveal observer -->
+    <script is:inline>
+      (function () {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: "-40px", threshold: 0.01 }
+        );
+        document.querySelectorAll(".reveal").forEach(function (el) {
+          observer.observe(el);
+        });
+      })();
+    </script>
+  </body>
+</html>

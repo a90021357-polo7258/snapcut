@@ -1,0 +1,4369 @@
+{
+  "locale": "tr",
+  "version": "1.0.0",
+  "generatedAt": "2026-11-15T16:11:48.411277+00:00",
+  "toolCount": 254,
+  "header": {
+    "studioSuites": "Stüdyo Paketleri",
+    "onDeviceSecurity": "HTTPS Güvenliği",
+    "about": "SNAP CUT Hakkında",
+    "pricing": "Fiyatlandırma",
+    "getPro": "PRO'ya Başla",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "cookies": "Çerez Politikası"
+  },
+  "sidebar": {
+    "categories": "Araç Kategorileri",
+    "toolsCount": "{count} Araç",
+    "catAll": "Tüm Araçlar",
+    "catAllSub": "All Hub",
+    "catImage": "Görsel",
+    "catImageSub": "AI Image",
+    "catPdf": "PDF Belgesi",
+    "catPdfSub": "Secure PDF",
+    "catVideo": "Video",
+    "catVideoSub": "Ultra Video",
+    "catAudio": "Ses",
+    "catAudioSub": "High Audio",
+    "catFiles": "Dosyalar/Arşiv",
+    "catFilesSub": "File System",
+    "studioSuites": "Stüdyo Paketleri",
+    "pipeline": "İş Akışı Otomasyonu",
+    "pipelineSub": "9-Step Chaining",
+    "editor": "Tuval Fotoğraf Düzenleyici",
+    "editorSub": "Layer & Filter Editor",
+    "vault": "Çevrimdışı Dosya Kasası",
+    "vaultSub": "Local Vault",
+    "community": "Üretici Meydanı",
+    "communitySub": "C2C Pipeline",
+    "favorites": "Favorilerim",
+    "pinnedCount": "{count} araç saklanıyor",
+    "folderVault": "Özel Klasör Kasası",
+    "privacyTitle": "HTTPS Şifreli · Otomatik Silme (~1 sa)",
+    "privacyDesc": "Files are processed on our server and automatically deleted after about 1 hour."
+  },
+  "meta": {
+    "title": "SNAP CUT — 254+ Online Media Converter & AI Background Remover",
+    "description": "Use 254+ online media tools including AI background removal, PDF unlock, photo editor, and upscaling directly in your browser.",
+    "ogTitle": "SNAP CUT — 254+ Online Media Studio",
+    "ogDescription": "Online media processing over HTTPS. Files auto-deleted after ~1 hour."
+  },
+  "navDropdown": {
+    "openMenu": "Open menu",
+    "studioBadge": "STUDIO SUITES · WORKSPACE",
+    "creatorPowerBadge": "Creator Power Tools",
+    "aboutBadge": "Service & Trust",
+    "automateTitle": "Pipeline Automation",
+    "automateSub": "4-Step Batch Media Chaining",
+    "automateDesc": "4-Step batch media chaining & automation",
+    "editorTitle": "Canvas Photo Editor",
+    "editorSub": "Layer-Based Graphic Studio",
+    "editorDesc": "Pro layer editing, filters & mask studio",
+    "vaultTitle": "Browser File Vault",
+    "vaultSub": "Browser IndexedDB Vault",
+    "vaultDesc": "Files stored locally in your browser's IndexedDB",
+    "communityTitle": "Creator Plaza",
+    "communitySub": "1-Click Pipeline Fork & Share",
+    "communityDesc": "Clone real-world media pipelines & tips",
+    "pipelinesTitle": "Pipeline Manager",
+    "pipelinesDesc": "Unlock articles, live metrics & 1-click builder sync",
+    "sidebarHint": "Explore all 254 single tools in the left sidebar",
+    "secCardTitle": "HTTPS Aktarımı · Otomatik Silme (~1 sa)",
+    "secCardDesc": "Dosyalar HTTPS üzerinden işlenir ve yaklaşık 1 saat sonra otomatik olarak silinir.",
+    "secArchTitle": "Web İşleme Mimarisi",
+    "secArchDesc": "HTTPS ile işlenir · yaklaşık 1 saat sonra otomatik silinir",
+    "secWasmTitle": "Optimize Edilmiş Web İşleme",
+    "secWasmDesc": "Kurulum gerektirmeden tarayıcıda hızlı işleme ve önizleme",
+    "secExifTitle": "EXIF & Metadata Shredder",
+    "secExifDesc": "Strip GPS location, device serials, and timestamps",
+    "secEntTitle": "Enterprise Security Audit",
+    "secEntDesc": "Talep üzerine şirket içi (on-premise) seçenekler",
+    "aboutTitle": "About SNAP CUT",
+    "aboutSub": "Web Media Suite Vision & Values",
+    "guideTitle": "254+ Official Guide",
+    "guideSub": "Workflow Guides & 4-Step Chaining",
+    "archTitle": "How Processing Works",
+    "archSub": "HTTPS Transfer & 1h Auto-Delete",
+    "faqTitle": "FAQ",
+    "faqSub": "Limits, compatibility & file privacy",
+    "contactTitle": "Contact & Support",
+    "contactSub": "Feature requests, bug reports & partnerships",
+    "proTooltip": "PRO Kart Planları",
+    "themeLight": "Switch to Light Mode",
+    "themeDark": "Switch to Dark Mode",
+    "langTitle": "Select Language",
+    "feedback": "Feedback",
+    "help": "Help"
+  },
+  "home": {
+    "heroSubAll": "Online media utilities running directly in your browser with HTTPS transfer and ~1 hour auto-deletion.",
+    "heroSubImage": "106 online image tools for resizing, converting, compressing, and editing in your browser.",
+    "heroSubPdf": "29 PDF tools for converting, merging and editing — right in your web browser.",
+    "heroSubVideo": "57 online video processing tools powered by FFmpeg encoding pipelines.",
+    "heroSubAudio": "27 online audio editing utilities for trimming, normalizing, and format conversion.",
+    "heroSubFiles": "23 file tools for ZIP archiving, hash verification, and structured data conversion.",
+    "tabAll": "All",
+    "tabImage": "Image",
+    "tabVideo": "Video",
+    "tabAudio": "Audio",
+    "tabPdf": "PDF",
+    "tabFiles": "Files",
+    "searchPlaceholder": "Search {count} tools...",
+    "clearSearch": "Clear search",
+    "clearSearchTitle": "Clear search (Esc)",
+    "searchResultTitle": "Results for ‘{query}’",
+    "searchResultCount": "{count} tools found",
+    "recentRec": "Recommended",
+    "catRec": "{cat} Picks",
+    "viewModePreviews": "Previews",
+    "viewModeIndex": "Index",
+    "groupHeader": "Tool Groups by Category ({count} sections)",
+    "expandAll": "Expand All Categories",
+    "collapseAll": "Collapse All Categories",
+    "backToAllTools": "Back to All Tools",
+    "backToCatAll": "View All {cat}",
+    "floatBadgeDefault": "Web Engine",
+    "floatBadgeTool": "Web Tool",
+    "floatActionSearch": "Quick Search",
+    "floatActionTool": "Jump to Workspace",
+    "inlineBannerTitle": "Experience 254+ Ultra-Fast Media Tools Free Now",
+    "inlineBannerDesc": "Encrypted HTTPS processing · auto-deleted after ~1h.",
+    "inlineBannerCta": "Explore Free Tools Now",
+    "studioSubImage": "AI Background Removal, Format Conversion, Smart Resize & Color Tuning",
+    "studioSubPdf": "e-Sign, Merge/Split, Password Protection & Compression",
+    "studioSubVideo": "FFmpeg Format Conversion, Compression, GIF Maker & Frame Trim",
+    "studioSubAudio": "Audio Extraction, Loudness Normalize, Speed & Format Conversion",
+    "studioSubFiles": "Batch ZIP Archive, SHA-256 Checksum & CSV/JSON/XML Conversion",
+    "viewLabels": {
+      "about": "About Us",
+      "architecture": "Web Processing Architecture",
+      "guide": "254+ Official Guide",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact & Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "pricing": {
+    "eyebrow": "TRANSPARENT GLOBAL PRICING",
+    "headline": "Transparent & Fair Global PRO Pricing",
+    "subtitle": "Tekil işlemler günlük ücretsiz kota dahilinde kullanılabilir; toplu dosya işleme için bir geçiş paketi seçebilirsiniz.",
+    "monthly": "Monthly",
+    "yearly": "Yıllık (Yakında)",
+    "discountBadge": "Yakında",
+    "popularBadge": "MOST POPULAR",
+    "plans": {
+      "day-pass": {
+        "badge": "24h Day Pass",
+        "desc": "24 saat boyunca günlük işlem sınırı olmadan toplu işleme ve anında indirme sunan tek seferlik paket",
+        "features": [
+          "24 saat boyunca günlük işlem sayısı sınırı kaldırılır",
+          "Çoklu dosya toplu işleme ve tek tıkla ZIP indirme",
+          "Reklam beklemeden anında indirme",
+          "Üyelik gerekmez · Otomatik yenileme yoktur",
+          "Tek seferlik ₩990 ödeme (KDV dahil)"
+        ]
+      },
+      "starter": {
+        "badge": "Starter Pick",
+        "desc": "Sık tekrarlanan işler için 30 günlük toplu işleme paketi",
+        "features": [
+          "Günlük işlem sayısı sınırı kaldırılır",
+          "Çoklu dosya toplu işleme ve ZIP indirme",
+          "Reklam beklemeden anında indirme",
+          "Görsel, PDF, video ve ses araçlarına erişim"
+        ]
+      },
+      "business": {
+        "badge": "TEAM & ENTERPRISE",
+        "desc": "Ekipler ve yoğun medya/belge iş akışları için",
+        "features": [
+          "Günlük işlem sayısı sınırı kaldırılır",
+          "Çoklu dosya toplu dönüştürme ve ZIP indirme",
+          "Reklam beklemeden anında indirme",
+          "Görsel, PDF, video ve ses iş akışı araçlarına erişim"
+        ]
+      },
+      "enterprise": {
+        "badge": "Enterprise",
+        "desc": "Ekipler için özel iş akışı ve kullanım danışmanlığı",
+        "features": [
+          "Çoklu dosya toplu işleme ve iş akışı araçları",
+          "Ekip iş akışı ve ön ayar yapılandırma danışmanlığı",
+          "Kullanım kapsamı ve koşullarının özel olarak belirlenmesi",
+          "İletişim sayfası (/contact) üzerinden başvuru"
+        ]
+      }
+    },
+    "securityFooter": "Toss Payments Güvenli Ödeme"
+  },
+  "modals": {
+    "pro": {
+      "closeAria": "Close",
+      "securityBadge": "Privacy-First Hybrid Security",
+      "headlinePrefix": "Tekrarlayan medya ve belge işlerinizi",
+      "headlineHighlight": "PRO Paket",
+      "headlineSuffix": "ile hızlandırın",
+      "subtext": "Paket süresi boyunca günlük işlem sınırı kalkar; çoklu dosya toplu işleme ve reklam beklemeden anında indirme özelliklerini kullanabilirsiniz.",
+      "benefits": [
+        {
+          "title": "Çoklu Dosya Toplu İşleme ve ZIP",
+          "desc": "Birden fazla dosyayı aynı anda dönüştürüp ZIP olarak indirin"
+        },
+        {
+          "title": "Beklemeden Anında İndirme",
+          "desc": "İşlem tamamlandığında reklam beklemeden dosyayı kaydedin"
+        },
+        {
+          "title": "Günlük İşlem Sınırı Kalkar",
+          "desc": "Paket aktifken günlük kota sınırı olmadan çalışın"
+        },
+        {
+          "title": "Görsel, PDF, Ses ve Video Araçları",
+          "desc": "Format dönüştürme ve çok adımlı iş akışı desteği"
+        }
+      ],
+      "planBadge": "Recommended",
+      "planName": "PRO 30 Günlük Kart",
+      "monthly": "Monthly",
+      "yearly": "Yıllık (Yakında)",
+      "save35": "Yakında",
+      "perMonth": "/30 gün",
+      "yearlyNote": "Yıllık plan yakında · Şu anda yalnızca 30 günlük kart satın alınabilir",
+      "monthlyNote": "30 günlük kart · Otomatik yenileme yok · KDV dahil",
+      "ctaStart": "Get Started Now",
+      "coffeeSupport": "1 Günlük Kart ₩990",
+      "stripeOneClick": "Toss ile Öde",
+      "adPreview": "Preview 3s Ad Modal",
+      "refundNote": "Kullanılmadıysa 7 gün içinde tam iade. Kartla tek bir işlem yapılsa dahi iade edilmez."
+    },
+    "checkout": {
+      "closeAria": "Close",
+      "passBadge": "SNAP CUT Üyeliksiz Kart",
+      "localBadge": "Web Workspace",
+      "title": "Express Checkout & Instant Pass",
+      "subtitle": "Paket süresince günlük işlem sınırını kaldırır ve reklam beklemeden anında indirme sağlar.",
+      "emailLabel": "Makbuz için e-posta",
+      "emailOptional": "(Optional)",
+      "emailPlaceholder": "your-email@example.com (İsteğe bağlı · makbuz)",
+      "payDomestic": "Local Pay / Card",
+      "payGlobal": "Uluslararası ödeme (Yakında)",
+      "btnApproved": "Payment Approved! Activating Pass...",
+      "btnProcessing": "Processing & Signing...",
+      "btnStart": "Start Express Checkout",
+      "btnTestMock": "[Dev] Toss Test Ödemesini Aç"
+    },
+    "quota": {
+      "badgeTitle": "Daily Quota Status",
+      "remainingTitle": "Daily Remaining Quota",
+      "unlimited": "Expanded Quota (PRO)",
+      "remainingUnit": "{remaining} left / {limit}",
+      "rechargeNote": "Her gün KST gece yarısı yenilenir: misafir 10, üye 25 işlem.",
+      "simUse": "Use 1 (-1)",
+      "simReset": "Reset 10",
+      "simExhaust": "Test Limit Modal",
+      "modalHeadline": "Daily Free Processing Limit Reached",
+      "modalDesc1": "A fair daily quota helps keep web processing fast and reliable for everyone.",
+      "modalDesc2": "Expand your limit immediately with either option below.",
+      "freeLabel": "Free",
+      "freeTitle": "Free Account",
+      "freeCta": "Sign Up in 3s",
+      "passPrice": "₩990 / 24s",
+      "passTitle": "PRO 24h Pass",
+      "passCta": "₩990 1 Günlük Kart",
+      "midnightNote": "Her gün KST gece yarısı yenilenir: misafir 10, üye 25 işlem.",
+      "close": "Close"
+    }
+  },
+  "footer": {
+    "lobbyHub": "Tool Lobby Hub (254+ Tools)",
+    "automate": "Pipeline Builder (PRO)",
+    "editor": "Canvas Photo Editor (BETA)",
+    "vault": "Browser File Vault (VAULT)",
+    "community": "Creator Plaza",
+    "supportTitle": "Support",
+    "guide": "254+ Official Guide",
+    "arch": "Web Processing Architecture",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact & Bug Report",
+    "github": "Developer Source (GitHub)",
+    "legalTitle": "Legal & Trust",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "securityTitle": "Security & Engine Philosophy",
+    "securityDesc": "Your sensitive documents are never stored on servers and are processed safely in your browser.",
+    "disclaimer": "Independent service not affiliated with iLovePDF, Smallpdf, or CloudConvert. Open-source engine code is transparently available on GitHub."
+  },
+  "adSlot": {
+    "leaderboardDesc": "Official Google AdSense horizontal unit. Targeted display ads appear automatically upon approval.",
+    "reservedBadge": "OFFICIAL AD SLOT RESERVED",
+    "displayTitle": "Google AdSense Display Area",
+    "displayDesc": "Relevant display banners appear automatically here once site review is approved."
+  },
+  "zeroLogBanner": {
+    "title": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "subtitle": "· Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+    "checks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "No permanent storage of user files"
+    ]
+  },
+  "workspace": {
+    "tabFile": "1. My Device",
+    "tabPaste": "2. Clipboard",
+    "tabUrl": "3. Web URL",
+    "tabLibrary": "4. My Vault",
+    "dropHelper": "Drag and drop your files here or click the button below",
+    "uploadBtn": "Upload from Computer",
+    "pasteTitle": "Instant Clipboard Image Paste",
+    "pasteDescPrefix": "After capturing your screen, press",
+    "pasteDescSuffix": "to load immediately",
+    "pasteBtn": "Read Image from Clipboard",
+    "pasteHint": "Press Ctrl + V now to process instantly without saving a file",
+    "urlTitle": "Import from Web Image URL",
+    "urlDesc": "Paste an image link from the web to load directly without downloading",
+    "urlLoading": "Importing...",
+    "urlImportBtn": "Import",
+    "urlHint": "Supports publicly accessible image URLs (JPG, PNG, WebP)",
+    "libraryTitle": "Load Files from My Vault",
+    "libraryDesc": "Instantly reuse previously processed and saved outputs",
+    "libraryBtn": "Open Browser File Vault",
+    "libraryHint": "Stored in Browser IndexedDB Storage",
+    "navPrevPrefix": "Previous tool",
+    "scrollToWorkspace": "Go to Workspace",
+    "navNextPrefix": "Next tool",
+    "navShortcutPrefix": "Shortcut",
+    "navAllCount": "All {count}",
+    "navSectionCount": "{label} {count}",
+    "navSections": {
+      "all": "All Tools",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF Docs",
+      "files": "Files/Archive"
+    }
+  },
+  "eeat": {
+    "todayTitle": "TODAY (Legacy Workflow)",
+    "withSnapCutTitle": "WITH SNAP CUT",
+    "defaultBadge": "High-Quality Web Engine",
+    "defaultStat": "Quality Preserved",
+    "defaultCards": [
+      {
+        "tabLabel": "01. Precision Engine",
+        "title": "{toolName} Processing Engine",
+        "desc": "High-resolution processing designed to preserve formatting and clarity.",
+        "stat": "High Quality",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Resolution loss and broken layouts frequently force manual rework.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Preserves every pixel and byte of your original data with precision.",
+        "featureBadge": "High-Quality Output"
+      },
+      {
+        "tabLabel": "02. Streamlined Flow",
+        "title": "Simple Web Workflow",
+        "desc": "Upload, convert, and download directly in your browser.",
+        "stat": "Web Ready",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Installing heavy desktop software slows down quick conversions.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Run conversions directly from the web without installing software.",
+        "featureBadge": "Browser Access"
+      },
+      {
+        "tabLabel": "03. Auto-Delete",
+        "title": "HTTPS Transfer & Auto-Delete",
+        "desc": "Uploaded and output files are stored for approximately 1 hour and then automatically deleted sequentially.",
+        "stat": "~1h TTL",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Unclear file retention policies make it hard to know when files are removed.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Files are transferred over HTTPS and automatically deleted sequentially after approximately 1 hour.",
+        "featureBadge": "Auto-Delete (~1h)"
+      },
+      {
+        "tabLabel": "04. No Install",
+        "title": "All-in-One Without Software Install",
+        "desc": "Run instantly on any operating system or modern browser.",
+        "stat": "No-Install",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Requires heavy desktop software installation or expensive licenses.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Works free on Mac, Windows, and mobile the moment you open the link.",
+        "featureBadge": "Cross-Platform Ready"
+      },
+      {
+        "tabLabel": "05. Standards",
+        "title": "Wide Industry-Standard Compatibility",
+        "desc": "Full compliance with global standard file formats.",
+        "stat": "Compliant",
+        "todayTitle": "TODAY (Legacy Workflow)",
+        "todayDesc": "Files fail to open or throw errors in certain viewers and platforms.",
+        "withSnapCutTitle": "WITH SNAP CUT",
+        "withSnapCutDesc": "Strictly adheres to ISO and open standards for universal compatibility.",
+        "featureBadge": "Universal Compatibility"
+      }
+    ]
+  },
+  "faq": {
+    "headerDesc": "Common questions about commercial use, security policies, and technical capabilities.",
+    "freeToolDesc": "{toolName} online media tool. HTTPS encrypted transfer and automatic deletion after approximately 1 hour.",
+    "securityTitle": "HTTPS Encrypted · Auto-Delete (~1h)",
+    "securityDesc": "Most tools process files on SNAP CUT servers over HTTPS. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially.",
+    "securityChecks": [
+      "Encrypted transfer over HTTPS",
+      "Auto-deleted sequentially after ~1 hour",
+      "Browser-only tools: Perspective Crop, QR Generator, Sign PDF"
+    ],
+    "hubBackLink": "Explore All 254+ Media Tools",
+    "fallbackFaqs": [
+      {
+        "question": "Are my files uploaded to a server when using {toolName}?",
+        "answer": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "question": "Is {toolName} free without watermarks?",
+        "answer": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "question": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "answer": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "question": "Is image, video, or audio quality preserved during processing?",
+        "answer": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "question": "Are there usage or batch processing limits?",
+        "answer": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "question": "Do I need an internet connection to use {toolName}?",
+        "answer": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "question": "How long are my uploaded and output files kept?",
+        "answer": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "question": "Which tools process files entirely inside my browser?",
+        "answer": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  },
+  "automate": {
+    "headerEmpty": "Select tools to compose your pipeline",
+    "headerSteps": "Drag to reorder steps and configure node settings",
+    "aiAssembleBtn": "AI Spec Builder",
+    "aiAssembleTitle": "AI Real-Time Spec Search & Auto Pipeline Builder",
+    "catalogBtn": "Official Specs (66)",
+    "catalogTitle": "Open 66 Official Platform Spec Catalog",
+    "articleBtn": "Article & Backlink",
+    "articleTitle": "Generate blog article and backlink for this pipeline",
+    "previewHeading": "Preview",
+    "previewSubEmpty": "Drop media files for real-time result comparison",
+    "previewSubDone": "Completed",
+    "importLibrary": "Import from Library",
+    "clearAll": "Clear All",
+    "clearAllTitle": "Remove all steps from the pipeline",
+    "emptyTitle": "Your pipeline is empty",
+    "emptySub": "Click a tool from the left palette or pick one of the Weekly Best TOP 3 packs below to get started.",
+    "weeklyTop3": "Weekly Best TOP 3",
+    "top3Packs": [
+      {
+        "rank": "#1",
+        "title": "#1 · Web Speed Optimization Pack",
+        "desc": "FHD Resize + Ultra-light WebP Convert"
+      },
+      {
+        "rank": "#2",
+        "title": "#2 · Social 1:1 Square Pack",
+        "desc": "1080px Square Resize + High-Quality Compress"
+      },
+      {
+        "rank": "#3",
+        "title": "#3 · Privacy Shield Pack",
+        "desc": "Strip EXIF Metadata + Image Compress"
+      }
+    ],
+    "morePipelines": "More Pipelines",
+    "browsePlaza": "Browse Plaza",
+    "royaltyTitle": "5-Step Backlink Royalty Monetization Flow",
+    "royaltyFooter": "Save your chain & publish to the Plaza for +100 P instantly! Earn Share your verified preset link with other users.",
+    "royaltyDetailLink": "Details ➔",
+    "royaltySteps": [
+      {
+        "title": "Save Chain",
+        "sub": "Save Locally"
+      },
+      {
+        "title": "Send to Hub",
+        "sub": "Transfer Chain"
+      },
+      {
+        "title": "Publish",
+        "sub": "Earn +100 P"
+      },
+      {
+        "title": "Unlock Guide",
+        "sub": "6 AdSense Formats"
+      },
+      {
+        "title": "Lifetime Royalty",
+        "sub": "Share Link"
+      }
+    ],
+    "actionDropFirst": "Drop a media file on the right panel first",
+    "actionAddStepFirst": "Add a tool or template from the left palette first",
+    "actionShare": "Share",
+    "actionShareTitle": "Copy pipeline share link",
+    "actionSave": "Save",
+    "actionSaveTitle": "Save to my personal pipelines",
+    "actionSaving": "Saving...",
+    "actionCancel": "Cancel",
+    "actionChainName": "Pipeline name",
+    "actionChainDesc": "Short description (optional)",
+    "flyoutPipelines": "Pipelines",
+    "flyoutOfficial": "Official Specs",
+    "flyoutSaved": "Saved",
+    "flyoutOfficialCats": "Official Spec Categories",
+    "flyoutAllSpecs": "All Official Specs",
+    "flyoutCountUnit": "",
+    "flyoutScrollHint": "Scroll vertically to browse",
+    "flyoutMoreTitle": "Explore More Pipelines",
+    "flyoutMoreDesc": "Browse real-world workflows in Creator Plaza",
+    "flyoutGoPlaza": "Go to Plaza",
+    "flyoutSavedList": "Saved Pipelines",
+    "flyoutSavedCount": "{count} saved",
+    "flyoutSavedEmpty": "No saved custom pipelines yet.",
+    "flyoutStepsCount": "{count} steps",
+    "flyoutSendToManager": "Send to Pipeline Manager",
+    "flyoutSent": "Sent",
+    "flyoutDelete": "Delete"
+  },
+  "community": {
+    "pageTitle": "Creator Plaza | SNAP CUT",
+    "sidebarHeader": "Tool Categories",
+    "categories": {
+      "all": "All Pipelines",
+      "ecommerce": "E-Commerce",
+      "video": "Shorts & Video",
+      "document": "PDF & Docs",
+      "design": "Design & Photo",
+      "batch": "Batch Infra"
+    },
+    "curated": {
+      "top3": "Weekly Best Top 3",
+      "official": "Official Certified Specs",
+      "bookmarked": "Saved Recipes",
+      "bookmarkedCount": "{count} saved"
+    },
+    "walletTitle": "Creator Wallet",
+    "walletBalance": "{points} P Balance",
+    "walletAdFree": "VIP Ad-Free",
+    "walletShop": "Rewards Shop",
+    "managePipelines": "Manage Pipelines",
+    "countUnit": "{count}",
+    "feedTitles": {
+      "top3": "Weekly Hall of Fame Top 3",
+      "official": "Official Certified Pipelines",
+      "bookmarked": "Saved Workflow Recipes",
+      "default": "Production Pipelines",
+      "categorySuffix": "Workflows"
+    },
+    "feedSubtitle": "Fork any workflow into your workspace with one click",
+    "searchPlaceholder": "Search workflows, keywords, creators...",
+    "sortPopular": "Popular",
+    "sortRuns": "Most Run",
+    "sortLatest": "Latest",
+    "emptyBookmarked": "No saved recipes yet",
+    "emptyDefault": "No matching pipelines found",
+    "emptyBookmarkedDesc": "Click the pin (📌) icon on any pipeline to bookmark it here.",
+    "emptyDefaultDesc": "Try another category or change your search keywords.",
+    "browseAll": "Browse All Pipelines",
+    "submitNewBtn": "Publish New Workflow (+100P)",
+    "officialBadge": "Official",
+    "inspecting": "Inspecting",
+    "viewInspector": "Inspect",
+    "prevPage": "Prev",
+    "nextPage": "Next",
+    "authorLabel": "Creator",
+    "channelDefault": "Creator Channel",
+    "nodeStepsTitle": "Pipeline Steps ({count} stages)",
+    "estTime": "Est. runtime: ~{sec}s",
+    "shareX": "Share on X",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "forkAndRun": "Fork & Run in Workspace",
+    "viewOriginal": "View Original",
+    "viewTranslated": "View Translated",
+    "autoTranslatedTag": "Translated",
+    "inspectorTitle": "Workflow Inspector",
+    "inspectorSub": "Chain Structure & Metadata",
+    "inspectorEmpty": "Select a workflow from the feed to inspect its pipeline steps.",
+    "articleBtn": "Article & Backlinks",
+    "pipelineChainTitle": "Pipeline Chain Structure",
+    "creatorTipTitle": "Creator Practical Tips",
+    "forkAndRunBtn": "1-Click Fork & Run Pipeline",
+    "forkHint": "Steps load losslessly into your /automate workspace.",
+    "seedPresets": {
+      "preset-ecom-rocket-01": {
+        "title": "[E-Commerce 3-Sec White Background Combo]",
+        "description": "Generates compliant 1000x1000px pure white product thumbnails in 3 seconds with no permanent server storage.",
+        "tags": [
+          "E-Commerce",
+          "Cutout",
+          "White BG"
+        ],
+        "authorName": "RocketSellerPro"
+      },
+      "preset-ecom-smartstore-01": {
+        "title": "[Storefront Square Cutout Pack]",
+        "description": "Smart subject-centered crop with 1000x1000px WebP compression optimized for online store listings.",
+        "tags": [
+          "Storefront",
+          "Thumbnail",
+          "WebP"
+        ],
+        "authorName": "SmartStoreLab"
+      },
+      "preset-video-shorts-01": {
+        "title": "[Shorts & Reels 9:16 Safe-Zone Pack]",
+        "description": "9:16 (1080x1920) vertical trim & high-efficiency compression tailored for YouTube Shorts, TikTok, and Reels.",
+        "tags": [
+          "Shorts",
+          "9:16",
+          "Compress"
+        ],
+        "authorName": "ShortsMaster"
+      },
+      "preset-video-yt-thumb-01": {
+        "title": "[YouTube 4K Thumbnail Sharpener Pack]",
+        "description": "Enhances facial details, upscales to 4K, and outputs crisp web-ready JPEG thumbnails.",
+        "tags": [
+          "YouTube",
+          "Thumbnail",
+          "4K"
+        ],
+        "authorName": "MillionSubPD"
+      },
+      "preset-doc-security-01": {
+        "title": "[Official Submission 300DPI & EXIF Strip]",
+        "description": "Permanently strips GPS and device EXIF metadata before preparing 300DPI documents for submission.",
+        "tags": [
+          "Security",
+          "Strip EXIF",
+          "Docs"
+        ],
+        "authorName": "GovBizLab"
+      },
+      "preset-doc-receipt-01": {
+        "title": "[Invoice & Receipt Sub-1MB Batch Compress]",
+        "description": "Cleans scanned receipts and invoices into lightweight sub-1MB WebP/PDF files.",
+        "tags": [
+          "Receipt",
+          "Compress",
+          "Office"
+        ],
+        "authorName": "OpsPro"
+      },
+      "preset-design-lookbook-01": {
+        "title": "[Social Lookbook 4:5 4K Upscale]",
+        "description": "Crops fashion & portfolio shots to 4:5 (1080x1350) and upscales to 4K detail.",
+        "tags": [
+          "Lookbook",
+          "4:5",
+          "4K"
+        ],
+        "authorName": "StudioPhoto"
+      },
+      "preset-design-cardnews-01": {
+        "title": "[Carousel White-Border Square Pack]",
+        "description": "1:1 square crop with clean 40px white padding border ready for social carousel posts.",
+        "tags": [
+          "Carousel",
+          "1:1",
+          "Border"
+        ],
+        "authorName": "MinimalDesigner"
+      },
+      "preset-batch-heic-01": {
+        "title": "[iPhone HEIC Batch JPG & EXIF Strip]",
+        "description": "Batch converts iPhone HEIC photos to universal JPG while stripping private EXIF metadata.",
+        "tags": [
+          "HEIC",
+          "JPG",
+          "Batch"
+        ],
+        "authorName": "MacWorkflow"
+      },
+      "preset-batch-webp-01": {
+        "title": "[Web Performance Ultra-Light WebP Batch]",
+        "description": "Batch converts PNG/JPG assets into fast-loading WebP files with minimal visual loss.",
+        "tags": [
+          "WebP",
+          "Speed",
+          "Batch"
+        ],
+        "authorName": "SpeedCraft"
+      },
+      "preset-naversmartstore-01": {
+        "title": "[KR / Naver Smart Store] 1-Click Official Spec Combo",
+        "description": "Optimizes product thumbnails to Naver Smart Store specs (1000x1000px, 1:1, under 20MB) with AI background removal and #FFFFFF pure-white canvas alignment."
+      },
+      "preset-coupang-01": {
+        "title": "[KR / Coupang Rocket Delivery] 1-Click Official Spec Combo",
+        "description": "Meets Coupang Wing / Rocket thumbnail rules (1000x1000px, pure-white cutout, 85% subject fill, under 10MB) to prevent listing rejection."
+      },
+      "preset-11st-01": {
+        "title": "[KR / 11st] 1-Click Official Spec Combo",
+        "description": "Meets 11st high-res zoom thumbnail requirements (1000x1000px+, under 10MB) with AI cutout, 1:1 white canvas, and high-quality JPEG compression."
+      },
+      "preset-musinsa-01": {
+        "title": "[KR / Musinsa] 1-Click Official Spec Combo",
+        "description": "Compliant with Musinsa fashion review standards (1000x1000px, 1:1, clean solid/white backdrop) using AI 4x upscale, cutout, and canvas centering."
+      },
+      "preset-naverblog-01": {
+        "title": "[KR / Naver Blog] 1-Click Official Spec Combo",
+        "description": "Fits Naver Blog featured thumbnail specs (1300x885px, 3:2 ratio, under 20MB) with 3:2 safe-zone framing and optimal compression."
+      },
+      "preset-kakaotalkchannel-01": {
+        "title": "[KR / KakaoTalk Channel] 1-Click Official Spec Combo",
+        "description": "Formats wide message cards (800x600px, 4:3 ratio, under 10MB) for clear readability without chat UI overlay clipping."
+      },
+      "preset-daangn-01": {
+        "title": "[KR / Karrot (Daangn)] 1-Click Official Spec Combo",
+        "description": "Prepares Karrot feed & ad thumbnails (1000x1000px, 1:1 square) with AI 4x enhancement, square crop, and canvas alignment."
+      },
+      "preset-hometax-01": {
+        "title": "[KR / Hometax Tax Portal] 1-Click Official Spec Combo",
+        "description": "Meets Hometax tax document upload limits (5-10MB, 300 DPI recommended) with AI scan cleanup, stamp cutout, and compliant JPEG output."
+      },
+      "preset-scourt-01": {
+        "title": "[KR / Supreme Court e-Filing] 1-Click Official Spec Combo",
+        "description": "Prepares electronic litigation exhibits & seal cutouts (under 20MB, 300 DPI) without obscuring underlying document text."
+      },
+      "preset-gov24-01": {
+        "title": "[KR / Gov24 e-Civil Portal] 1-Click Official Spec Combo",
+        "description": "Compliant with Gov24 civil document specs (under 15MB, 300 DPI) with AI 4x clarity enhancement and clean JPEG rendering."
+      },
+      "preset-amazonus-01": {
+        "title": "[US / Amazon US] 1-Click Official Spec Combo",
+        "description": "Meets Amazon US main image rules (2000x2000px zoom-ready, RGB 255,255,255 pure-white background, 85%+ fill, under 10MB) to avoid Search Suppression."
+      },
+      "preset-shopify-01": {
+        "title": "[Global / Shopify] 1-Click Official Spec Combo",
+        "description": "Optimized for Shopify Retina product galleries (2048x2048px, 1:1 square) with WebP compression for faster mobile LCP."
+      },
+      "preset-rakuten-01": {
+        "title": "[JP / Rakuten Ichiba] 1-Click Official Spec Combo",
+        "description": "Compliant with Rakuten Ichiba RMS specs (under 2MB, 1:1 ratio, text-overlay ratio rules) with AI cutout and smart compression."
+      },
+      "preset-instagram-01": {
+        "title": "[Global / Instagram] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 4:5 portrait feed posts (1080x1350px) with AI sharpening, canvas alignment, and anti-compression export."
+      },
+      "preset-tiktok-01": {
+        "title": "[Global / TikTok] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 video & cover preset (1080x1920px) protecting subject framing against TikTok UI overlays."
+      },
+      "preset-youtubeshorts-01": {
+        "title": "[Global / YouTube Shorts] 1-Click Official Spec Combo",
+        "description": "Vertical 9:16 Shorts optimization (1080x1920px) for crisp mobile feed playback."
+      },
+      "preset-pinterest-01": {
+        "title": "[Global / Pinterest] 1-Click Official Spec Combo",
+        "description": "Standard 2:3 vertical Pin format (1000x1500px) with AI 4x clarity boost and crisp WebP/JPG compression."
+      },
+      "preset-linkedin-01": {
+        "title": "[Global / LinkedIn] 1-Click Official Spec Combo",
+        "description": "Formats B2B feed cards & banner visuals (1200x627px) for sharp desktop and mobile LinkedIn previews."
+      },
+      "preset-upwork-01": {
+        "title": "[Global / Upwork] 1-Click Official Spec Combo",
+        "description": "Optimizes Upwork portfolio & gig covers (1000x750px, 4:3) with AI upscale and crisp canvas padding."
+      },
+      "preset-fiverr-01": {
+        "title": "[Global / Fiverr] 1-Click Official Spec Combo",
+        "description": "Formats Fiverr gig thumbnails (1280x769px, under 5MB) for clean catalog grid alignment."
+      },
+      "preset-irs-01": {
+        "title": "[US / IRS e-File Docs] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 300 DPI tax & receipt scans (under 15MB) with AI enhancement and clean canvas framing."
+      },
+      "preset-eupdfa-01": {
+        "title": "[EU / PDF-A Archival] 1-Click Official Spec Combo",
+        "description": "Standardizes European administrative & archival image scans for long-term compliance."
+      },
+      "preset-flipkart-01": {
+        "title": "[IN / Flipkart] 1-Click Official Spec Combo",
+        "description": "Meets Flipkart seller image specs (1000x1000px+, pure-white/light studio backdrop) with AI cutout and compression."
+      },
+      "preset-meesho-01": {
+        "title": "[IN / Meesho] 1-Click Official Spec Combo",
+        "description": "Optimizes Meesho catalog thumbnails (1000x1000px, 1:1) for fast mobile loading across India."
+      },
+      "preset-noon-01": {
+        "title": "[MENA / Noon] 1-Click Official Spec Combo",
+        "description": "Meets Noon marketplace product guidelines (white background, centered subject, high-res zoom)."
+      },
+      "preset-trendyol-01": {
+        "title": "[TR & MENA / Trendyol] 1-Click Official Spec Combo",
+        "description": "Prepares Trendyol fashion & product catalog shots (1200x1800px, 2:3) with clean studio framing."
+      },
+      "preset-indiagst-01": {
+        "title": "[IN / India GST Portal] 1-Click Official Spec Combo",
+        "description": "Compresses GST invoice & registration scans cleanly under strict portal KB/MB limits."
+      },
+      "preset-uaepass-01": {
+        "title": "[UAE / UAE Pass & EmaraTax] 1-Click Official Spec Combo",
+        "description": "Optimizes EmaraTax & UAE Pass identity/tax attachments for instant portal acceptance."
+      },
+      "preset-australiaato-01": {
+        "title": "[AU / Australia ATO] 1-Click Official Spec Combo",
+        "description": "Formats ATO tax receipt & document images cleanly under upload size caps."
+      },
+      "preset-shopee-01": {
+        "title": "[SEA / Shopee] 1-Click Official Spec Combo",
+        "description": "Meets Shopee 1:1 square listing specs (1024x1024px, under 2MB) with AI background removal and fast compression."
+      },
+      "preset-lazada-01": {
+        "title": "[SEA / Lazada] 1-Click Official Spec Combo",
+        "description": "Formats Lazada 1:1 product photos (1000x1000px, pure-white backdrop) to pass LazMall QC."
+      },
+      "preset-tokopedia-01": {
+        "title": "[ID / Tokopedia] 1-Click Official Spec Combo",
+        "description": "Prepares crisp 1:1 square product shots (1000x1000px) tailored for Tokopedia mobile feeds."
+      },
+      "preset-tiktokshopsea-01": {
+        "title": "[SEA / TikTok Shop SEA] 1-Click Official Spec Combo",
+        "description": "Optimizes TikTok Shop product cards (1200x1200px, 1:1) with clean cutout and vivid mobile contrast."
+      },
+      "preset-mercadolibre-01": {
+        "title": "[LATAM / Mercado Libre] 1-Click Official Spec Combo",
+        "description": "Formatted for Mercado Libre main image rules (1200x1200px, pure-white #FFFFFF background, no borders or watermarks)."
+      },
+      "preset-amazonmexico-01": {
+        "title": "[MX / Amazon Mexico] 1-Click Official Spec Combo",
+        "description": "Meets Amazon MX 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-amazonbrazil-01": {
+        "title": "[BR / Amazon Brazil] 1-Click Official Spec Combo",
+        "description": "Meets Amazon BR 2000x2000px pure-white background & zoom standards."
+      },
+      "preset-falabella-01": {
+        "title": "[LATAM / Falabella] 1-Click Official Spec Combo",
+        "description": "Formats Falabella marketplace catalog shots with clean white framing and high-res compression."
+      },
+      "preset-zalando-01": {
+        "title": "[EU / Zalando] 1-Click Official Spec Combo",
+        "description": "Meets Zalando fashion editorial specs (762x1100px+ / 3:4 portrait, neutral studio backdrop)."
+      },
+      "preset-otto-01": {
+        "title": "[DE / OTTO] 1-Click Official Spec Combo",
+        "description": "Compliant with OTTO Germany product & fashion image dimensions and crisp JPEG export."
+      },
+      "preset-asos-01": {
+        "title": "[UK & EU / ASOS] 1-Click Official Spec Combo",
+        "description": "Prepares ASOS 3:4 vertical fashion lookbook frames with AI 4x clarity enhancement."
+      },
+      "preset-amazoneu-01": {
+        "title": "[EU / Amazon EU] 1-Click Official Spec Combo",
+        "description": "Meets Amazon EU (DE/FR/IT/ES) 2000x2000px pure-white background and 85% subject fill rules."
+      },
+      "preset-xiaohongshu-01": {
+        "title": "[CN / Xiaohongshu (RED)] 1-Click Official Spec Combo",
+        "description": "Optimizes Xiaohongshu 3:4 vertical cover notes (1242x1660px) for maximum mobile feed CTR."
+      },
+      "preset-taobaotmall-01": {
+        "title": "[CN / Taobao & Tmall] 1-Click Official Spec Combo",
+        "description": "Formats Taobao/Tmall 1:1 (800x800px+) & 3:4 product main visuals with AI cutout and clean framing."
+      },
+      "preset-etsy-01": {
+        "title": "[Global / Etsy] 1-Click Official Spec Combo",
+        "description": "Prepares Etsy 4:3 / 1:1 handmade & digital listing covers (2000px+ shortest side) for sharp gallery display."
+      },
+      "preset-musiccover-01": {
+        "title": "[Global / Spotify & Apple Music] Album Art 1-Click Combo",
+        "description": "Meets music distributor artwork rules (3000x3000px, exact 1:1 square, RGB) with AI 4x upscale."
+      },
+      "preset-youtubethumb-01": {
+        "title": "[Global / YouTube Long-Form] Official Thumbnail Combo",
+        "description": "Formats crisp 16:9 YouTube thumbnails (1280x720px, under 2MB) for high-contrast desktop & mobile CTR."
+      },
+      "preset-wadiz-01": {
+        "title": "[KR / Wadiz & Tumblbug] Crowdfunding Hero Thumbnail Combo",
+        "description": "Prepares Korean crowdfunding project covers (1200x675px, 16:9, under 10MB) with AI sharpen and WebP/JPG export."
+      },
+      "preset-yahooshopping-01": {
+        "title": "[JP / Yahoo! Shopping & PayPay Mall] 1-Click Spec Combo",
+        "description": "Formats 1:1 product thumbnails (1200x1200px) with clean cutout and fast Japanese mobile compression."
+      },
+      "preset-aboutyou-01": {
+        "title": "[EU / About You & Breuninger] Fashion Vertical Combo",
+        "description": "Prepares European luxury & fashion vertical frames (3:4) with AI 4x detail preservation."
+      },
+      "preset-alibabacom-01": {
+        "title": "[Global B2B / Alibaba.com] 1-Click Official Spec Combo",
+        "description": "Optimizes Alibaba B2B product shots (1000x1000px+, pure-white backdrop) to boost global buyer RFQ inquiries."
+      },
+      "preset-appstore-01": {
+        "title": "[Global / App Store & Google Play] ASO Screenshot Combo",
+        "description": "Formats high-res app store showcase screenshots with AI sharpening and crisp PNG/WebP output."
+      },
+      "preset-gmarketauction-01": {
+        "title": "[KR / Gmarket & Auction ESM 2.0] 1-Click Spec Combo",
+        "description": "Meets Gmarket / Auction ESM 2.0 1:1 square thumbnail standards (1000x1000px) with clean white canvas."
+      },
+      "preset-kakaogift-01": {
+        "title": "[KR / KakaoTalk Gift] 1-Click Official Spec Combo",
+        "description": "Optimizes KakaoTalk Gift product covers (1000x1000px, 1:1) with clean background removal."
+      },
+      "preset-zigzagably-01": {
+        "title": "[KR / Zigzag & Ably] Fashion Lookbook 1-Click Combo",
+        "description": "Formats 3:4 / 1:1 Korean fashion feed thumbnails with AI 4x clarity and vivid compression."
+      },
+      "preset-navershoppinglive-01": {
+        "title": "[KR / Naver Shopping Live] 1-Click Official Spec Combo",
+        "description": "Prepares 9:16 vertical live commerce broadcast covers (1080x1920px, under 10MB) for mobile feeds."
+      },
+      "preset-oliveyoung-01": {
+        "title": "[KR / Olive Young Online] 1-Click Official Spec Combo",
+        "description": "Meets Olive Young beauty catalog specs (1000x1000px, 1:1, #FFFFFF white background, 300 DPI)."
+      },
+      "preset-producthunt-01": {
+        "title": "[Global / Product Hunt & SaaS] Launch Asset 1-Click Combo",
+        "description": "Formats Product Hunt gallery visuals (1270x760px, ~5:3, under 5MB) with AI 4x upscale for launch day CVR."
+      },
+      "preset-emailnewsletter-01": {
+        "title": "[Global / Newsletter & Email] Hero Banner 1-Click Combo",
+        "description": "Optimizes email hero banners (1200x630px) with ultra-light WebP/JPG compression for Mailchimp & Stibee."
+      },
+      "preset-steamstore-01": {
+        "title": "[Global / Steam Store] Header Capsule 1-Click Combo",
+        "description": "Formats Steam main header capsules (920x430px) with AI 4x detail boost for higher wishlist CTR."
+      },
+      "preset-aidataset-01": {
+        "title": "[AI Infra / Dataset Prep] Model Training 1-Click Combo",
+        "description": "Prepares VLM / LoRA training datasets (1024x1024px square, transparent cutout) in clean batches."
+      },
+      "preset-printondemand-01": {
+        "title": "[Global / POD & Merch] High-Res Print 1-Click Combo",
+        "description": "Upscales and removes backgrounds at 4000x4000px (300 DPI print-grade) for Printful & custom merch."
+      },
+      "preset-farfetch-01": {
+        "title": "[Global / Farfetch] 1-Click Official Spec Combo",
+        "description": "Compliant with Farfetch luxury boutique catalog specs (1000x1333px, 3:4 portrait, studio backdrop)."
+      },
+      "preset-kream-01": {
+        "title": "[KR / KREAM] Inspection Spec 1-Click Combo",
+        "description": "Meets KREAM sneaker & luxury resale listing rules (1000x1000px, 1:1, #FFFFFF white background)."
+      },
+      "preset-29cm-01": {
+        "title": "[KR / 29CM] 1-Click Official Spec Combo",
+        "description": "Formats 29CM lifestyle & editorial square thumbnails (1000x1000px, under 10MB) with AI 4x polish."
+      },
+      "preset-ebayglobal-01": {
+        "title": "[Global / eBay] 1-Click Official Spec Combo",
+        "description": "Formatted for eBay main photo rules (1600x1600px, #FFFFFF white background, no watermarks, under 12MB)."
+      },
+      "preset-gumroad-01": {
+        "title": "[Global / Gumroad] Digital Asset 1-Click Combo",
+        "description": "Optimizes Gumroad 16:9 product covers (1280x720px) with WebP compression for higher checkout conversion."
+      }
+    }
+  },
+  "pipelines": {
+    "pageTitle": "Pipeline Manager | SNAP CUT",
+    "studioHeader": "Pipeline Manager",
+    "studioSub": "Automated Chains & Article Hub",
+    "navTitle": "Studio Navigation",
+    "navChains": "My Pipeline Chains",
+    "navAdsense": "AdSense Article Studio",
+    "navBacklink": "Backlink Royalty Guide",
+    "quickActions": "Quick Studio Actions",
+    "assembleNew": "Build New Pipeline",
+    "openBuilder": "Open Automation Builder",
+    "walletTitle": "Creator Wallet",
+    "pointsAvailable": "{points} P Available",
+    "vaultTitle": "Browser Local Vault",
+    "vaultDesc": "All pipelines and drafts are stored locally in your browser storage.",
+    "searchPlaceholder": "Search pipeline names or tools...",
+    "filterAll": "All ({count})",
+    "filterPublished": "Published ({count})",
+    "filterDraft": "Local Drafts ({count})",
+    "filterUnlocked": "Article Unlocked ({count})",
+    "foundCount": "{count} chains found",
+    "sortRecent": "Most Recent",
+    "sortRuns": "Most Run",
+    "sortRoyalty": "Top Royalty",
+    "sortSteps": "Most Steps",
+    "sortName": "Name (A-Z)",
+    "viewGrid": "Grid",
+    "viewList": "List",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "badgePublished": "Published",
+    "badgeDraft": "Local Draft",
+    "badgeUnlocked": "Unlocked",
+    "stepsUnit": "{count} steps",
+    "runsUnit": "{count} runs",
+    "btnManuscript": "Article & Link",
+    "btnRun": "Run",
+    "btnRunInBuilder": "Run in Builder",
+    "btnPublish": "Publish (+100 P)",
+    "btnViewInPlaza": "View in Plaza",
+    "btnCollapse": "Collapse",
+    "btnEditOrder": "Reorder Steps",
+    "inspectorTitle": "Pipeline Overview",
+    "inspectorSub": "Live execution metrics & article summary",
+    "managedTitle": "Managed Pipelines",
+    "managedSub": "Automated Chains",
+    "totalRunsTitle": "Total Forked Runs",
+    "totalRunsSub": "Workflow runs by community users",
+    "adsenseTitle": "AdSense Articles Unlocked",
+    "adsenseSub": "6 Formats & Backlink Studio",
+    "royaltyTitle": "Cumulative PoE Royalty",
+    "royaltySub": "공유 링크 auto-credited per run",
+    "creditTitle": "Available Wallet Credits",
+    "creditSub": "Enough for {count} article unlocks"
+  },
+  "subpages": {
+    "backToHome": "Back to Home",
+    "about": {
+      "badge": "ABOUT SNAP CUT",
+      "titlePrefix": "The New Standard in Media Workflows,",
+      "titleHighlight": "All-in-One Online Media Suite",
+      "subtitle": "SNAP CUT is an online media platform built so anyone can convert media and edit files right in the browser — with no software install required.",
+      "card1Title": "HTTPS & Auto-Delete Policy",
+      "card1Desc": "Most tools process files on our server over HTTPS and auto-delete them after ~1 hour. Perspective Crop, QR Generator, and Sign PDF run entirely in your browser.",
+      "card1Footer": "Encrypted HTTPS • Auto-Deleted (~1h)",
+      "card2Title": "Fast, Install-Free Workflow",
+      "card2Desc": "Process high-resolution images, media, and PDF documents on the web without installing software.",
+      "card2Footer": "Streamlined Processing • Responsive Preview",
+      "card3Title": "21-Language Localization",
+      "card3Desc": "Supporting 21 global languages including English, Korean, Japanese, German, French, and Spanish so users worldwide can work comfortably in their native language.",
+      "card3Footer": "21-Locale Precision Dictionary Built-In",
+      "archTitle": "Engineering Architecture",
+      "archSub": "Combining a C++ Performance Core with Web Standards",
+      "archP1": "SNAP CUT combines FFmpeg, ImageMagick, and browser APIs to handle image, video, audio, and PDF workflows directly from your web browser.",
+      "archP2": "For batch workflows, streamlined web pipelines deliver reliable processing across mobile devices and desktop workstations."
+    },
+    "contact": {
+      "badge": "CONTACT & SUPPORT",
+      "title": "Customer Support & Contact",
+      "subtitle": "The SNAP CUT team welcomes your feedback, questions, and feature suggestions.",
+      "ch1Title": "General Support",
+      "ch1Sub": "Reply within 24 hours",
+      "ch2Title": "Legal & Privacy",
+      "ch2Sub": "Within 3 business days",
+      "ch3Title": "Partnerships & Ads",
+      "ch3Sub": "Business inquiries",
+      "sentTitle": "Message Sent!",
+      "sentDesc": "Thank you for reaching out. We will respond to your email address within 1 business day.",
+      "sentAnother": "Send another inquiry",
+      "formTitle": "Send a Direct Message",
+      "nameLabel": "Name (Optional)",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Reply Email (Required)",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Tool question or bug report",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question or issue in detail so we can help you faster.",
+      "submitBtn": "Send Message"
+    },
+    "legal": {
+      "navPrivacy": "Privacy Policy",
+      "navTerms": "Terms of Service",
+      "navCookies": "Cookie Policy",
+      "lastUpdated": "Last Updated: {date} · HTTPS Transfer & 1h Auto-Delete Policy",
+      "dualActive": "Side-by-Side English Original (Dual View) Active",
+      "dualToggle": "Compare English Original (Dual View)",
+      "prevailingTitle": "Prevailing Language Notice ({lang})",
+      "openDual": "Open Side-by-Side View",
+      "koColHeader": "Localized Reference",
+      "enColHeader": "English Master Original (Legal Prevailing Version)",
+      "addendaTitle": "Jurisdiction-Specific Addenda",
+      "addendaSub": "Mandatory statutory rights notices for residents of Tier 1-2 jurisdictions (EU, Japan, Brazil, US).",
+      "legalContact": "Legal Inquiries: legal@snapcut.io · Privacy Officer: privacy@snapcut.io",
+      "slaText": "Response within 3 business days (GDPR Art. 12 & applicable privacy laws)",
+      "aboutBtn": "About SNAP CUT"
+    },
+    "guide": {
+      "pageTitle": "SNAP CUT Complete Guide — 254+ Online Media Tools",
+      "badge": "SNAP CUT Web Processing Guide",
+      "h1": "254+ Ultra-Fast Media Tools with no permanent server storage",
+      "lead": "From AI background removal and 4K upscaling to video trimming, audio denoising, and PDF security — every task runs locally inside your browser.",
+      "ctaBrowse": "Explore All 254+ Tools",
+      "pillarsTitle": "5 Reasons Creators Choose SNAP CUT",
+      "pillars": [
+        {
+          "title": "HTTPS Encryption & Auto-Delete",
+          "desc": "Uploaded and output files processed on our servers are stored for approximately 1 hour and then automatically deleted sequentially."
+        },
+        {
+          "title": "Daily Free Quota & Optional Pass",
+          "desc": "Single tasks are available within the daily free quota, or choose a pass for batch processing."
+        },
+        {
+          "title": "Fast Web Processing Engine",
+          "desc": "Uses optimized server and browser engines depending on each tool's processing path."
+        },
+        {
+          "title": "1-Click Tool Chaining",
+          "desc": "Chain cutout → resize → watermark → WebP compression into automated web recipes."
+        },
+        {
+          "title": "21 Languages & Mobile Ready",
+          "desc": "Works smoothly on desktop and mobile Safari/Chrome without installing any software."
+        }
+      ],
+      "matrixTitle": "Traditional Tools vs. SNAP CUT Web Suite",
+      "colMetric": "Comparison Metric",
+      "colCloud": "Legacy Cloud SaaS",
+      "colSnap": "SNAP CUT Web Suite",
+      "matrixRows": [
+        [
+          "Data Transfer",
+          "Mandatory upload to external servers",
+          "Stored ~1 hour for download, then automatically deleted sequentially"
+        ],
+        [
+          "Transfer & Retention Policy",
+          "Stored on cloud disks / AI training risk",
+          "Processed in memory and immediately unlinked"
+        ],
+        [
+          "Quality & Resolution",
+          "Free tier capped at 500px downscale",
+          "Preserves aspect ratio and chosen format options"
+        ],
+        [
+          "Wait Time",
+          "10-20s queue + upload/download latency",
+          "HTTPS server & browser hybrid processing"
+        ],
+        [
+          "Commercial Use & Cost",
+          "Monthly subscriptions or credit limits",
+          "Daily free quota (optional pass available)"
+        ]
+      ],
+      "workflowTitle": "4-Step Chaining Workflow Example",
+      "workflowSteps": [
+        {
+          "title": "Precision AI Cutout",
+          "desc": "Separates fine hair, fur, and product edges in ~0.2s via BiRefNet."
+        },
+        {
+          "title": "Official Marketplace Resize",
+          "desc": "Fits Amazon, Shopify, and Rakuten square thumbnail specs cleanly."
+        },
+        {
+          "title": "Brand Stamp & Signature",
+          "desc": "Applies transparent logos or seals to protect product visuals."
+        },
+        {
+          "title": "Ultra-Light WebP Export",
+          "desc": "Cuts file weight by 70%+ vs. PNG for faster mobile page loads."
+        }
+      ],
+      "faqTitle": "Frequently Asked Questions (8 Key Answers)",
+      "faqs": [
+        {
+          "q": "Are all 254+ tools free for commercial use?",
+          "a": "Single tasks are available within the daily free quota, and optional passes remove daily count limits."
+        },
+        {
+          "q": "Are my uploaded files stored permanently on servers?",
+          "a": "No. Most tools process files on SNAP CUT servers over HTTPS, and uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+        },
+        {
+          "q": "Does the free tier downscale image or video quality?",
+          "a": "Results are exported according to your selected format and quality options."
+        },
+        {
+          "q": "Are there daily usage or file size caps?",
+          "a": "Free usage includes a daily quota; active passes remove the daily count limit."
+        },
+        {
+          "q": "Does it work on mobile browsers like iPhone Safari or Android Chrome?",
+          "a": "Yes, all editors and converters are responsive for touch screens with no app install."
+        },
+        {
+          "q": "Can I chain multiple tools in one workflow?",
+          "a": "Yes, use the Automation Builder (/automate) to chain steps and run them together."
+        },
+        {
+          "q": "Can I remove paper backgrounds from stamps or handwritten signatures?",
+          "a": "Yes, snap a photo of a stamp or signature and export a crisp transparent PNG for PDFs."
+        },
+        {
+          "q": "How do I quickly find a specific tool among 254+ utilities?",
+          "a": "Type any keyword (cutout, compress, PDF, GIF) in the top fuzzy search bar to jump instantly."
+        }
+      ],
+      "bottomCtaTitle": "Launch 254+ Tools Right in Your Browser",
+      "bottomCtaDesc": "No sign-up, no credit card, and no permanent server storage required.",
+      "bottomCtaBtn": "Browse Full 254+ Tool Catalog"
+    },
+    "files": {
+      "vaultTitle": "Browser Vault",
+      "vaultSub": "Browser IndexedDB Local Storage",
+      "assetsTitle": "Stored Media Assets",
+      "uploadWaiting": "Ready to Upload",
+      "itemsUnit": "{count} items",
+      "assetsSubRecent": "All files are stored locally in your browser's IndexedDB",
+      "assetsSubUpload": "Drag and drop new files to store locally",
+      "inspectorTitle": "File Inspector",
+      "inspectorSub": "Metadata & Media Preview",
+      "inspectorEmpty": "Select a file from the list to inspect its preview and metadata.",
+      "storageStatusLabel": "Storage Status",
+      "storageStatusValue": "HTTPS Encrypted · Auto-Delete (~1h)",
+      "savedAtLabel": "Saved At",
+      "openInEditor": "Open in Tool / Editor",
+      "selectAll": "Select All",
+      "selectedCount": "{count} selected",
+      "download": "Download",
+      "zipSelectedTitle": "ZIP backup selected files",
+      "delete": "Delete",
+      "zipAllTitle": "ZIP backup entire vault",
+      "zipAllBtn": "Full ZIP Backup",
+      "emptyTitle": "Your local vault is empty",
+      "emptyDesc": "Media files processed in tools or pipelines are safely stored in your browser here.",
+      "addFromPc": "Add Files from Computer",
+      "dropHint": "or drag & drop files directly into this window",
+      "navMenu": "Navigation",
+      "filterByType": "Filter by Type",
+      "localVaultTitle": "Browser IndexedDB Vault",
+      "localVaultDesc": "Files saved to your vault are stored locally in your browser's IndexedDB.",
+      "usedSpace": "Used Storage",
+      "navRecent": "Stored Files",
+      "navUpload": "Add / Drop Files",
+      "filterAll": "All Files",
+      "filterImage": "Images",
+      "filterVideo": "Videos",
+      "filterAudio": "Audio",
+      "filterDoc": "Docs / Other"
+    },
+    "favorites": {
+      "pageTitle": "My Favorites Studio | SNAP CUT",
+      "allFavorites": "All Favorites",
+      "unclassified": "Uncategorized",
+      "customFolder": "Custom Folder",
+      "sectionSuffix": "Tools",
+      "boardTab": "Tool Board ({count})",
+      "folderTab": "Folders ({count})",
+      "detailMemo": "Tool Details & Notes",
+      "vaultTitle": "Favorites Vault",
+      "vaultSub": "Organize Custom Folders",
+      "dragHint": "Drag tools to reorder or drop them into folders on the left",
+      "inspectorTitle": "Tool Inspector",
+      "inspectorSub": "Folder & Personal Notes",
+      "basicNav": "Quick Filters",
+      "myFolders": "My Folders ({count})",
+      "newFolderTitle": "Create new custom folder",
+      "newFolder": "New Folder",
+      "folderPlaceholder": "Folder name (e.g. YouTube Shorts)",
+      "addBtn": "Add",
+      "noFolders": "No custom folders yet.",
+      "createFirstFolder": "+ Create your first folder",
+      "renameTitle": "Rename",
+      "deleteConfirm": "Delete folder '{name}'? (Tools inside remain uncategorized.)",
+      "deleteTitle": "Delete folder",
+      "byCategory": "By Media Type",
+      "catImage": "Image Tools",
+      "catVideo": "Video Tools",
+      "catAudio": "Audio Tools",
+      "catPdf": "PDF & Document Tools",
+      "catFiles": "File & Archive Tools",
+      "localSecureTitle": "Browser Local Storage",
+      "localSecureDesc": "Custom folders and favorite notes are saved only inside your browser.",
+      "noSelectedTitle": "No tool selected",
+      "noSelectedDesc": "Click any tool on the board to assign folders, add notes, or launch it.",
+      "assignedFolder": "Assigned Folder",
+      "quickNewFolder": "+ New Folder",
+      "newFolderInput": "New folder name...",
+      "moveBtn": "Move",
+      "unclassifiedDefault": "Uncategorized (Default)",
+      "memoTitle": "Personal Notes (Tips & Presets)",
+      "memoPlaceholder": "Save your go-to settings or tips (e.g. 1080px width, 92% quality).",
+      "memoAutoSave": "Automatically saved locally when you click outside.",
+      "runNow": "Launch This Tool Now",
+      "removeFav": "Remove from Favorites",
+      "searchInFolder": "Search in {name}...",
+      "sortCustom": "Custom Order",
+      "sortRecent": "Recently Added",
+      "sortName": "Name (A-Z)",
+      "viewGrid": "Grid View",
+      "viewList": "List View",
+      "emptySearch": "No matching tools found",
+      "emptyFav": "No favorite tools saved yet",
+      "emptySearchDesc": "No tools matched '{query}'.",
+      "emptyFavDesc": "Click the pin (📌) icon on any tool card in the index to collect it here.",
+      "browseAllBtn": "Browse All Tools",
+      "unpinTitle": "Remove from Favorites",
+      "runBtn": "Run"
+    },
+    "wallet": {
+      "pageTitle": "Creator Wallet | SNAP CUT",
+      "walletStudio": "Wallet Studio",
+      "myAssets": "My Assets ({points} P)",
+      "navTitle": "Navigation",
+      "sidebarTitle": "Creator Wallet",
+      "vaultSub": "Browser Local Vault",
+      "vaultDesc": "Credit balances and ledger entries are stored locally in your browser.",
+      "availablePoints": "{points} P Available",
+      "assetsBoardTitle": "Assets & Passes",
+      "assetsBoardSub": "Live Credits & Member Passes",
+      "tabStore": "Rewards Store",
+      "tabLedger": "PoE Royalty Ledger",
+      "tabBrand": "Creator Brand Profile",
+      "tabGuide": "Credits & Pass Guide",
+      "badge4": "4 Items",
+      "badge4Steps": "4 Steps",
+      "badgeRecords": "{count} entries",
+      "tierMaster": "MASTER Tier",
+      "tierPro": "PRO Tier",
+      "tierStarter": "STARTER Tier",
+      "active": "Active",
+      "subStore": "Redeem earned credits for Ad-Free passes, feed boosts, and 100-file batch passes",
+      "subLedger": "Proof-of-Execution (PoE) earnings and reward redemption history",
+      "subBrand": "Manage your plaza display name and official promo link",
+      "subGuide": "Web-based royalty flywheel for points and organic traffic",
+      "quickStudios": "Connected Studios",
+      "plazaTitle": "Creator Plaza",
+      "plazaSub": "Community Pipeline Hub",
+      "managerTitle": "Pipeline Manager",
+      "managerSub": "Article Unlocks & Publishing",
+      "builderTitle": "Automation Builder",
+      "builderSub": "Build New Chains",
+      "countUnit": "{count}",
+      "heroCredits": "Available Credits",
+      "totalEarned": "Total Earned {points} P",
+      "storeExchange": "Rewards Store",
+      "instantUse": "Ready to Use",
+      "summaryTitle": "Activity & Pass Summary",
+      "realtime": "Live",
+      "poeRoyalty": "Cumulative PoE Royalty",
+      "poeRoyaltySub": "공유 링크 per community run",
+      "viewLedger": "View Ledger ↗",
+      "managedPipes": "Managed Pipelines",
+      "managedPipesSub": "{pub} published · {unl} unlocked",
+      "manageChains": "Manage Chains ↗",
+      "adFreeTitle": "Ad-Free Downloads",
+      "adFreeIdle": "0s instant export on all tools",
+      "statusActive": "Active",
+      "statusInactive": "Inactive",
+      "vipBatchTitle": "100-File Batch & Boost",
+      "boostPinned": "Pinned · {remain}",
+      "defaultEngine": "Default 3-file web batch mode",
+      "statusVip": "VIP Active",
+      "statusBoost": "Boosted",
+      "statusDefault": "Standard",
+      "earnInPlazaBtn": "Earn Points in Creator Plaza",
+      "storeHeader": "4 Member Rewards — 1-Click Redemption",
+      "storeSubHeader": "Check benefits and projected balance before activating",
+      "voucherAdFreeTitle": "24-Hour Ad-Free Express Pass",
+      "voucherAdFreeSub": "0s Download · Skip All Wait Ads",
+      "voucherArticleTitle": "AdSense Article & Backlink Unlock",
+      "voucherArticleSub": "SEO Blog Draft · Lifetime Royalty Link",
+      "voucherBoostTitle": "Plaza Feed 24h Top Boost",
+      "voucherBoostSub": "Top Pin Placement · BOOST Badge",
+      "voucherVipTitle": "30-Day PRO Priority Pass",
+      "voucherVipSub": "30 Days Ad-Free · 100-File Parallel Batch",
+      "expectedBalance": "Projected Balance",
+      "neededCredits": "Credits Needed",
+      "remainingPoints": "{points} P left",
+      "shortPoints": "Need {points} P more · How to earn →",
+      "unlockInManager": "Unlock in Pipeline Manager",
+      "activateFor": "Activate for {cost} P",
+      "needPointsBtn": "Need {cost} P (Have {points} P)",
+      "extend24h": "Extend +24h ({cost} P)"
+    },
+    "editor": {
+      "stampSuccess": "Signature stamped onto a new layer. Drag to reposition.",
+      "toolboxTitle": "Toolbox",
+      "toolboxSub": "Standard shortcuts & precision brushes",
+      "layersTitle": "Layers & Properties",
+      "layersSub": "Blend modes, opacity & layer stack",
+      "presetHeader": "1-Click Canvas Presets",
+      "presetSub": "Click to start immediately",
+      "dropZoneAria": "Image drop zone",
+      "undoTitle": "Undo (Ctrl+Z)",
+      "redoTitle": "Redo (Ctrl+Shift+Z)",
+      "zoomOutTitle": "Zoom Out (Ctrl -)",
+      "zoomInTitle": "Zoom In (Ctrl +)",
+      "exportBtn": "Export",
+      "tabLayers": "Layers",
+      "tabAdjustments": "Adjustments",
+      "tabHistory": "History",
+      "expandPanel": "Open panel",
+      "activeColor": "Active Color",
+      "bgColorTitle": "Background: {color}",
+      "fgColorTitle": "Foreground: {color}",
+      "swapColors": "Swap Colors (X)",
+      "resetColors": "Reset Black/White (D)",
+      "tools": {
+        "move": "Move",
+        "transform": "Free Transform",
+        "marquee-rect": "Rect Marquee",
+        "lasso-free": "Lasso",
+        "magic-wand": "Magic Wand",
+        "crop": "Crop",
+        "eyedropper": "Eyedropper",
+        "brush": "Brush",
+        "pencil": "Pencil",
+        "clone-stamp": "Clone Stamp",
+        "signature-stamp": "Signature Stamp",
+        "eraser": "Eraser",
+        "fill": "Paint Bucket",
+        "gradient": "Gradient",
+        "blur-brush": "Blur Brush",
+        "sharpen-brush": "Sharpen Brush",
+        "smudge": "Smudge",
+        "dodge": "Dodge (Lighten)",
+        "burn": "Burn (Darken)",
+        "shape-rect": "Shape",
+        "text": "Text",
+        "hand": "Hand (Pan)",
+        "zoom": "Zoom"
+      }
+    }
+  },
+  "ui": {
+    "engineBadge": "%100 Cihaz İçi Yerel Motor",
+    "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür",
+    "badgeLabel": "Kurulumsuz · Sunucuya Yükleme Yok",
+    "ctaDefault": "Tarayıcıda Anında Çalıştır",
+    "beforeBadge": "ÖNCE",
+    "afterBadge": "SONRA",
+    "beforeLabel": "Orijinal Dosya",
+    "afterLabel": "Optimize Sonuç",
+    "metricTag": "HTTPS · Oto-Silme (~1s)",
+    "colLegacy": "Bulut Araçları",
+    "colSnapcut": "SnapCut Yerel",
+    "pipelineEyebrow": "YEREL MİMARİ",
+    "pipelineTitle": "5 Aşamalı Sıfır Gecikmeli Yerel Hat",
+    "faqEyebrow": "SIK SORULAN SORULAR",
+    "faqTitle": "{toolName} — Sık Sorulan Sorular"
+  },
+  "categories": {
+    "essentials": "Temel Araçlar",
+    "adjustments": "Ayarlamalar",
+    "enhance": "İyileştirme ve AI",
+    "watermark": "Filigran ve Kaplama",
+    "layout": "Düzen ve Kompozisyon",
+    "utilities": "Yardımcı Araçlar",
+    "optimization": "Optimizasyon",
+    "format": "Biçim ve Dönüştürme",
+    "video-edit": "Video",
+    "video-convert": "Dönüştürme",
+    "video-effects": "Efektler ve Birleştirme",
+    "video-subtitles": "Altyazı",
+    "video-metadata": "Meta Veri",
+    "audio-edit": "Düzenleme",
+    "audio-convert": "Dönüştürme",
+    "audio-effects": "Efektler ve Birleştirme",
+    "audio-metadata": "Meta Veri",
+    "pdf-organize": "Organize Et",
+    "pdf-edit": "Düzenle ve Not Ekle",
+    "pdf-security": "Güvenlik",
+    "pdf-optimize": "Optimize Et",
+    "doc-convert": "Dönüştürme",
+    "data": "Dosyalar",
+    "archives": "Arşivler"
+  },
+  "tools": {
+    "aac-to-flac": {
+      "id": "aac-to-flac",
+      "category": "format",
+      "name": "AAC - FLAC",
+      "title": "AAC - FLAC",
+      "subtitle": "AAC dosyasını çevrimiçi FLAC biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AAC to FLAC",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "aac-to-mp3": {
+      "id": "aac-to-mp3",
+      "category": "format",
+      "name": "AAC - MP3",
+      "title": "AAC - MP3",
+      "subtitle": "AAC dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AAC to MP3",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "aac-to-wav": {
+      "id": "aac-to-wav",
+      "category": "format",
+      "name": "AAC - WAV",
+      "title": "AAC - WAV",
+      "subtitle": "AAC dosyasını çevrimiçi WAV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AAC to WAV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "adjust-colors": {
+      "id": "adjust-colors",
+      "category": "adjustments",
+      "name": "Renk Ayarla",
+      "title": "Renk Ayarla",
+      "subtitle": "Parlaklık, kontrast, pozlama, doygunluk, sıcaklık, keskinlik ve efektler",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Adjust Colors",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ai-canvas-expand": {
+      "id": "ai-canvas-expand",
+      "category": "enhance",
+      "name": "AI Tuval Genişletme",
+      "title": "AI Tuval Genişletme",
+      "subtitle": "AI destekli dolgu ile tuvali genişletin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AI Canvas Expand",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "aspect-pad": {
+      "id": "aspect-pad",
+      "category": "video-effects",
+      "name": "En-Boy Dolgusu",
+      "title": "En-Boy Dolgusu",
+      "subtitle": "Hedef en-boy oranına uydurmak için düz renk çerçeve ekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Aspect Pad",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "audio-channels": {
+      "id": "audio-channels",
+      "category": "audio-edit",
+      "name": "Ses Kanalları",
+      "title": "Ses Kanalları",
+      "subtitle": "Mono, stereo arasında dönüştür veya sol ve sağ kanalları değiştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Audio Channels",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "audio-metadata": {
+      "id": "audio-metadata",
+      "category": "audio-metadata",
+      "name": "Ses Meta Verisi",
+      "title": "Ses Meta Verisi",
+      "subtitle": "Ses etiketlerini (ID3) görüntüle, düzenle veya kaldır",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop ID3 tags to edit",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "audio-speed": {
+      "id": "audio-speed",
+      "category": "audio-edit",
+      "name": "Ses Hızı",
+      "title": "Ses Hızı",
+      "subtitle": "Ses oynatma hızını artır veya azalt",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "auto-subtitles": {
+      "id": "auto-subtitles",
+      "category": "video-subtitles",
+      "name": "Otomatik Altyazı",
+      "title": "Otomatik Altyazı",
+      "subtitle": "Video ses izlerinden altyazı dosyaları oluşturun",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Auto Subtitles",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "avi-to-gif": {
+      "id": "avi-to-gif",
+      "category": "format",
+      "name": "AVI - GIF",
+      "title": "AVI - GIF",
+      "subtitle": "AVI dosyasını çevrimiçi GIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AVI to GIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "avi-to-mkv": {
+      "id": "avi-to-mkv",
+      "category": "format",
+      "name": "AVI - MKV",
+      "title": "AVI - MKV",
+      "subtitle": "AVI dosyasını çevrimiçi MKV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AVI to MKV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "avi-to-mov": {
+      "id": "avi-to-mov",
+      "category": "format",
+      "name": "AVI - MOV",
+      "title": "AVI - MOV",
+      "subtitle": "AVI dosyasını çevrimiçi MOV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AVI to MOV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "avi-to-mp3": {
+      "id": "avi-to-mp3",
+      "category": "format",
+      "name": "AVI - MP3",
+      "title": "AVI - MP3",
+      "subtitle": "AVI dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AVI to MP3",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "avi-to-mp4": {
+      "id": "avi-to-mp4",
+      "category": "format",
+      "name": "AVI - MP4",
+      "title": "AVI - MP4",
+      "subtitle": "AVI dosyasını çevrimiçi MP4 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop AVI to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "background-replace": {
+      "id": "background-replace",
+      "category": "enhance",
+      "name": "Arka Plan Değiştirme",
+      "title": "Arka Plan Değiştirme",
+      "subtitle": "Görsel arka planını düz renkle değiştirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Background Replace",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "barcode-generate": {
+      "id": "barcode-generate",
+      "category": "utilities",
+      "name": "Barkod Oluşturucu",
+      "title": "Barkod Oluşturucu",
+      "subtitle": "Code 128, EAN-13, UPC-A, Code 39, ITF-14 ve Data Matrix formatlarında barkod oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Barcode Generator",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "barcode-read": {
+      "id": "barcode-read",
+      "category": "utilities",
+      "name": "Barkod Okuyucu",
+      "title": "Barkod Okuyucu",
+      "subtitle": "Görüntülerde QR kodu, barkod ve 2D kodları tarayın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Barcode Reader",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "beautify": {
+      "id": "beautify",
+      "category": "layout",
+      "name": "Ekran Görüntüsü Güzelleştir",
+      "title": "Ekran Görüntüsü Güzelleştir",
+      "subtitle": "Ekran görüntülerine gradyan arka planlar, cihaz çerçeveleri, gölgeler ve sosyal medya boyutları ekleyin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Beautify Screenshot",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "blur-background": {
+      "id": "blur-background",
+      "category": "enhance",
+      "name": "Arka Plan Bulanıklaştırma",
+      "title": "Arka Plan Bulanıklaştırma",
+      "subtitle": "Konuyu net tutarak arka planı bulanıklaştırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Blur Background",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "blur-faces": {
+      "id": "blur-faces",
+      "category": "enhance",
+      "name": "Yüz / Kişisel Bilgi Bulanıklaştırma",
+      "title": "Yüz / Kişisel Bilgi Bulanıklaştırma",
+      "subtitle": "Yüzleri ve hassas bilgileri otomatik algılayıp bulanıklaştırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Face / PII Blur",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "blur-pad": {
+      "id": "blur-pad",
+      "category": "video-effects",
+      "name": "Bulanık Dolgu",
+      "title": "Bulanık Dolgu",
+      "subtitle": "Çerçeveyi videonun bulanıklaştırılmış kopyasıyla doldur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Blur Pad",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "booklet-pdf": {
+      "id": "booklet-pdf",
+      "category": "pdf-optimize",
+      "name": "Kitapçık PDF",
+      "title": "Kitapçık PDF",
+      "subtitle": "Sayfaları kitapçık olarak katlanacak şekilde düzenle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Booklet PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "border": {
+      "id": "border",
+      "category": "layout",
+      "name": "Kenarlık ve Çerçeve",
+      "title": "Kenarlık ve Çerçeve",
+      "subtitle": "Tek tıkla şablonlarla kenarlık, dolgu, yuvarlatılmış köşeler ve gölge ekleyin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop border to add",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "bulk-rename": {
+      "id": "bulk-rename",
+      "category": "optimization",
+      "name": "Toplu Yeniden Adlandır",
+      "title": "Toplu Yeniden Adlandır",
+      "subtitle": "Birden fazla dosyayı kalıplarla yeniden adlandırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Bulk Rename",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "burn-subtitles": {
+      "id": "burn-subtitles",
+      "category": "video-subtitles",
+      "name": "Altyazı Yak",
+      "title": "Altyazı Yak",
+      "subtitle": "Altyazıları kalıcı olarak video karelerine işle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Burn Subtitles",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "change-fps": {
+      "id": "change-fps",
+      "category": "video-edit",
+      "name": "FPS Değiştir",
+      "title": "FPS Değiştir",
+      "subtitle": "Videonun kare hızını değiştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Change FPS",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "chart-maker": {
+      "id": "chart-maker",
+      "category": "data",
+      "name": "Grafik Oluşturucu",
+      "title": "Grafik Oluşturucu",
+      "subtitle": "CSV veya JSON verilerinden çubuk, çizgi veya pasta grafik oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Chart Maker",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "circle-crop": {
+      "id": "circle-crop",
+      "category": "layout",
+      "name": "Daire Kırpma",
+      "title": "Daire Kırpma",
+      "subtitle": "Görseli saydam köşelerle ortalanmış daireye kırpın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Circle Crop",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "collage": {
+      "id": "collage",
+      "category": "layout",
+      "name": "Kolaj / Izgara",
+      "title": "Kolaj / Izgara",
+      "subtitle": "25+ şablonla görüntüleri güzel ızgara kolajlarda birleştirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop collage to create",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "color-blindness": {
+      "id": "color-blindness",
+      "category": "adjustments",
+      "name": "Renk Körlüğü Simülasyonu",
+      "title": "Renk Körlüğü Simülasyonu",
+      "subtitle": "Farklı renk görme bozukluklarında görüntülerin nasıl göründüğünü simüle edin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Color Blindness Simulation",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "color-palette": {
+      "id": "color-palette",
+      "category": "utilities",
+      "name": "Renk Paleti",
+      "title": "Renk Paleti",
+      "subtitle": "Görüntüden baskın renkleri çıkarın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Color Palette",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "colorize": {
+      "id": "colorize",
+      "category": "enhance",
+      "name": "AI Renklendirme",
+      "title": "AI Renklendirme",
+      "subtitle": "AI derin öğrenme modelleri kullanarak siyah-beyaz fotoğrafları renkli hale getirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to AI Colorization",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "compare": {
+      "id": "compare",
+      "category": "utilities",
+      "name": "Görüntü Karşılaştırma",
+      "title": "Görüntü Karşılaştırma",
+      "subtitle": "İki görüntüyü yan yana karşılaştırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop images to compare",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "compare-pdf": {
+      "id": "compare-pdf",
+      "category": "pdf-edit",
+      "name": "Compare PDF Documents",
+      "title": "Compare PDF Documents",
+      "subtitle": "Online Compare PDF tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Compare PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "compose": {
+      "id": "compose",
+      "category": "watermark",
+      "name": "Görüntü Kompozisyonu",
+      "title": "Görüntü Kompozisyonu",
+      "subtitle": "Konum ve opaklık ayarlarıyla görüntüleri katmanlayın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Image Composition",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "compress": {
+      "id": "compress",
+      "category": "essentials",
+      "name": "Sıkıştır",
+      "title": "Sıkıştır",
+      "subtitle": "Kalite veya hedef boyuta göre dosya boyutunu küçültün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop images to compress",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "compress-pdf": {
+      "id": "compress-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF Sıkıştır",
+      "title": "PDF Sıkıştır",
+      "subtitle": "PDF dosya boyutunu küçült",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Compress PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "compress-video": {
+      "id": "compress-video",
+      "category": "video-convert",
+      "name": "Video Sıkıştır",
+      "title": "Video Sıkıştır",
+      "subtitle": "Kalite kontrolüyle video dosya boyutunu küçült",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Compress Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "content-aware-resize": {
+      "id": "content-aware-resize",
+      "category": "enhance",
+      "name": "İçerik Duyarlı Boyutlandırma",
+      "title": "İçerik Duyarlı Boyutlandırma",
+      "subtitle": "Önemli içeriği koruyarak görüntüleri akıllıca boyutlandırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Content-Aware Resize",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "convert": {
+      "id": "convert",
+      "category": "essentials",
+      "name": "Dönüştür",
+      "title": "Dönüştür",
+      "subtitle": "Görüntü biçimleri arasında dönüştürme",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "convert-audio": {
+      "id": "convert-audio",
+      "category": "audio-convert",
+      "name": "Ses Dönüştür",
+      "title": "Ses Dönüştür",
+      "subtitle": "Sesi MP3, WAV, OGG ve diğer formatlar arasında dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "convert-document": {
+      "id": "convert-document",
+      "category": "doc-convert",
+      "name": "Belge Dönüştür",
+      "title": "Belge Dönüştür",
+      "subtitle": "Word, OpenDocument, RTF ve düz metin formatları arasında dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert Document",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "convert-presentation": {
+      "id": "convert-presentation",
+      "category": "doc-convert",
+      "name": "Sunum Dönüştür",
+      "title": "Sunum Dönüştür",
+      "subtitle": "PowerPoint ve OpenDocument sunum formatları arasında dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert Presentation",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "convert-spreadsheet": {
+      "id": "convert-spreadsheet",
+      "category": "doc-convert",
+      "name": "Hesap Tablosu Dönüştür",
+      "title": "Hesap Tablosu Dönüştür",
+      "subtitle": "Excel, OpenDocument ve CSV formatları arasında dönüştür. Çok sayfalı çalışma kitapları CSV'ye yalnızca ilk sayfayı aktarır.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert Spreadsheet",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "convert-video": {
+      "id": "convert-video",
+      "category": "video-convert",
+      "name": "Video Dönüştür",
+      "title": "Video Dönüştür",
+      "subtitle": "Videoları MP4, MOV ve WebM arasında dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "create-zip": {
+      "id": "create-zip",
+      "category": "archives",
+      "name": "ZIP Oluştur",
+      "title": "ZIP Oluştur",
+      "subtitle": "Birden fazla dosyayı tek bir ZIP arşivinde paketle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Create ZIP",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "crop": {
+      "id": "crop",
+      "category": "essentials",
+      "name": "Kırp",
+      "title": "Kırp",
+      "subtitle": "Serbest kırpma, en-boy oranı şablonları, şekil kırpma",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop image to crop",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "crop-pdf": {
+      "id": "crop-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF Kırp",
+      "title": "PDF Kırp",
+      "subtitle": "Tüm sayfaları tek tip kenar boşluğuyla kırp",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Crop PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "crop-video": {
+      "id": "crop-video",
+      "category": "video-edit",
+      "name": "Video Kırp",
+      "title": "Video Kırp",
+      "subtitle": "Videodan bir bölge kırp",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Crop Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "csv-excel": {
+      "id": "csv-excel",
+      "category": "data",
+      "name": "CSV - Excel",
+      "title": "CSV - Excel",
+      "subtitle": "CSV ile Excel (XLSX) arasında çift yönlü dönüştürme yap",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to CSV to Excel",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "csv-json": {
+      "id": "csv-json",
+      "category": "data",
+      "name": "CSV - JSON",
+      "title": "CSV - JSON",
+      "subtitle": "CSV ile JSON arasında çift yönlü dönüştürme yap",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to CSV to JSON",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "duotone": {
+      "id": "duotone",
+      "category": "adjustments",
+      "name": "Çift Ton",
+      "title": "Çift Ton",
+      "subtitle": "Özel gölge ve aydınlık renkleriyle çift tonlu efekt uygula",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Duotone",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "edit-metadata": {
+      "id": "edit-metadata",
+      "category": "optimization",
+      "name": "Meta Veri Düzenle",
+      "title": "Meta Veri Düzenle",
+      "subtitle": "EXIF, IPTC, XMP, GPS, anahtar kelimeler ve tarihleri düzenleyin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Edit Metadata",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "embed-subtitles": {
+      "id": "embed-subtitles",
+      "category": "video-subtitles",
+      "name": "Altyazı Göm",
+      "title": "Altyazı Göm",
+      "subtitle": "Video kapsayıcısına altyazı parçası ekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Embed Subtitles",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "enhance-faces": {
+      "id": "enhance-faces",
+      "category": "enhance",
+      "name": "Yüz İyileştirme",
+      "title": "Yüz İyileştirme",
+      "subtitle": "AI ile yüzleri onarın ve iyileştirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Face Enhancement",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "eps-to-jpg": {
+      "id": "eps-to-jpg",
+      "category": "format",
+      "name": "EPS - JPG",
+      "title": "EPS - JPG",
+      "subtitle": "EPS dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to EPS to JPG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "eps-to-pdf": {
+      "id": "eps-to-pdf",
+      "category": "format",
+      "name": "EPS - PDF",
+      "title": "EPS - PDF",
+      "subtitle": "EPS dosyasını çevrimiçi PDF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to EPS to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "eps-to-png": {
+      "id": "eps-to-png",
+      "category": "format",
+      "name": "EPS - PNG",
+      "title": "EPS - PNG",
+      "subtitle": "EPS dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to EPS to PNG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "eps-to-svg": {
+      "id": "eps-to-svg",
+      "category": "format",
+      "name": "EPS - SVG",
+      "title": "EPS - SVG",
+      "subtitle": "EPS dosyasını çevrimiçi SVG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to EPS to SVG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "epub-convert": {
+      "id": "epub-convert",
+      "category": "doc-convert",
+      "name": "EPUB Dönüştür",
+      "title": "EPUB Dönüştür",
+      "subtitle": "EPUB'u PDF, DOCX, HTML veya Markdown'a dönüştür. Kitaptaki uzak kaynaklar getirilmez.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert EPUB",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "erase-object": {
+      "id": "erase-object",
+      "category": "enhance",
+      "name": "Nesne Silici",
+      "title": "Nesne Silici",
+      "subtitle": "İstenmeyen nesneleri AI ile kaldırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Object Eraser",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "excel-to-csv": {
+      "id": "excel-to-csv",
+      "category": "format",
+      "name": "Excel - CSV",
+      "title": "Excel - CSV",
+      "subtitle": "Excel dosyasını çevrimiçi CSV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "excel-to-pdf": {
+      "id": "excel-to-pdf",
+      "category": "doc-convert",
+      "name": "Excel'den PDF'e",
+      "title": "Excel'den PDF'e",
+      "subtitle": "Hesap tablolarını PDF'e dönüştür. Geniş sayfalar birden fazla sayfaya bölünebilir.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop XLSX to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "extract-audio": {
+      "id": "extract-audio",
+      "category": "audio-edit",
+      "name": "Ses Çıkar",
+      "title": "Ses Çıkar",
+      "subtitle": "Videodan ses parçasını çıkar",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Extract Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "extract-pages": {
+      "id": "extract-pages",
+      "category": "pdf-organize",
+      "name": "Sayfa Çıkar",
+      "title": "Sayfa Çıkar",
+      "subtitle": "Seçili sayfaları yeni bir PDF'e çıkar",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Extract Pages",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "extract-subtitles": {
+      "id": "extract-subtitles",
+      "category": "video-subtitles",
+      "name": "Altyazı Çıkar",
+      "title": "Altyazı Çıkar",
+      "subtitle": "Videodan altyazı parçasını SRT dosyası olarak çıkar",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Extract Subtitles",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "extract-zip": {
+      "id": "extract-zip",
+      "category": "archives",
+      "name": "ZIP Çıkar",
+      "title": "ZIP Çıkar",
+      "subtitle": "ZIP arşivinden dosyaları bomba korumalı olarak güvenle çıkar. Tek dosyalı arşivler dosyayı doğrudan döndürür.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Extract ZIP",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "fade-audio": {
+      "id": "fade-audio",
+      "category": "audio-edit",
+      "name": "Ses Geçişi",
+      "title": "Ses Geçişi",
+      "subtitle": "Sese açılma ve kapanma efekti ekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Fade Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "favicon": {
+      "id": "favicon",
+      "category": "optimization",
+      "name": "Favicon Oluşturucu",
+      "title": "Favicon Oluşturucu",
+      "subtitle": "Tüm Favicon ve uygulama simgesi boyutlarını oluşturun",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Favicon Generator",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "find-duplicates": {
+      "id": "find-duplicates",
+      "category": "utilities",
+      "name": "Yinelenenleri Bul",
+      "title": "Yinelenenleri Bul",
+      "subtitle": "Yinelenen ve neredeyse aynı görüntüleri tespit edin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Find Duplicates",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "flac-to-mp3": {
+      "id": "flac-to-mp3",
+      "category": "format",
+      "name": "FLAC - MP3",
+      "title": "FLAC - MP3",
+      "subtitle": "FLAC dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop FLAC to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "flatten-pdf": {
+      "id": "flatten-pdf",
+      "category": "pdf-edit",
+      "name": "PDF Düzleştir",
+      "title": "PDF Düzleştir",
+      "subtitle": "Formları ve açıklamaları sayfa içeriğine sabitle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Flatten PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-to-jpg": {
+      "id": "gif-to-jpg",
+      "category": "format",
+      "name": "GIF - JPG",
+      "title": "GIF - JPG",
+      "subtitle": "GIF dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF to JPG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-to-mov": {
+      "id": "gif-to-mov",
+      "category": "format",
+      "name": "GIF - MOV",
+      "title": "GIF - MOV",
+      "subtitle": "GIF dosyasını çevrimiçi MOV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF to MOV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-to-mp4": {
+      "id": "gif-to-mp4",
+      "category": "format",
+      "name": "GIF - MP4",
+      "title": "GIF - MP4",
+      "subtitle": "GIF dosyasını çevrimiçi MP4 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop GIF to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-to-pdf": {
+      "id": "gif-to-pdf",
+      "category": "format",
+      "name": "GIF - PDF",
+      "title": "GIF - PDF",
+      "subtitle": "GIF dosyasını çevrimiçi PDF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-to-png": {
+      "id": "gif-to-png",
+      "category": "format",
+      "name": "GIF - PNG",
+      "title": "GIF - PNG",
+      "subtitle": "GIF dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF to PNG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-to-video": {
+      "id": "gif-to-video",
+      "category": "video-convert",
+      "name": "GIF'ten Videoya",
+      "title": "GIF'ten Videoya",
+      "subtitle": "Animasyonlu GIF'i MP4 veya WebM videoya dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF to Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-to-webm": {
+      "id": "gif-to-webm",
+      "category": "format",
+      "name": "GIF - WEBM",
+      "title": "GIF - WEBM",
+      "subtitle": "GIF dosyasını çevrimiçi WEBM biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF to WEBM",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-tools": {
+      "id": "gif-tools",
+      "category": "format",
+      "name": "GIF Araçları",
+      "title": "GIF Araçları",
+      "subtitle": "Animasyonlu GIF dosyalarını boyutlandırın, optimize edin, hızını değiştirin, ters çevirin, kareleri çıkarın ve döndürün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF Tools",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "gif-webp": {
+      "id": "gif-webp",
+      "category": "format",
+      "name": "GIF/WebP Dönüştürücü",
+      "title": "GIF/WebP Dönüştürücü",
+      "subtitle": "Animasyonlu GIF'i WebP'ye ve tersine, tüm kareleri koruyarak dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to GIF/WebP Converter",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "grayscale-pdf": {
+      "id": "grayscale-pdf",
+      "category": "pdf-optimize",
+      "name": "Gri Tonlamalı PDF",
+      "title": "Gri Tonlamalı PDF",
+      "subtitle": "Tüm renkleri gri tonlamaya dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Grayscale PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "heic-to-avif": {
+      "id": "heic-to-avif",
+      "category": "format",
+      "name": "HEIC - AVIF",
+      "title": "HEIC - AVIF",
+      "subtitle": "HEIC dosyasını çevrimiçi AVIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to HEIC to AVIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "heic-to-jpg": {
+      "id": "heic-to-jpg",
+      "category": "format",
+      "name": "HEIC - JPG",
+      "title": "HEIC - JPG",
+      "subtitle": "HEIC dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop HEIC files here",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "heic-to-pdf": {
+      "id": "heic-to-pdf",
+      "category": "format",
+      "name": "HEIC - PDF",
+      "title": "HEIC - PDF",
+      "subtitle": "HEIC dosyasını çevrimiçi PDF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to HEIC to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "heic-to-png": {
+      "id": "heic-to-png",
+      "category": "format",
+      "name": "HEIC - PNG",
+      "title": "HEIC - PNG",
+      "subtitle": "HEIC dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to HEIC to PNG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "histogram": {
+      "id": "histogram",
+      "category": "utilities",
+      "name": "Histogram",
+      "title": "Histogram",
+      "subtitle": "Görselden RGB histogram grafiği oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop histogram to analyze",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "html-to-image": {
+      "id": "html-to-image",
+      "category": "utilities",
+      "name": "HTML'den Görsele",
+      "title": "HTML'den Görsele",
+      "subtitle": "Web sayfalarını yüksek kaliteli görseller olarak yakala",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to HTML to Image",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "html-to-pdf": {
+      "id": "html-to-pdf",
+      "category": "doc-convert",
+      "name": "HTML'den PDF'e",
+      "title": "HTML'den PDF'e",
+      "subtitle": "HTML dosyasını PDF'e dönüştür. Gizlilik için uzak kaynaklar devre dışıdır.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to HTML to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ico-to-png": {
+      "id": "ico-to-png",
+      "category": "format",
+      "name": "ICO to PNG",
+      "title": "ICO to PNG",
+      "subtitle": "Convert ICO to PNG online. Fast, free, private, no signup.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to ICO to PNG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "image-enhancement": {
+      "id": "image-enhancement",
+      "category": "enhance",
+      "name": "Görüntü İyileştirme",
+      "title": "Görüntü İyileştirme",
+      "subtitle": "Akıllı pozlama, kontrast, renk ve keskinlik düzeltmesiyle tek tıkla otomatik iyileştirme",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Image Enhancement",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "image-pad": {
+      "id": "image-pad",
+      "category": "layout",
+      "name": "Görsel Dolgu",
+      "title": "Görsel Dolgu",
+      "subtitle": "Görseli düz renk arka planla hedef en-boy oranına doldur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Image Pad",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "image-to-base64": {
+      "id": "image-to-base64",
+      "category": "utilities",
+      "name": "Görüntüden Base64",
+      "title": "Görüntüden Base64",
+      "subtitle": "Görüntüleri HTML, CSS ve daha fazlasına gömmek için Base64 dizelerine dönüştürün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop image to encode",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "image-to-pdf": {
+      "id": "image-to-pdf",
+      "category": "optimization",
+      "name": "Görüntüden PDF",
+      "title": "Görüntüden PDF",
+      "subtitle": "Görüntüleri tek bir PDF belgesinde birleştirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop images to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "images-to-video": {
+      "id": "images-to-video",
+      "category": "video-effects",
+      "name": "Görsellerden Video",
+      "title": "Görsellerden Video",
+      "subtitle": "Bir dizi görselden slayt gösterisi videosu oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Images to Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "info": {
+      "id": "info",
+      "category": "utilities",
+      "name": "Görüntü Bilgisi",
+      "title": "Görüntü Bilgisi",
+      "subtitle": "Tüm meta verileri ve görüntü özelliklerini görüntüleyin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Image Info",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-avif": {
+      "id": "jpg-to-avif",
+      "category": "format",
+      "name": "JPG - AVIF",
+      "title": "JPG - AVIF",
+      "subtitle": "JPG dosyasını çevrimiçi AVIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JPG to AVIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-eps": {
+      "id": "jpg-to-eps",
+      "category": "format",
+      "name": "JPG - EPS",
+      "title": "JPG - EPS",
+      "subtitle": "JPG dosyasını çevrimiçi EPS biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JPG to EPS",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-gif": {
+      "id": "jpg-to-gif",
+      "category": "format",
+      "name": "JPG - GIF",
+      "title": "JPG - GIF",
+      "subtitle": "JPG dosyasını çevrimiçi GIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JPG to GIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-pdf": {
+      "id": "jpg-to-pdf",
+      "category": "format",
+      "name": "JPG - PDF",
+      "title": "JPG - PDF",
+      "subtitle": "JPG dosyasını çevrimiçi PDF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JPG to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-png": {
+      "id": "jpg-to-png",
+      "category": "format",
+      "name": "JPG - PNG",
+      "title": "JPG - PNG",
+      "subtitle": "JPG dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop JPG to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-svg": {
+      "id": "jpg-to-svg",
+      "category": "format",
+      "name": "JPG - SVG",
+      "title": "JPG - SVG",
+      "subtitle": "JPG dosyasını çevrimiçi SVG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JPG to SVG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-tiff": {
+      "id": "jpg-to-tiff",
+      "category": "format",
+      "name": "JPG - TIFF",
+      "title": "JPG - TIFF",
+      "subtitle": "JPG dosyasını çevrimiçi TIFF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JPG to TIFF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "jpg-to-webp": {
+      "id": "jpg-to-webp",
+      "category": "format",
+      "name": "JPG - WebP",
+      "title": "JPG - WebP",
+      "subtitle": "JPG dosyasını çevrimiçi WebP biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JPG to WebP",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "json-xml": {
+      "id": "json-xml",
+      "category": "data",
+      "name": "JSON - XML",
+      "title": "JSON - XML",
+      "subtitle": "JSON ile XML arasında çift yönlü dönüştürme yap",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to JSON to XML",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "linearize-pdf": {
+      "id": "linearize-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF Web Optimizasyonu",
+      "title": "PDF Web Optimizasyonu",
+      "subtitle": "Hızlı web görüntüleme için PDF'i doğrusallaştır",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Web-Optimize PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "loop-video": {
+      "id": "loop-video",
+      "category": "video-edit",
+      "name": "Loop Video",
+      "title": "Loop Video",
+      "subtitle": "Online Loop Video tool for video files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Loop Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "lqip-placeholder": {
+      "id": "lqip-placeholder",
+      "category": "utilities",
+      "name": "LQIP Yer Tutucu",
+      "title": "LQIP Yer Tutucu",
+      "subtitle": "Base64 veri URI'li küçük, düşük kaliteli yer tutucu görsel oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to LQIP Placeholder",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "m4a-to-mp3": {
+      "id": "m4a-to-mp3",
+      "category": "format",
+      "name": "M4A - MP3",
+      "title": "M4A - MP3",
+      "subtitle": "M4A dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop M4A to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "m4a-to-wav": {
+      "id": "m4a-to-wav",
+      "category": "format",
+      "name": "M4A - WAV",
+      "title": "M4A - WAV",
+      "subtitle": "M4A dosyasını çevrimiçi WAV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to M4A to WAV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "markdown-to-docx": {
+      "id": "markdown-to-docx",
+      "category": "doc-convert",
+      "name": "Markdown'dan Word'e",
+      "title": "Markdown'dan Word'e",
+      "subtitle": "Markdown dosyasını Word belgesine (DOCX) dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Markdown to Word",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "markdown-to-html": {
+      "id": "markdown-to-html",
+      "category": "doc-convert",
+      "name": "Markdown'dan HTML'e",
+      "title": "Markdown'dan HTML'e",
+      "subtitle": "Markdown dosyasını bağımsız HTML sayfasına dönüştür. Kaynaktaki uzak görseller çıktıda olduğu gibi bırakılır.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop MD to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "markdown-to-pdf": {
+      "id": "markdown-to-pdf",
+      "category": "doc-convert",
+      "name": "Markdown'dan PDF'e",
+      "title": "Markdown'dan PDF'e",
+      "subtitle": "Markdown dosyasını stillenmiş PDF'e dönüştür. Gizlilik için uzak kaynaklar devre dışıdır.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Markdown to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "meme-generator": {
+      "id": "meme-generator",
+      "category": "watermark",
+      "name": "Meme Oluşturucu",
+      "title": "Meme Oluşturucu",
+      "subtitle": "Popüler şablonlar veya kendi görüntülerinizle Meme oluşturun. Özelleştirilebilir yazı tipleri, renkler ve konumlandırma ile klasik Impact tarzı metin.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop meme to create",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "merge-audio": {
+      "id": "merge-audio",
+      "category": "audio-effects",
+      "name": "Ses Birleştir",
+      "title": "Ses Birleştir",
+      "subtitle": "Birden fazla ses dosyasını tek dosyada birleştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Merge Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "merge-csvs": {
+      "id": "merge-csvs",
+      "category": "data",
+      "name": "CSV Birleştir",
+      "title": "CSV Birleştir",
+      "subtitle": "Eşleşen sütunlara sahip birden fazla CSV veya TSV dosyasını birleştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Merge CSVs",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "merge-pdf": {
+      "id": "merge-pdf",
+      "category": "pdf-organize",
+      "name": "PDF Birleştir",
+      "title": "PDF Birleştir",
+      "subtitle": "Birden fazla PDF'i tek dosyada birleştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Merge PDFs",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "merge-videos": {
+      "id": "merge-videos",
+      "category": "video-effects",
+      "name": "Videoları Birleştir",
+      "title": "Videoları Birleştir",
+      "subtitle": "Birden fazla video klibi tek dosyada birleştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Merge Videos",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mkv-to-avi": {
+      "id": "mkv-to-avi",
+      "category": "format",
+      "name": "MKV - AVI",
+      "title": "MKV - AVI",
+      "subtitle": "MKV dosyasını çevrimiçi AVI biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MKV to AVI",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mkv-to-gif": {
+      "id": "mkv-to-gif",
+      "category": "format",
+      "name": "MKV - GIF",
+      "title": "MKV - GIF",
+      "subtitle": "MKV dosyasını çevrimiçi GIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MKV to GIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mkv-to-mov": {
+      "id": "mkv-to-mov",
+      "category": "format",
+      "name": "MKV - MOV",
+      "title": "MKV - MOV",
+      "subtitle": "MKV dosyasını çevrimiçi MOV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MKV to MOV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mkv-to-mp3": {
+      "id": "mkv-to-mp3",
+      "category": "format",
+      "name": "MKV - MP3",
+      "title": "MKV - MP3",
+      "subtitle": "MKV dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MKV to MP3",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mkv-to-mp4": {
+      "id": "mkv-to-mp4",
+      "category": "format",
+      "name": "MKV - MP4",
+      "title": "MKV - MP4",
+      "subtitle": "MKV dosyasını çevrimiçi MP4 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop MKV to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mov-to-avi": {
+      "id": "mov-to-avi",
+      "category": "format",
+      "name": "MOV - AVI",
+      "title": "MOV - AVI",
+      "subtitle": "MOV dosyasını çevrimiçi AVI biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MOV to AVI",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mov-to-gif": {
+      "id": "mov-to-gif",
+      "category": "format",
+      "name": "MOV - GIF",
+      "title": "MOV - GIF",
+      "subtitle": "MOV dosyasını çevrimiçi GIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MOV to GIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mov-to-mp3": {
+      "id": "mov-to-mp3",
+      "category": "format",
+      "name": "MOV - MP3",
+      "title": "MOV - MP3",
+      "subtitle": "MOV dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MOV to MP3",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mov-to-mp4": {
+      "id": "mov-to-mp4",
+      "category": "format",
+      "name": "MOV - MP4",
+      "title": "MOV - MP4",
+      "subtitle": "MOV dosyasını çevrimiçi MP4 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop MOV to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mov-to-wav": {
+      "id": "mov-to-wav",
+      "category": "format",
+      "name": "MOV - WAV",
+      "title": "MOV - WAV",
+      "subtitle": "MOV dosyasını çevrimiçi WAV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MOV to WAV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp3-to-wav": {
+      "id": "mp3-to-wav",
+      "category": "format",
+      "name": "MP3 - WAV",
+      "title": "MP3 - WAV",
+      "subtitle": "MP3 dosyasını çevrimiçi WAV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop MP3 to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp4-to-avi": {
+      "id": "mp4-to-avi",
+      "category": "format",
+      "name": "MP4 - AVI",
+      "title": "MP4 - AVI",
+      "subtitle": "MP4 dosyasını çevrimiçi AVI biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MP4 to AVI",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp4-to-gif": {
+      "id": "mp4-to-gif",
+      "category": "format",
+      "name": "MP4 - GIF",
+      "title": "MP4 - GIF",
+      "subtitle": "MP4 dosyasını çevrimiçi GIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MP4 to GIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp4-to-mov": {
+      "id": "mp4-to-mov",
+      "category": "format",
+      "name": "MP4 - MOV",
+      "title": "MP4 - MOV",
+      "subtitle": "MP4 dosyasını çevrimiçi MOV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MP4 to MOV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp4-to-mp3": {
+      "id": "mp4-to-mp3",
+      "category": "format",
+      "name": "MP4 - MP3",
+      "title": "MP4 - MP3",
+      "subtitle": "MP4 dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop MP4 to extract audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp4-to-ogg": {
+      "id": "mp4-to-ogg",
+      "category": "format",
+      "name": "MP4 - OGG",
+      "title": "MP4 - OGG",
+      "subtitle": "MP4 dosyasını çevrimiçi OGG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MP4 to OGG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp4-to-wav": {
+      "id": "mp4-to-wav",
+      "category": "format",
+      "name": "MP4 - WAV",
+      "title": "MP4 - WAV",
+      "subtitle": "MP4 dosyasını çevrimiçi WAV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MP4 to WAV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mp4-to-webm": {
+      "id": "mp4-to-webm",
+      "category": "format",
+      "name": "MP4 - WEBM",
+      "title": "MP4 - WEBM",
+      "subtitle": "MP4 dosyasını çevrimiçi WEBM biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to MP4 to WEBM",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "mute-video": {
+      "id": "mute-video",
+      "category": "video-edit",
+      "name": "Videoyu Sessize Al",
+      "title": "Videoyu Sessize Al",
+      "subtitle": "Videodan ses parçasını kaldır",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Mute Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "noise-reduction": {
+      "id": "noise-reduction",
+      "category": "audio-edit",
+      "name": "Gürültü Azaltma",
+      "title": "Gürültü Azaltma",
+      "subtitle": "FFT tabanlı gürültü temizlemeyle arka plan gürültüsünü azalt",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Noise Reduction",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "noise-removal": {
+      "id": "noise-removal",
+      "category": "enhance",
+      "name": "Gürültü Giderme",
+      "title": "Gürültü Giderme",
+      "subtitle": "AI destekli gürültü ve grenli yapı giderme",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Noise Removal",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "normalize-audio": {
+      "id": "normalize-audio",
+      "category": "audio-edit",
+      "name": "Ses Normalleştir",
+      "title": "Ses Normalleştir",
+      "subtitle": "Yüksekliği yayın standardı seviyelerine dengele",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "nup-pdf": {
+      "id": "nup-pdf",
+      "category": "pdf-optimize",
+      "name": "Yaprak Başına Çok Sayfa (N-up)",
+      "title": "Yaprak Başına Çok Sayfa (N-up)",
+      "subtitle": "Tek sayfaya birden fazla sayfa yerleştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to N-up PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ocr": {
+      "id": "ocr",
+      "category": "doc-convert",
+      "name": "Görüntüden Metin Çıkarma (OCR)",
+      "title": "Görüntüden Metin Çıkarma (OCR)",
+      "subtitle": "AI destekli doğrulukla görüntülerden metin çıkarın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop text to extract",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ocr-pdf": {
+      "id": "ocr-pdf",
+      "category": "doc-convert",
+      "name": "PDF'den Metin Çıkarma (OCR)",
+      "title": "PDF'den Metin Çıkarma (OCR)",
+      "subtitle": "AI destekli OCR ile PDF belgelerinden metin çıkarma",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PDF OCR",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ogg-to-mp3": {
+      "id": "ogg-to-mp3",
+      "category": "format",
+      "name": "OGG - MP3",
+      "title": "OGG - MP3",
+      "subtitle": "OGG dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop OGG to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ogg-to-wav": {
+      "id": "ogg-to-wav",
+      "category": "format",
+      "name": "OGG - WAV",
+      "title": "OGG - WAV",
+      "subtitle": "OGG dosyasını çevrimiçi WAV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to OGG to WAV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "optimize-for-web": {
+      "id": "optimize-for-web",
+      "category": "optimization",
+      "name": "Web İçin Optimize Et",
+      "title": "Web İçin Optimize Et",
+      "subtitle": "Biçim dönüştürme, kalite kontrolü ve canlı önizleme ile web için görüntü optimizasyonu",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Optimize for Web",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "organize-pdf": {
+      "id": "organize-pdf",
+      "category": "pdf-organize",
+      "name": "PDF Düzenle",
+      "title": "PDF Düzenle",
+      "subtitle": "Sayfaları belirli bir sırayla yeniden düzenle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Organize PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "passport-photo": {
+      "id": "passport-photo",
+      "category": "utilities",
+      "name": "Vesikalık Fotoğraf",
+      "title": "Vesikalık Fotoğraf",
+      "subtitle": "Otomatik yüz algılama ile devlet standartlarına uygun pasaport, vize ve kimlik fotoğrafları oluşturun",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop passport to crop",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-metadata": {
+      "id": "pdf-metadata",
+      "category": "doc-convert",
+      "name": "PDF Meta Verisi",
+      "title": "PDF Meta Verisi",
+      "subtitle": "PDF belge meta verilerini oku ve yaz",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop metadata to edit",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-page-numbers": {
+      "id": "pdf-page-numbers",
+      "category": "pdf-edit",
+      "name": "PDF Sayfa Numaraları",
+      "title": "PDF Sayfa Numaraları",
+      "subtitle": "Her sayfaya sayfa numarası ekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PDF Page Numbers",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-excel": {
+      "id": "pdf-to-excel",
+      "category": "doc-convert",
+      "name": "PDF to Excel",
+      "title": "PDF to Excel",
+      "subtitle": "Online PDF to Excel converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop tables to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-html": {
+      "id": "pdf-to-html",
+      "category": "doc-convert",
+      "name": "PDF to HTML",
+      "title": "PDF to HTML",
+      "subtitle": "Online PDF to HTML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PDF to HTML",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-image": {
+      "id": "pdf-to-image",
+      "category": "pdf-organize",
+      "name": "PDF'den Görüntü",
+      "title": "PDF'den Görüntü",
+      "subtitle": "PDF sayfalarını görüntüye dönüştürün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop pages to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-jpg": {
+      "id": "pdf-to-jpg",
+      "category": "format",
+      "name": "PDF - JPG",
+      "title": "PDF - JPG",
+      "subtitle": "PDF dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-png": {
+      "id": "pdf-to-png",
+      "category": "format",
+      "name": "PDF - PNG",
+      "title": "PDF - PNG",
+      "subtitle": "PDF dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-ppt": {
+      "id": "pdf-to-ppt",
+      "category": "doc-convert",
+      "name": "PDF to PowerPoint",
+      "title": "PDF to PowerPoint",
+      "subtitle": "Online PDF to PPT converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop slides to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-text": {
+      "id": "pdf-to-text",
+      "category": "doc-convert",
+      "name": "PDF'den Metne",
+      "title": "PDF'den Metne",
+      "subtitle": "PDF'den düz metin çıkar",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PDF to Text",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-tiff": {
+      "id": "pdf-to-tiff",
+      "category": "format",
+      "name": "PDF - TIFF",
+      "title": "PDF - TIFF",
+      "subtitle": "PDF dosyasını çevrimiçi TIFF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PDF to TIFF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-word": {
+      "id": "pdf-to-word",
+      "category": "doc-convert",
+      "name": "PDF'den Word'e",
+      "title": "PDF'den Word'e",
+      "subtitle": "Metin tabanlı PDF'ler için idealdir; taranmış sayfalar OCR gerektirir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop PDF to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdf-to-xml": {
+      "id": "pdf-to-xml",
+      "category": "doc-convert",
+      "name": "PDF to XML",
+      "title": "PDF to XML",
+      "subtitle": "Online PDF to XML tool for PDF files — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PDF to XML",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pdfa-convert": {
+      "id": "pdfa-convert",
+      "category": "pdf-optimize",
+      "name": "PDF/A Dönüştür",
+      "title": "PDF/A Dönüştür",
+      "subtitle": "Arşiv formatı PDF/A-2'ye dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PDF/A Convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "perspective-crop": {
+      "id": "perspective-crop",
+      "category": "essentials",
+      "name": "Perspective Crop",
+      "title": "Perspective Crop",
+      "subtitle": "4-point perspective warp and document scanner for askew photos",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Yamuk belgeyi düzeltmek için buraya bırakın",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pitch-shift": {
+      "id": "pitch-shift",
+      "category": "audio-edit",
+      "name": "Perde Kaydırma",
+      "title": "Perde Kaydırma",
+      "subtitle": "Hızı değiştirmeden perdeyi yarım ton olarak yükseltin veya alçalt",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Pitch Shift",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "pixelate": {
+      "id": "pixelate",
+      "category": "adjustments",
+      "name": "Pikselleştirme",
+      "title": "Pikselleştirme",
+      "subtitle": "Tüm görsele veya belirli bir bölgeye pikselleştirme efekti uygula",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Pixelate",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-avif": {
+      "id": "png-to-avif",
+      "category": "format",
+      "name": "PNG - AVIF",
+      "title": "PNG - AVIF",
+      "subtitle": "PNG dosyasını çevrimiçi AVIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG to AVIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-eps": {
+      "id": "png-to-eps",
+      "category": "format",
+      "name": "PNG - EPS",
+      "title": "PNG - EPS",
+      "subtitle": "PNG dosyasını çevrimiçi EPS biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG to EPS",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-gif": {
+      "id": "png-to-gif",
+      "category": "format",
+      "name": "PNG - GIF",
+      "title": "PNG - GIF",
+      "subtitle": "PNG dosyasını çevrimiçi GIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG to GIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-jpg": {
+      "id": "png-to-jpg",
+      "category": "format",
+      "name": "PNG - JPG",
+      "title": "PNG - JPG",
+      "subtitle": "PNG dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop PNG to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-pdf": {
+      "id": "png-to-pdf",
+      "category": "format",
+      "name": "PNG - PDF",
+      "title": "PNG - PDF",
+      "subtitle": "PNG dosyasını çevrimiçi PDF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-svg": {
+      "id": "png-to-svg",
+      "category": "format",
+      "name": "PNG - SVG",
+      "title": "PNG - SVG",
+      "subtitle": "PNG dosyasını çevrimiçi SVG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG to SVG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-tiff": {
+      "id": "png-to-tiff",
+      "category": "format",
+      "name": "PNG - TIFF",
+      "title": "PNG - TIFF",
+      "subtitle": "PNG dosyasını çevrimiçi TIFF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG to TIFF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "png-to-webp": {
+      "id": "png-to-webp",
+      "category": "format",
+      "name": "PNG - WebP",
+      "title": "PNG - WebP",
+      "subtitle": "PNG dosyasını çevrimiçi WebP biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG to WebP",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "powerpoint-to-pdf": {
+      "id": "powerpoint-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint'ten PDF'e",
+      "title": "PowerPoint'ten PDF'e",
+      "subtitle": "Sunumları PDF'e dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PowerPoint to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ppt-to-pdf": {
+      "id": "ppt-to-pdf",
+      "category": "doc-convert",
+      "name": "PowerPoint to PDF",
+      "title": "PowerPoint to PDF",
+      "subtitle": "Online PPTX to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop PPTX to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "protect-pdf": {
+      "id": "protect-pdf",
+      "category": "pdf-security",
+      "name": "PDF Koru",
+      "title": "PDF Koru",
+      "subtitle": "Parola koruması ekle (AES-256 şifreleme)",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Protect PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "psd-to-jpg": {
+      "id": "psd-to-jpg",
+      "category": "format",
+      "name": "PSD - JPG",
+      "title": "PSD - JPG",
+      "subtitle": "PSD dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PSD to JPG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "psd-to-png": {
+      "id": "psd-to-png",
+      "category": "format",
+      "name": "PSD - PNG",
+      "title": "PSD - PNG",
+      "subtitle": "PSD dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PSD to PNG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "psd-to-svg": {
+      "id": "psd-to-svg",
+      "category": "format",
+      "name": "PSD - SVG",
+      "title": "PSD - SVG",
+      "subtitle": "PSD dosyasını çevrimiçi SVG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PSD to SVG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "qr-generate": {
+      "id": "qr-generate",
+      "category": "utilities",
+      "name": "QR Kod Oluşturucu",
+      "title": "QR Kod Oluşturucu",
+      "subtitle": "Özel renkler, desenler ve logolarla stilize QR kodlar oluşturun",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to QR Code Generator",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "raw-to-jpg": {
+      "id": "raw-to-jpg",
+      "category": "format",
+      "name": "RAW to JPG",
+      "title": "RAW to JPG",
+      "subtitle": "Convert RAW to JPG online. Fast, free, private, no signup.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to RAW to JPG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "raw-to-png": {
+      "id": "raw-to-png",
+      "category": "format",
+      "name": "RAW to PNG",
+      "title": "RAW to PNG",
+      "subtitle": "Convert RAW to PNG online. Fast, free, private, no signup.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to RAW to PNG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "red-eye-removal": {
+      "id": "red-eye-removal",
+      "category": "enhance",
+      "name": "Kırmızı Göz Giderme",
+      "title": "Kırmızı Göz Giderme",
+      "subtitle": "Flaşlı fotoğraflarda AI destekli kırmızı göz algılama ve düzeltme",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Red Eye Removal",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "redact-pdf": {
+      "id": "redact-pdf",
+      "category": "pdf-edit",
+      "name": "PDF Karala",
+      "title": "PDF Karala",
+      "subtitle": "Metin ifadelerini kalıcı olarak kaldır (doğrulanmış gerçek karalama)",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Redact PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "remove-background": {
+      "id": "remove-background",
+      "category": "enhance",
+      "name": "Arka Plan Kaldır",
+      "title": "Arka Plan Kaldır",
+      "subtitle": "AI destekli arka plan kaldırma",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Remove Background",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "remove-gif-background": {
+      "id": "remove-gif-background",
+      "category": "enhance",
+      "name": "Remove Gif Background",
+      "title": "Remove Gif Background",
+      "subtitle": "Online Remove GIF Background tool for GIF images — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Remove GIF Background",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "remove-pages": {
+      "id": "remove-pages",
+      "category": "pdf-organize",
+      "name": "Sayfa Kaldır",
+      "title": "Sayfa Kaldır",
+      "subtitle": "PDF'den belirli sayfaları sil",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Remove Pages",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "repair-pdf": {
+      "id": "repair-pdf",
+      "category": "pdf-optimize",
+      "name": "PDF Onar",
+      "title": "PDF Onar",
+      "subtitle": "Hasarlı veya bozuk bir PDF'i onarmayı dene",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Repair PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "replace-audio": {
+      "id": "replace-audio",
+      "category": "video-effects",
+      "name": "Ses Değiştir",
+      "title": "Ses Değiştir",
+      "subtitle": "Videonun ses parçasını başka bir dosyayla değiştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Replace Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "replace-color": {
+      "id": "replace-color",
+      "category": "adjustments",
+      "name": "Renk Değiştir ve Ters Çevir",
+      "title": "Renk Değiştir ve Ters Çevir",
+      "subtitle": "Belirli renkleri değiştirin veya ters çevirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Replace & Invert Color",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "resize": {
+      "id": "resize",
+      "category": "essentials",
+      "name": "Boyutlandır",
+      "title": "Boyutlandır",
+      "subtitle": "Piksel, yüzde veya sosyal medya şablonlarıyla boyutlandırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop image to resize",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "resize-video": {
+      "id": "resize-video",
+      "category": "video-edit",
+      "name": "Video Boyutlandır",
+      "title": "Video Boyutlandır",
+      "subtitle": "Videoyu yeni bir çözünürlüğe veya hazır boyuta ölçekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Resize Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "restore-photo": {
+      "id": "restore-photo",
+      "category": "enhance",
+      "name": "Fotoğraf Restorasyonu",
+      "title": "Fotoğraf Restorasyonu",
+      "subtitle": "Eski fotoğraflardaki çizikleri, yırtıkları ve hasarları AI ile onarın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Photo Restoration",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "reverse-audio": {
+      "id": "reverse-audio",
+      "category": "audio-edit",
+      "name": "Sesi Ters Oynat",
+      "title": "Sesi Ters Oynat",
+      "subtitle": "Sesi geriye doğru oynat",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Reverse Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "reverse-video": {
+      "id": "reverse-video",
+      "category": "video-edit",
+      "name": "Videoyu Ters Oynat",
+      "title": "Videoyu Ters Oynat",
+      "subtitle": "Bir video klibi geriye doğru oynat",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Reverse Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "ringtone-maker": {
+      "id": "ringtone-maker",
+      "category": "audio-convert",
+      "name": "Zil Sesi Oluşturucu",
+      "title": "Zil Sesi Oluşturucu",
+      "subtitle": "Herhangi bir ses dosyasından zil sesi klibi oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Ringtone Maker",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "rotate": {
+      "id": "rotate",
+      "category": "essentials",
+      "name": "Döndür ve Çevir",
+      "title": "Döndür ve Çevir",
+      "subtitle": "Görüntüleri döndürün, çevirin ve düzeltin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop image to rotate",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "rotate-pdf": {
+      "id": "rotate-pdf",
+      "category": "pdf-edit",
+      "name": "PDF Döndür",
+      "title": "PDF Döndür",
+      "subtitle": "PDF'deki sayfaları döndür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Rotate PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "rotate-video": {
+      "id": "rotate-video",
+      "category": "video-edit",
+      "name": "Video Döndür",
+      "title": "Video Döndür",
+      "subtitle": "Videoyu döndür veya çevir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Rotate Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "sharpening": {
+      "id": "sharpening",
+      "category": "adjustments",
+      "name": "Keskinleştirme",
+      "title": "Keskinleştirme",
+      "subtitle": "Uyarlanabilir, unsharp mask ve yüksek geçiş keskinleştirme; şablonlarla",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Sharpening",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "sign-pdf": {
+      "id": "sign-pdf",
+      "category": "pdf-edit",
+      "name": "Sign Pdf",
+      "title": "Sign Pdf",
+      "subtitle": "Online Sign PDF tool that runs directly in your browser without software install. Add drawn, typed, or image signatures and download your signed PDF. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Sign PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "silence-removal": {
+      "id": "silence-removal",
+      "category": "audio-edit",
+      "name": "Sessizlik Kaldırma",
+      "title": "Sessizlik Kaldırma",
+      "subtitle": "Sesteki sessiz bölümleri kaldır",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Silence Removal",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "smart-crop": {
+      "id": "smart-crop",
+      "category": "enhance",
+      "name": "Akıllı Kırpma",
+      "title": "Akıllı Kırpma",
+      "subtitle": "Konu, yüz veya kenarlık tabanlı akıllı kırpma",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Smart Crop",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "split": {
+      "id": "split",
+      "category": "layout",
+      "name": "Görüntü Bölme",
+      "title": "Görüntü Bölme",
+      "subtitle": "Canlı önizleme ile görüntüleri ızgara karelerine veya piksel boyutuna göre bölün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Image Splitting",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "split-audio": {
+      "id": "split-audio",
+      "category": "audio-effects",
+      "name": "Ses Böl",
+      "title": "Ses Böl",
+      "subtitle": "Sesi zamana, eşit parçalara veya sessizlik algılamasına göre böl",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Split Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "split-csv": {
+      "id": "split-csv",
+      "category": "data",
+      "name": "CSV Böl",
+      "title": "CSV Böl",
+      "subtitle": "CSV'yi satır sayısına göre daha küçük dosyalara böl",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Split CSV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "split-pdf": {
+      "id": "split-pdf",
+      "category": "pdf-organize",
+      "name": "PDF Böl",
+      "title": "PDF Böl",
+      "subtitle": "Sayfaları çıkar veya parçalara böl",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Split PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "sprite-sheet": {
+      "id": "sprite-sheet",
+      "category": "layout",
+      "name": "Sprite Sayfası",
+      "title": "Sprite Sayfası",
+      "subtitle": "Birden fazla görseli tek bir sprite sayfası ızgarasında birleştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Sprite Sheet",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "stabilize-video": {
+      "id": "stabilize-video",
+      "category": "video-effects",
+      "name": "Video Stabilizasyonu",
+      "title": "Video Stabilizasyonu",
+      "subtitle": "Çift geçişli stabilizasyonla kamera titremesini azalt",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Stabilize Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "stitch": {
+      "id": "stitch",
+      "category": "layout",
+      "name": "Birleştir / Ekle",
+      "title": "Birleştir / Ekle",
+      "subtitle": "Görüntüleri yan yana, üst üste veya ızgara olarak birleştirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Stitch / Combine",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "strip-metadata": {
+      "id": "strip-metadata",
+      "category": "optimization",
+      "name": "Meta Veri Kaldır",
+      "title": "Meta Veri Kaldır",
+      "subtitle": "EXIF, GPS ve kamera bilgilerini kaldırın",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Remove Metadata",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "svg-to-jpg": {
+      "id": "svg-to-jpg",
+      "category": "format",
+      "name": "SVG - JPG",
+      "title": "SVG - JPG",
+      "subtitle": "SVG dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to SVG to JPG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "svg-to-png": {
+      "id": "svg-to-png",
+      "category": "format",
+      "name": "SVG - PNG",
+      "title": "SVG - PNG",
+      "subtitle": "SVG dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop SVG to render",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "svg-to-raster": {
+      "id": "svg-to-raster",
+      "category": "format",
+      "name": "SVG'den Raster",
+      "title": "SVG'den Raster",
+      "subtitle": "SVG'yi özel ölçek ve DPI ile PNG, JPEG, WebP, AVIF, TIFF, GIF veya HEIF'e dönüştürün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to SVG to Raster",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "text-overlay": {
+      "id": "text-overlay",
+      "category": "watermark",
+      "name": "Metin Kaplaması",
+      "title": "Metin Kaplaması",
+      "subtitle": "Görüntülere biçimlendirilmiş metin ekleyin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Text Overlay",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "tiff-to-jpg": {
+      "id": "tiff-to-jpg",
+      "category": "format",
+      "name": "TIFF - JPG",
+      "title": "TIFF - JPG",
+      "subtitle": "TIFF dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop TIFF to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "tiff-to-pdf": {
+      "id": "tiff-to-pdf",
+      "category": "format",
+      "name": "TIFF - PDF",
+      "title": "TIFF - PDF",
+      "subtitle": "TIFF dosyasını çevrimiçi PDF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to TIFF to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "tiff-to-png": {
+      "id": "tiff-to-png",
+      "category": "format",
+      "name": "TIFF - PNG",
+      "title": "TIFF - PNG",
+      "subtitle": "TIFF dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to TIFF to PNG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "tiff-to-svg": {
+      "id": "tiff-to-svg",
+      "category": "format",
+      "name": "TIFF - SVG",
+      "title": "TIFF - SVG",
+      "subtitle": "TIFF dosyasını çevrimiçi SVG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to TIFF to SVG",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "to-epub": {
+      "id": "to-epub",
+      "category": "doc-convert",
+      "name": "EPUB'a Dönüştür",
+      "title": "EPUB'a Dönüştür",
+      "subtitle": "Word, Markdown, HTML veya düz metin dosyalarını EPUB'a dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Convert to EPUB",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "transcribe-audio": {
+      "id": "transcribe-audio",
+      "category": "audio-convert",
+      "name": "Ses Transkripsiyonu",
+      "title": "Ses Transkripsiyonu",
+      "subtitle": "Yapay zeka destekli transkripsiyon ile konuşmayı metne dönüştürün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Transcribe Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "transparency-fixer": {
+      "id": "transparency-fixer",
+      "category": "enhance",
+      "name": "PNG Saydamlık Düzeltici",
+      "title": "PNG Saydamlık Düzeltici",
+      "subtitle": "Sahte saydam PNG dosyalarını tek tıkla düzeltin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to PNG Transparency Fixer",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "trim-audio": {
+      "id": "trim-audio",
+      "category": "audio-edit",
+      "name": "Ses Kes",
+      "title": "Ses Kes",
+      "subtitle": "Ses dosyasından bir bölüm kes",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Trim Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "trim-video": {
+      "id": "trim-video",
+      "category": "video-edit",
+      "name": "Video Kes",
+      "title": "Video Kes",
+      "subtitle": "Videodan bir klip kes",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Trim Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "txt-to-pdf": {
+      "id": "txt-to-pdf",
+      "category": "doc-convert",
+      "name": "Text to PDF",
+      "title": "Text to PDF",
+      "subtitle": "Online TXT to PDF converter — processed over HTTPS with no software install. Uploaded and output files are auto-deleted after about 1 hour. Daily free quota included.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop TXT to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "unlock-pdf": {
+      "id": "unlock-pdf",
+      "category": "pdf-security",
+      "name": "PDF Kilidini Aç",
+      "title": "PDF Kilidini Aç",
+      "subtitle": "PDF'den parola korumasını kaldır",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Unlock PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "upscale": {
+      "id": "upscale",
+      "category": "enhance",
+      "name": "Görüntü Büyütme",
+      "title": "Görüntü Büyütme",
+      "subtitle": "AI süper çözünürlük iyileştirmesi",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop photo to upscale 4x",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "vectorize": {
+      "id": "vectorize",
+      "category": "format",
+      "name": "Görüntüden SVG",
+      "title": "Görüntüden SVG",
+      "subtitle": "Görüntüleri ölçeklenebilir vektör grafiklerine dönüştürün",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop image to vectorize",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "video-color": {
+      "id": "video-color",
+      "category": "video-edit",
+      "name": "Video Renk",
+      "title": "Video Renk",
+      "subtitle": "Parlaklık, kontrast, doygunluk ve gamma ayarla",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Video Color",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "video-loudnorm": {
+      "id": "video-loudnorm",
+      "category": "video-edit",
+      "name": "Ses Normalleştirme",
+      "title": "Ses Normalleştirme",
+      "subtitle": "Video ses seviyesini yayın standardına normalleştir",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Normalize Audio",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "video-metadata": {
+      "id": "video-metadata",
+      "category": "video-metadata",
+      "name": "Video Meta Verilerini Temizle",
+      "title": "Video Meta Verilerini Temizle",
+      "subtitle": "Videodan meta verileri temizle ve bulunanları raporla",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Clean Video Metadata",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "video-speed": {
+      "id": "video-speed",
+      "category": "video-edit",
+      "name": "Video Hızı",
+      "title": "Video Hızı",
+      "subtitle": "Videoyu hızlandır veya yavaşlat",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop speed to adjust",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "video-to-frames": {
+      "id": "video-to-frames",
+      "category": "video-convert",
+      "name": "Videodan Kareler",
+      "title": "Videodan Kareler",
+      "subtitle": "Videodan kareleri ZIP içinde görsel olarak çıkar",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Video to Frames",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "video-to-gif": {
+      "id": "video-to-gif",
+      "category": "video-convert",
+      "name": "Videodan GIF",
+      "title": "Videodan GIF",
+      "subtitle": "Bir video klipten animasyonlu GIF oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop video to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "video-to-webp": {
+      "id": "video-to-webp",
+      "category": "video-convert",
+      "name": "Videodan WebP",
+      "title": "Videodan WebP",
+      "subtitle": "Video klibi animasyonlu WebP görseline dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Video to WebP",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "vignette": {
+      "id": "vignette",
+      "category": "adjustments",
+      "name": "Vinyet",
+      "title": "Vinyet",
+      "subtitle": "Ayarlanabilir yoğunluk ve renkle vinyet efekti ekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Vignette",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "volume-adjust": {
+      "id": "volume-adjust",
+      "category": "audio-edit",
+      "name": "Ses Seviyesi Ayarla",
+      "title": "Ses Seviyesi Ayarla",
+      "subtitle": "Ses seviyesini sabit kazançla artır veya azalt",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Volume Adjust",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "watermark-image": {
+      "id": "watermark-image",
+      "category": "watermark",
+      "name": "Görüntü Filigranı",
+      "title": "Görüntü Filigranı",
+      "subtitle": "Logoyu filigran olarak yerleştirin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Image Watermark",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "watermark-pdf": {
+      "id": "watermark-pdf",
+      "category": "pdf-edit",
+      "name": "PDF Filigran",
+      "title": "PDF Filigran",
+      "subtitle": "Her sayfaya metin filigranı ekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Watermark PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "watermark-text": {
+      "id": "watermark-text",
+      "category": "watermark",
+      "name": "Metin Filigranı",
+      "title": "Metin Filigranı",
+      "subtitle": "Metin filigranı ekleyin",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Text Watermark",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "watermark-video": {
+      "id": "watermark-video",
+      "category": "video-effects",
+      "name": "Videoya Filigran",
+      "title": "Videoya Filigran",
+      "subtitle": "Video karelerine metin filigranı ekle",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Watermark Video",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "wav-to-mp3": {
+      "id": "wav-to-mp3",
+      "category": "format",
+      "name": "WAV - MP3",
+      "title": "WAV - MP3",
+      "subtitle": "WAV dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop WAV to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "waveform-image": {
+      "id": "waveform-image",
+      "category": "audio-effects",
+      "name": "Dalga Formu Görseli",
+      "title": "Dalga Formu Görseli",
+      "subtitle": "PNG görsel olarak dalga formu görselleştirmesi oluştur",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to Waveform Image",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webm-to-mov": {
+      "id": "webm-to-mov",
+      "category": "format",
+      "name": "WEBM - MOV",
+      "title": "WEBM - MOV",
+      "subtitle": "WEBM dosyasını çevrimiçi MOV biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to WEBM to MOV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webm-to-mp3": {
+      "id": "webm-to-mp3",
+      "category": "format",
+      "name": "WEBM - MP3",
+      "title": "WEBM - MP3",
+      "subtitle": "WEBM dosyasını çevrimiçi MP3 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to WEBM to MP3",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webm-to-mp4": {
+      "id": "webm-to-mp4",
+      "category": "format",
+      "name": "WEBM - MP4",
+      "title": "WEBM - MP4",
+      "subtitle": "WEBM dosyasını çevrimiçi MP4 biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to WEBM to MP4",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webp-to-avif": {
+      "id": "webp-to-avif",
+      "category": "format",
+      "name": "WebP - AVIF",
+      "title": "WebP - AVIF",
+      "subtitle": "WebP dosyasını çevrimiçi AVIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to WebP to AVIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webp-to-gif": {
+      "id": "webp-to-gif",
+      "category": "format",
+      "name": "WebP - GIF",
+      "title": "WebP - GIF",
+      "subtitle": "WebP dosyasını çevrimiçi GIF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to WebP to GIF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webp-to-jpg": {
+      "id": "webp-to-jpg",
+      "category": "format",
+      "name": "WebP - JPG",
+      "title": "WebP - JPG",
+      "subtitle": "WebP dosyasını çevrimiçi JPG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webp-to-pdf": {
+      "id": "webp-to-pdf",
+      "category": "format",
+      "name": "WebP - PDF",
+      "title": "WebP - PDF",
+      "subtitle": "WebP dosyasını çevrimiçi PDF biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to WebP to PDF",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "webp-to-png": {
+      "id": "webp-to-png",
+      "category": "format",
+      "name": "WebP - PNG",
+      "title": "WebP - PNG",
+      "subtitle": "WebP dosyasını çevrimiçi PNG biçimine dönüştürün. Hızlı, ücretsiz ve gizli.",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop WebP to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "word-to-pdf": {
+      "id": "word-to-pdf",
+      "category": "doc-convert",
+      "name": "Word'den PDF'e",
+      "title": "Word'den PDF'e",
+      "subtitle": "Word belgelerini PDF'e dönüştür",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop DOCX to convert",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "xml-to-csv": {
+      "id": "xml-to-csv",
+      "category": "data",
+      "name": "XML'den CSV'ye",
+      "title": "XML'den CSV'ye",
+      "subtitle": "XML'deki tekrarlayan öğeleri CSV tablosuna çıkar",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to XML to CSV",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    },
+    "yaml-json": {
+      "id": "yaml-json",
+      "category": "data",
+      "name": "YAML / JSON",
+      "title": "YAML / JSON",
+      "subtitle": "YAML ile JSON arasında çift yönlü dönüştürme yap",
+      "badge": "Kurulumsuz · Sunucuya Yükleme Yok",
+      "cta": "Drop files to YAML / JSON",
+      "engineBadge": "%100 Cihaz İçi Yerel Motor",
+      "differentiatorsHeadline": "SnapCut Yerel Motor Neden Bulut Araçlarından Üstündür"
+    }
+  },
+  "eeatTemplates": {
+    "pipeline": [
+      {
+        "step": "01",
+        "title": "Quick File Load in Browser",
+        "detail": "Loads your file quickly in the browser to prepare it for processing over HTTPS."
+      },
+      {
+        "step": "02",
+        "title": "Header & Metadata Inspection",
+        "detail": "Parses codec, resolution, DPI, or document structure locally before initializing workers."
+      },
+      {
+        "step": "03",
+        "title": "Fast Web Processing Engine",
+        "detail": "Runs optimized media encoding and processing engines for consistent output quality."
+      },
+      {
+        "step": "04",
+        "title": "Balanced Quality Calibration",
+        "detail": "Preserves color profiles, alpha channels, vectors, and crisp edge fidelity automatically."
+      },
+      {
+        "step": "05",
+        "title": "1-Click Direct File Download",
+        "detail": "Prepares the processed file for direct download without watermarks."
+      }
+    ],
+    "differentiators": [
+      {
+        "id": "privacy",
+        "tabLabel": "HTTPS & 1h Auto-Delete",
+        "title": "HTTPS Transfer — Auto-Deleted After ~1 Hour",
+        "legacyWay": "Uploads sensitive photos, videos, or PDFs to remote cloud servers with retention risks.",
+        "snapcutWay": "Processes files over HTTPS and auto-deletes uploaded and output files after ~1 hour.",
+        "badge": "no permanent server storage"
+      },
+      {
+        "id": "speed",
+        "tabLabel": "Fast Web Workflow",
+        "title": "Fast Web Processing Without Software Install",
+        "legacyWay": "Waits for slow file uploads, server queues, and download throttles.",
+        "snapcutWay": "Runs streamlined media pipelines with no desktop software required.",
+        "badge": "Fast Web Engine"
+      },
+      {
+        "id": "quality",
+        "tabLabel": "Pro Quality & Free",
+        "title": "No Watermarks, No Paywalls, Full Resolution",
+        "legacyWay": "Limits free users to low resolution, daily caps, or forced watermarks.",
+        "snapcutWay": "Outputs clean, full-resolution results free of watermarks or mandatory signups.",
+        "badge": "No Watermark"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are my files uploaded to a server when using {toolName}?",
+        "a": "Most tools send files to SNAP CUT servers over HTTPS for processing. Uploaded and output files are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially. Only Perspective Crop, QR Generator, and Sign PDF run entirely in your browser (Background Removal tries WebGPU first and falls back to the server)."
+      },
+      {
+        "q": "Is {toolName} free without watermarks?",
+        "a": "Yes. SNAP CUT does not add watermarks or promotional logos to your output files."
+      },
+      {
+        "q": "Does {toolName} work on Windows, Mac, and mobile browsers?",
+        "a": "Yes. It runs directly in modern Chrome, Safari, Edge, and Firefox browsers without installing software."
+      },
+      {
+        "q": "Is image, video, or audio quality preserved during processing?",
+        "a": "Our encoding pipeline aims to preserve original detail and clarity according to the selected format and quality settings."
+      },
+      {
+        "q": "Are there usage or batch processing limits?",
+        "a": "Free usage includes a daily limit, and PRO unlocks expanded daily usage, batch processing with ZIP downloads, and ad-free downloads."
+      },
+      {
+        "q": "Do I need an internet connection to use {toolName}?",
+        "a": "Yes. Most tools process files on SNAP CUT servers, so an active internet connection is required."
+      },
+      {
+        "q": "How long are my uploaded and output files kept?",
+        "a": "Uploaded and output files sent to our servers are stored for approximately 1 hour to provide downloads and then automatically deleted sequentially."
+      },
+      {
+        "q": "Which tools process files entirely inside my browser?",
+        "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
+      }
+    ]
+  }
+}
