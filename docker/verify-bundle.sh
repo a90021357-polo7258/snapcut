@@ -36,6 +36,7 @@ export U2NET_HOME="${MODELS_PATH}/rembg"
 export PYTHONPATH="/app/packages/ai/python"
 export SNAPOTTER_GPU=0
 export CUDA_VISIBLE_DEVICES=""
+export PYTHONFAULTHANDLER=1
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -68,6 +69,16 @@ dump_err() {
     echo "--- last ${lines} lines of ${err_file} ---" >&2
     tail -n "${lines}" "${err_file}" >&2
   fi
+}
+
+describe_exit_code() {
+  local rc="$1"
+  case "${rc}" in
+    124) echo "${rc} (시간 초과)" ;;
+    139) echo "${rc} (충돌(segfault))" ;;
+    134) echo "${rc} (abort)" ;;
+    *)   echo "${rc}" ;;
+  esac
 }
 
 check_imports() {
@@ -188,7 +199,17 @@ case "${BUNDLE_ID}" in
     # closure. Importing them here (not just paddleocr) catches a numpy-2.x-ABI
     # strand on the numpy==1.26.4 base; the "numpy.dtype size changed" class
     # that a paddleocr-only import misses because paddle lazy-loads them.
-    check_imports "paddleocr paddle scipy sklearn"
+    if ldconfig -p 2>/dev/null | grep -q "libcuda\.so\.1"; then
+      check_imports "paddleocr paddle scipy sklearn"
+    else
+      echo "GPU 없음: paddle import 생략 (앱은 Tesseract 로 전환)"
+      check_imports "paddleocr scipy sklearn"
+      if run_python -c "import importlib.util, sys; sys.exit(0 if importlib.util.find_spec('paddle') else 1)"; then
+        pass "paddle package installed (find_spec)"
+      else
+        fail "paddle package not found (find_spec)" 2
+      fi
+    fi
     ;;
   transcription)
     check_imports "faster_whisper"
@@ -211,10 +232,11 @@ smoke_background_removal() {
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-rembg.png"
   local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
-  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/remove_bg.py" "${input}" "${output}" 2>"${err_file}" || true
+  local rc=0
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/remove_bg.py" "${input}" "${output}" 2>"${err_file}" || rc=$?
   if [[ ! -f "${output}" || ! -s "${output}" ]]; then
     dump_err "${err_file}" 40
-    fail "remove_bg output missing or empty" 3
+    fail "remove_bg output missing or empty (exit $(describe_exit_code "${rc}"))" 3
   fi
   # Verify it's a valid PNG (check magic bytes)
   if ! run_python -c "
@@ -225,7 +247,7 @@ if magic[:4] != b'\\x89PNG':
     sys.exit(1)
 "; then
     dump_err "${err_file}" 40
-    fail "remove_bg output is not a valid PNG" 3
+    fail "remove_bg output is not a valid PNG (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "remove_bg produced valid PNG output"
 }
@@ -235,10 +257,11 @@ smoke_face_detection() {
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-faces.png"
   local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
-  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/detect_faces.py" "${input}" "${output}" 2>"${err_file}" || true
+  local rc=0
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/detect_faces.py" "${input}" "${output}" 2>"${err_file}" || rc=$?
   if [[ ! -f "${output}" ]]; then
     dump_err "${err_file}" 40
-    fail "detect_faces output missing" 3
+    fail "detect_faces output missing (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "detect_faces produced output"
 }
@@ -260,13 +283,15 @@ img.save('${input}')
   for model in ddcolor opencv; do
     local output="/tmp/verify-smoke-color-${model}.png"
     local err_file="/tmp/verify-smoke-${BUNDLE_ID}-${model}.err"
-    if ! timeout 300 "${PYTHON}" "${AI_SCRIPTS}/colorize.py" "${input}" "${output}" "{\"model\":\"${model}\"}" 2>"${err_file}"; then
+    local rc=0
+    timeout 300 "${PYTHON}" "${AI_SCRIPTS}/colorize.py" "${input}" "${output}" "{\"model\":\"${model}\"}" 2>"${err_file}" || rc=$?
+    if [[ "${rc}" -ne 0 ]]; then
       dump_err "${err_file}" 40
-      fail "colorize (${model}) failed" 3
+      fail "colorize (${model}) failed (exit $(describe_exit_code "${rc}"))" 3
     fi
     if [[ ! -f "${output}" || ! -s "${output}" ]]; then
       dump_err "${err_file}" 40
-      fail "colorize (${model}) output missing or empty" 3
+      fail "colorize (${model}) output missing or empty (exit $(describe_exit_code "${rc}"))" 3
     fi
     if ! run_python -c "
 import sys
@@ -295,10 +320,11 @@ smoke_upscale_enhance() {
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-upscale.png"
   local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
-  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/upscale.py" "${input}" "${output}" '{"scale":2}' 2>"${err_file}" || true
+  local rc=0
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/upscale.py" "${input}" "${output}" '{"scale":2}' 2>"${err_file}" || rc=$?
   if [[ ! -f "${output}" || ! -s "${output}" ]]; then
     dump_err "${err_file}" 40
-    fail "upscale output missing or empty" 3
+    fail "upscale output missing or empty (exit $(describe_exit_code "${rc}"))" 3
   fi
   if ! run_python -c "
 from PIL import Image
@@ -310,7 +336,7 @@ if out.width <= inp.width or out.height <= inp.height:
 print(f'  Upscale: {inp.size} -> {out.size}')
 "; then
     dump_err "${err_file}" 40
-    fail "upscale output dimensions not larger than input" 3
+    fail "upscale output dimensions not larger than input (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "upscale produced larger output"
 }
@@ -320,10 +346,11 @@ smoke_photo_restoration() {
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local output="/tmp/verify-smoke-restore.png"
   local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
-  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/restore.py" "${input}" "${output}" 2>"${err_file}" || true
+  local rc=0
+  timeout 300 "${PYTHON}" "${AI_SCRIPTS}/restore.py" "${input}" "${output}" 2>"${err_file}" || rc=$?
   if [[ ! -f "${output}" || ! -s "${output}" ]]; then
     dump_err "${err_file}" 40
-    fail "restore output missing or empty" 3
+    fail "restore output missing or empty (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "restore produced output"
 }
@@ -344,7 +371,8 @@ img.save('${input}')
 " 2>/dev/null
   local result
   local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
-  result="$(timeout 300 "${PYTHON}" "${AI_SCRIPTS}/ocr.py" "${input}" '{"quality":"balanced","enhance":false}' 2>"${err_file}")" || result=""
+  local rc=0
+  result="$(timeout 300 "${PYTHON}" "${AI_SCRIPTS}/ocr.py" "${input}" '{"quality":"balanced","enhance":false}' 2>"${err_file}")" || rc=$?
   # Check stdout JSON has success=true and non-empty text
   if ! echo "${result}" | run_python -c "
 import json, sys
@@ -356,10 +384,13 @@ text = data.get('text', '')
 if not text.strip():
     print('OCR returned empty text', file=sys.stderr)
     sys.exit(1)
+engine = data.get('engine')
+if engine:
+    print(f'  OCR engine: {engine}')
 print(f'  OCR text: {text[:80]}')
 "; then
     dump_err "${err_file}" 40
-    fail "OCR smoke test assertion failed" 3
+    fail "OCR smoke test assertion failed (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "ocr returned valid result"
 }
@@ -369,7 +400,8 @@ smoke_transcription() {
   [[ -f "$input" ]] || fail "Fixture missing: $input" 3
   local result
   local err_file="/tmp/verify-smoke-${BUNDLE_ID}.err"
-  result="$(timeout 300 "${PYTHON}" "${AI_SCRIPTS}/transcribe.py" "${input}" 2>"${err_file}")" || result=""
+  local rc=0
+  result="$(timeout 300 "${PYTHON}" "${AI_SCRIPTS}/transcribe.py" "${input}" 2>"${err_file}")" || rc=$?
   # Check stdout JSON has success=true and non-empty segments
   if ! echo "${result}" | run_python -c "
 import json, sys
@@ -384,7 +416,9 @@ if not segments:
 print(f'  Transcription segments: {len(segments)}')
 "; then
     dump_err "${err_file}" 40
-    fail "Transcription smoke test assertion failed" 3
+    echo "--- pip list (onnxruntime/ctranslate2/faster-whisper/av) ---" >&2
+    "${PYTHON}" -m pip list 2>/dev/null | grep -iE 'onnxruntime|ctranslate2|faster-whisper|av' >&2 || true
+    fail "Transcription smoke test assertion failed (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "transcribe returned valid result"
 }
