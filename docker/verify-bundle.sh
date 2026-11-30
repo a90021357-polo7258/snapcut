@@ -390,6 +390,8 @@ if engine:
 print(f'  OCR text: {text[:80]}')
 "; then
     dump_err "${err_file}" 40
+    echo "--- ocr stdout ---" >&2
+    printf '%s\n' "${result:0:2000}" >&2
     fail "OCR smoke test assertion failed (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "ocr returned valid result"
@@ -416,8 +418,14 @@ if not segments:
 print(f'  Transcription segments: {len(segments)}')
 "; then
     dump_err "${err_file}" 40
+    echo "--- transcribe stdout ---" >&2
+    printf '%s\n' "${result:0:2000}" >&2
     echo "--- pip list (onnxruntime/ctranslate2/faster-whisper/av) ---" >&2
     "${PYTHON}" -m pip list 2>/dev/null | grep -iE 'onnxruntime|ctranslate2|faster-whisper|av' >&2 || true
+    echo "--- transcription diagnostics ---" >&2
+    timeout 120 "${PYTHON}" -c "import onnxruntime as o; print(o.__version__, o.get_available_providers())" >&2 || true
+    timeout 120 "${PYTHON}" -c "from faster_whisper.vad import get_vad_model; get_vad_model(); print('VAD OK')" >&2 || true
+    timeout 120 "${PYTHON}" -c "import ctranslate2; print(ctranslate2.__version__, ctranslate2.get_cuda_device_count())" >&2 || true
     fail "Transcription smoke test assertion failed (exit $(describe_exit_code "${rc}"))" 3
   fi
   pass "transcribe returned valid result"
