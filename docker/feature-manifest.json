@@ -15,8 +15,8 @@
     "scikit-image==0.24.0",
     "pandas==2.2.2"
   ],
-  "bundleRepo": "",
-  "bundlesPublished": false,
+  "bundleRepo": "jigwon/feature-bundles",
+  "bundlesPublished": true,
   "bundles": {
     "background-removal": {
       "name": "Background Removal",
@@ -24,15 +24,15 @@
       "estimatedSize": "4-5 GB",
       "archives": {
         "amd64-gpu": {
-          "file": "v2.0.0/background-removal-amd64-gpu.tar.gz",
-          "sha256": "a1dfbdd5862fd32c7719ca79b0c7e4b76a327330a5991ddad98a2761abca10cb",
-          "compressedSize": 4808242472,
+          "file": "v1.0.0/background-removal-amd64-gpu.tar.gz",
+          "sha256": "3f3c5b10eef9952763da619eaeb80c162679da0c0f3099855724ebf0cf3f1f08",
+          "compressedSize": 4029835613,
           "extractedSize": 0
         },
         "arm64-cpu": {
-          "file": "v2.0.0/background-removal-arm64-cpu.tar.gz",
-          "sha256": "cbb570b81bfd740dd05e265dd8c93ade53a9f41fdd30cc8b3fbc47a8daa824af",
-          "compressedSize": 4631430295,
+          "file": "v1.0.0/background-removal-arm64-cpu.tar.gz",
+          "sha256": "d36597e55f8b516440f8d3fe8225ff5044a0222936b5c7088f4d3d96b5ddef3f",
+          "compressedSize": 3738369043,
           "extractedSize": 0
         }
       },
@@ -110,16 +110,16 @@
       "estimatedSize": "200-300 MB",
       "archives": {
         "amd64-gpu": {
-          "file": "v2.0.0/face-detection-amd64-gpu.tar.gz",
-          "sha256": "0ee28b86dac88c60e005604ba0595746f455ec97f08d0c8307ba9b57e131bc7f",
-          "compressedSize": 75358868,
-          "extractedSize": 209838080
+          "file": "v1.0.0/face-detection-amd64-gpu.tar.gz",
+          "sha256": "1fa2ae2e7dde89719eb207e4d991cc9b13065539bb16b233c1e0ecc2952b8e30",
+          "compressedSize": 108309602,
+          "extractedSize": 0
         },
         "arm64-cpu": {
-          "file": "v2.0.0/face-detection-arm64-cpu.tar.gz",
-          "sha256": "8ad922514aba1721de154d370f9335f78c5ce5aceade5b19515e0192d4367909",
-          "compressedSize": 222878753,
-          "extractedSize": 704276480
+          "file": "v1.0.0/face-detection-arm64-cpu.tar.gz",
+          "sha256": "bfec646e62b1fe4b959097b2130325f93c617c8d6ee53dc96f3c69c9036324f4",
+          "compressedSize": 100140150,
+          "extractedSize": 0
         }
       },
       "packages": {
@@ -156,16 +156,16 @@
       "estimatedSize": "1-2 GB",
       "archives": {
         "amd64-gpu": {
-          "file": "v2.0.0/object-eraser-colorize-amd64-gpu.tar.gz",
-          "sha256": "a3f6cd2eca9e5dd907497d0d58ca5f6532887bb748e4062de0f4fb9815782c31",
-          "compressedSize": 1545472964,
-          "extractedSize": 2249379840
+          "file": "v1.0.0/object-eraser-colorize-amd64-gpu.tar.gz",
+          "sha256": "f620865d043151f3964f06f4713dce0f3ad2ea44db39c9a512bf9c353653316d",
+          "compressedSize": 1482319972,
+          "extractedSize": 0
         },
         "arm64-cpu": {
-          "file": "v2.0.0/object-eraser-colorize-arm64-cpu.tar.gz",
-          "sha256": "252c0b4fc4ca6f807b2b93038a98469323d906d5c4d75df88e9f47497d30e67c",
-          "compressedSize": 1263259968,
-          "extractedSize": 1464884023
+          "file": "v1.0.0/object-eraser-colorize-arm64-cpu.tar.gz",
+          "sha256": "1a505d413c974cc8e14bba33362999190bdcb33a1524922c00ee72cd6969f4ca",
+          "compressedSize": 1203756162,
+          "extractedSize": 0
         }
       },
       "packages": {
@@ -214,16 +214,16 @@
       "estimatedSize": "4-5 GB",
       "archives": {
         "amd64-gpu": {
-          "file": "v2.0.0/upscale-enhance-amd64-gpu.tar.gz",
-          "sha256": "b725a0b18a8295cb87e15f79b31c294f1de98101dedd76389728300a8d377a15",
-          "compressedSize": 5358573124,
-          "extractedSize": 8406943960
+          "file": "v1.0.0/upscale-enhance-amd64-gpu.tar.gz",
+          "sha256": "0ad5c8623e052b42fd9a528f1a3ed0fca07b376d0bc452cefa9786afd89f39b1",
+          "compressedSize": 4694474449,
+          "extractedSize": 0
         },
         "arm64-cpu": {
-          "file": "v2.0.0/upscale-enhance-arm64-cpu.tar.gz",
-          "sha256": "bfb25ff1468d426ba6a125632beabece11e1afebfa6a3adefc64f7b81d7bf469",
-          "compressedSize": 2319501276,
-          "extractedSize": 3661453942
+          "file": "v1.0.0/upscale-enhance-arm64-cpu.tar.gz",
+          "sha256": "f264ac972370a3e6ada57a6cba7abbc20b967700947713b080f3d7595a88c320",
+          "compressedSize": 1532020471,
+          "extractedSize": 0
         }
       },
       "packages": {
@@ -327,16 +327,16 @@
       "estimatedSize": "800 MB - 1 GB",
       "archives": {
         "amd64-gpu": {
-          "file": "v2.0.0/photo-restoration-amd64-gpu.tar.gz",
-          "sha256": "4747953db35c71b83db19ce12cc6c591730f0cb9f64621f239db17ae3e3563fd",
-          "compressedSize": 4680254837,
-          "extractedSize": 8172949791
+          "file": "v1.0.0/photo-restoration-amd64-gpu.tar.gz",
+          "sha256": "585b95e928d9ba68e58d6fdb06125862520c9e8923b5bac9f8cec828387c26a9",
+          "compressedSize": 4688215539,
+          "extractedSize": 0
         },
         "arm64-cpu": {
-          "file": "v2.0.0/photo-restoration-arm64-cpu.tar.gz",
-          "sha256": "261a27a176b9f3e76d8cd92576b73a1c014b19e87b4f16e58ed46d17c77697c0",
-          "compressedSize": 1361837793,
-          "extractedSize": 2584214411
+          "file": "v1.0.0/photo-restoration-arm64-cpu.tar.gz",
+          "sha256": "ed27e8bd93c8a1f63a37fbdcca7cd56ded76c4aa39e4dd403754d1c8b455affe",
+          "compressedSize": 1246403016,
+          "extractedSize": 0
         }
       },
       "packages": {
@@ -446,16 +446,16 @@
       "estimatedSize": "3-4 GB",
       "archives": {
         "amd64-gpu": {
-          "file": "v2.0.0/ocr-amd64-gpu.tar.gz",
-          "sha256": "2a00a3184f6a635f1fa9ae2a6517ad740a11f9e5ff58c098d2fd369a2bb1e16b",
-          "compressedSize": 5933794814,
-          "extractedSize": 9343914078
+          "file": "v1.0.0/ocr-amd64-gpu.tar.gz",
+          "sha256": "8e95135f81ac3a010c2561b7fb4a30a8e966fad18ebeef89c34baf49cdda6e96",
+          "compressedSize": 5943329867,
+          "extractedSize": 0
         },
         "arm64-cpu": {
-          "file": "v2.0.0/ocr-arm64-cpu.tar.gz",
-          "sha256": "6868c264069dcb74c6675c0b1f58dc1c9f60d9aa4459725e3dbde07a99a6a09a",
-          "compressedSize": 1984611355,
-          "extractedSize": 3103671712
+          "file": "v1.0.0/ocr-arm64-cpu.tar.gz",
+          "sha256": "2ba88c3922871b8b38ec91afb0467d650c48030259be2b845efc8be2ca4fab65",
+          "compressedSize": 1993757399,
+          "extractedSize": 0
         }
       },
       "packages": {
@@ -539,16 +539,16 @@
       "estimatedSize": "~600 MB",
       "archives": {
         "amd64-gpu": {
-          "file": "v2.0.0/transcription-amd64-gpu.tar.gz",
-          "sha256": "3033d480c6183df66855d78c355233dbc86a754d07414e544e1df1038337c9e1",
-          "compressedSize": 559189061,
-          "extractedSize": 845987840
+          "file": "v1.0.0/transcription-amd64-gpu.tar.gz",
+          "sha256": "cbe19fb0daf6799ca0ca9834a5576174f7bebafd91d9cf0259e35b41b60de9ee",
+          "compressedSize": 559245742,
+          "extractedSize": 0
         },
         "arm64-cpu": {
-          "file": "v2.0.0/transcription-arm64-cpu.tar.gz",
-          "sha256": "07088951300dec14b80f4723a3d5bd968574ce2650259be3fd487e7abb47e120",
-          "compressedSize": 528491203,
-          "extractedSize": 741534382
+          "file": "v1.0.0/transcription-arm64-cpu.tar.gz",
+          "sha256": "e6387357ac388b759ce044917ffa45898d54e69d378db18dd43203b67d983406",
+          "compressedSize": 526971097,
+          "extractedSize": 0
         }
       },
       "packages": {
