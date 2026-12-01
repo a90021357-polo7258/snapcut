@@ -11,21 +11,22 @@ services:
       dockerfile: docker/Dockerfile
       args:
         SNAPOTTER_ANALYTICS: "on"
-    image: snapotter/snapotter:latest
+        VITE_CONTACT_EMAIL: ${VITE_CONTACT_EMAIL:-}
+        VITE_SOURCE_CODE_URL: ${VITE_SOURCE_CODE_URL:-}
+    image: snapcut:local
+    pull_policy: build
     container_name: SnapOtter
     ports:
-      # For internet-facing deployments, bind to localhost only:
-      # - "127.0.0.1:1349:1349"
-      - "${PORT:-1349}:${PORT:-1349}"
+      # 로컬 루프백 전용 바인딩 (외부 공개는 Cloudflare 터널 등 리버스 프록시로만 연결)
+      - "127.0.0.1:${PORT:-1349}:${PORT:-1349}"
     volumes:
       - SnapOtter-data:/data           # AI models, user files
       - SnapOtter-workspace:/tmp/workspace  # Temp processing (auto-cleaned)
     environment:
       - AUTH_ENABLED=true
       - DEFAULT_USERNAME=admin
-      # Set a strong password. Default is 'admin' -- CHANGE THIS for any non-local deployment.
-      # - DEFAULT_PASSWORD=your-strong-password-here
-      - DEFAULT_PASSWORD=admin
+      # 관리자 비밀번호 (운영 필수: docker/.env 에 강력한 비밀번호를 직접 설정)
+      - DEFAULT_PASSWORD=${DEFAULT_PASSWORD:?DEFAULT_PASSWORD 를 docker/.env 에 설정하세요 (관리자 비밀번호)}
       - SKIP_MUST_CHANGE_PASSWORD=${SKIP_MUST_CHANGE_PASSWORD:-false}
       - MAX_UPLOAD_SIZE_MB=${MAX_UPLOAD_SIZE_MB:-0}
       - MAX_BATCH_SIZE=${MAX_BATCH_SIZE:-0}
@@ -43,13 +44,13 @@ services:
       - TOSS_WEBHOOK_SECRET=${TOSS_WEBHOOK_SECRET:-}
       - STRIPE_SECRET_KEY=${STRIPE_SECRET_KEY:-}
       - STRIPE_WEBHOOK_SECRET=${STRIPE_WEBHOOK_SECRET:-}
-      - PAYMENT_SIGNING_SECRET=${PAYMENT_SIGNING_SECRET:-}
+      - PAYMENT_SIGNING_SECRET=${PAYMENT_SIGNING_SECRET:?PAYMENT_SIGNING_SECRET 를 docker/.env 에 설정하세요 (결제 서명 비밀키)}
       - PASS_SIGNING_SECRET=${PASS_SIGNING_SECRET:-}
       - TELEMETRY_WEBHOOK_SECRET=${TELEMETRY_WEBHOOK_SECRET:-}
       - RADAR_API_URL=${RADAR_API_URL:-http://host.docker.internal:8000}
       # 운영 서버에서는 반드시 직접 설정
-      - DATABASE_URL=postgres://${POSTGRES_USER:-snapotter}:${POSTGRES_PASSWORD:-snapotter}@postgres:5432/${POSTGRES_DB:-snapotter}
-      - REDIS_URL=redis://:${REDIS_PASSWORD:-snapotter}@redis:6379
+      - DATABASE_URL=postgres://${POSTGRES_USER:-snapotter}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD 를 docker/.env 에 설정하세요 (PostgreSQL 비밀번호)}@postgres:5432/${POSTGRES_DB:-snapotter}
+      - REDIS_URL=redis://:${REDIS_PASSWORD:?REDIS_PASSWORD 를 docker/.env 에 설정하세요 (Redis 비밀번호)}@redis:6379
       # 1.x upgrade: uncomment to import the old SQLite database on first boot;
       # re-comment after the migration succeeds.
       # - SQLITE_MIGRATE_PATH=/data/snapotter.db
@@ -124,9 +125,8 @@ services:
     container_name: SnapOtter-postgres
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-snapotter}
-      # Set a strong password -- CHANGE THIS for any non-local deployment.
       # 운영 서버에서는 반드시 직접 설정
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-snapotter}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD 를 docker/.env 에 설정하세요 (PostgreSQL 비밀번호)}
       POSTGRES_DB: ${POSTGRES_DB:-snapotter}
     volumes:
       - SnapOtter-pgdata:/var/lib/postgresql/data
@@ -148,13 +148,13 @@ services:
       --maxmemory-policy noeviction
       --maxmemory 512mb
       --appendonly yes
-      --requirepass ${REDIS_PASSWORD:-snapotter}
+      --requirepass ${REDIS_PASSWORD:?REDIS_PASSWORD 를 docker/.env 에 설정하세요 (Redis 비밀번호)}
     volumes:
       - SnapOtter-redisdata:/data
     restart: unless-stopped
     mem_limit: 1g
     healthcheck:
-      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD:-snapotter}", "--no-auth-warning", "ping"]
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD:?REDIS_PASSWORD 를 docker/.env 에 설정하세요 (Redis 비밀번호)}", "--no-auth-warning", "ping"]
       interval: 10s
       timeout: 5s
       retries: 12

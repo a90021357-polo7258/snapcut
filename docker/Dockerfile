@@ -69,6 +69,8 @@ ARG SNAPOTTER_ANALYTICS=on
 ARG SNAPOTTER_POSTHOG_PROJECT_ID=
 ARG SNAPOTTER_SENTRY_DSN=
 ARG SNAPOTTER_SENTRY_DSN_WEB=
+ARG VITE_CONTACT_EMAIL=
+ARG VITE_SOURCE_CODE_URL=
 COPY scripts/bake-analytics.mjs ./scripts/
 RUN SNAPOTTER_POSTHOG_PROJECT_ID="${SNAPOTTER_POSTHOG_PROJECT_ID}" \
     SNAPOTTER_SENTRY_DSN="${SNAPOTTER_SENTRY_DSN}" \
@@ -85,6 +87,8 @@ RUN --mount=type=cache,id=turbo-cache,target=/app/.turbo \
     SENTRY_AUTH_TOKEN="$(cat /run/secrets/sentry_auth_token 2>/dev/null || true)" \
     SENTRY_RELEASE="${SENTRY_RELEASE}" \
     VITE_SENTRY_RELEASE="${SENTRY_RELEASE}" \
+    VITE_CONTACT_EMAIL="${VITE_CONTACT_EMAIL}" \
+    VITE_SOURCE_CODE_URL="${VITE_SOURCE_CODE_URL}" \
     pnpm --filter @snapotter/web build
 
 # ============================================

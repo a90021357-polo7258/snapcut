@@ -5,7 +5,7 @@
 export const SOURCE_CODE_URL: string = (
   (import.meta.env.VITE_SOURCE_CODE_URL as string | undefined)?.trim() ||
   (import.meta.env.VITE_GITHUB_SOURCE_URL as string | undefined)?.trim() ||
-  "https://github.com/snapcut-oss/snapcut"
+  "https://github.com/a90021357-polo7258/snapcut"
 ).replace(/\/+$/, "");
 
 export const SOURCE_DOCS_URL = `${SOURCE_CODE_URL}#readme`;

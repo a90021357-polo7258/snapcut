@@ -11,6 +11,7 @@ tmp/
 .env.local
 .env.cloudflare
 .env.*
+!docker/.env.example
 .DS_Store
 .playwright/
 .playwright-mcp/
