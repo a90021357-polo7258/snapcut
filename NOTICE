@@ -32,3 +32,17 @@ Summary of prominent modifications made to the upstream SnapOtter codebase:
   attribution and source code links.
 - Added user-facing source code disclosure links in the site footer and settings
   dialog to satisfy AGPL-3.0 Section 13 (Remote Network Interaction).
+
+4. Bundled Third-Party Fonts (SIL OFL 1.1)
+------------------------------------------
+The web frontend self-hosts the following open-source fonts under the
+SIL Open Font License 1.1 (OFL-1.1):
+- Pretendard Variable (`pretendard` v1.3.9) — SIL OFL 1.1 — https://github.com/orioncactus/pretendard
+- Bricolage Grotesque (`@fontsource/bricolage-grotesque` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/bricolage-grotesque
+- Geist (`@fontsource/geist` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/geist
+- Geist Mono (`@fontsource/geist-mono` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/geist-mono
+- Inter Tight (`@fontsource/inter-tight` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/inter-tight
+- JetBrains Mono (`@fontsource/jetbrains-mono` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/jetbrains-mono
+- Fragment Mono (`@fontsource/fragment-mono` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/fragment-mono
+- Kode Mono (`@fontsource/kode-mono` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/kode-mono
+- Inter (`@fontsource/inter` v5.3.0) — SIL OFL 1.1 — https://fontsource.org/fonts/inter
