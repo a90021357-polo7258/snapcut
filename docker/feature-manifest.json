@@ -552,7 +552,7 @@
         }
       },
       "packages": {
-        "common": ["faster-whisper>=1.0.0"],
+        "common": ["faster-whisper>=1.0.0", "av>=11,<19"],
         "amd64": [],
         "arm64": ["protobuf>=4.25.3,<5"]
       },
