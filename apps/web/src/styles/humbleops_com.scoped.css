@@ -3,6 +3,10 @@
 /* Top-level rules (Fonts & Keyframes) */
 /* Fragment Mono, Kode Mono, Geist, Geist Mono, Bricolage Grotesque는 @fontsource 패키지로 사이트에 포함됨 */
 @font-face { font-family: "Geist Variable"; src: url("@fontsource/geist/files/geist-latin-400-normal.woff2") format("woff2"); font-display: swap; font-style: normal; font-weight: 400; }
+@font-face { font-family: "Geist Variable"; src: url("@fontsource/geist/files/geist-latin-500-normal.woff2") format("woff2"); font-display: swap; font-style: normal; font-weight: 500; }
+@font-face { font-family: "Geist Variable"; src: url("@fontsource/geist/files/geist-latin-600-normal.woff2") format("woff2"); font-display: swap; font-style: normal; font-weight: 600; }
+@font-face { font-family: "Geist Variable"; src: url("@fontsource/geist/files/geist-latin-700-normal.woff2") format("woff2"); font-display: swap; font-style: normal; font-weight: 700; }
+@font-face { font-family: "Geist Variable"; src: url("@fontsource/geist/files/geist-latin-900-normal.woff2") format("woff2"); font-display: swap; font-style: normal; font-weight: 900; }
 
 
 

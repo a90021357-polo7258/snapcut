@@ -4,10 +4,11 @@ const SENTRY_ORIGINS = ["https://*.ingest.us.sentry.io"];
 /**
  * Build a Content-Security-Policy header value.
  *
- * Fonts and images are self-hosted only: the docs page renders Scalar with
- * withDefaultFonts disabled (no fonts.scalar.com), and the metadata panel
- * shows GPS coordinates as text with a user-initiated map link instead of
- * auto-loading OpenStreetMap tiles.
+ * Fonts are self-hosted only: the docs page renders Scalar with
+ * withDefaultFonts disabled (no fonts.scalar.com). Images are self-hosted
+ * except example photos on tool intro pages, which load from
+ * https://images.unsplash.com. The metadata panel shows GPS coordinates as
+ * text with a user-initiated map link instead of auto-loading OpenStreetMap tiles.
  *
  * Notes on 'unsafe-inline':
  * - style-src: Required because the React SPA uses inline styles extensively

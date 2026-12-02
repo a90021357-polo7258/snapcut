@@ -172,7 +172,7 @@ export const PRIVACY_POLICY_DOC: LegalDocumentData = {
   badge: "LEGAL & PRIVACY COMPLIANCE",
   enTitle: "Privacy Policy",
   koTitle: "개인정보 처리방침",
-  lastUpdated: "2026-11-29",
+  lastUpdated: "2026-12-02",
   sections: [
     {
       id: "sec-1",
@@ -183,12 +183,14 @@ export const PRIVACY_POLICY_DOC: LegalDocumentData = {
         "1.2 Local Data Persistence: To support user preferences and workflow presets, the Service utilizes local browser storage interfaces (localStorage, sessionStorage, IndexedDB). Data stored locally remains on your device and can be cleared at any time via browser settings.",
         "1.3 Minimal Telemetry & Diagnostics: Non-payload operational telemetry and error diagnostics may be processed strictly for service stability and debugging.",
         "1.4 Payment Processing Delegation: Paid pass transactions are processed via Toss Payments (KRW), and SNAP CUT does not directly store sensitive card numbers or payment credentials.",
+        "1.5 External Example Images: Some example photos on tool introduction pages are loaded directly from Unsplash (images.unsplash.com). When this happens, your browser connects to Unsplash's servers, so your IP address and browser information may be sent to Unsplash. Files you upload are never sent to Unsplash.",
       ],
       koContent: [
         "1.1 처리 위치 및 자동 삭제 원칙: SNAP CUT의 대부분 도구는 암호화(HTTPS) 전송을 통해 SNAP CUT 서버에서 파일을 처리하며, 일부 도구(원근 보정·QR 생성·PDF 서명 등)는 이용자 브라우저 내부에서 처리됩니다. 서버에서 처리되는 업로드 및 결과 파일은 다운로드 제공을 위해 약 1시간 보관된 후 순차적으로 자동 삭제됩니다.",
         "1.2 로컬 데이터 저장 및 관리: 이용자 설정과 워크플로우 프리셋 유지를 위해 브라우저 내 로컬 저장소(localStorage, sessionStorage, IndexedDB)를 활용합니다. 해당 데이터는 이용자 기기 내에만 존재하며 브라우저 설정에서 언제든 삭제할 수 있습니다.",
         "1.3 최소한의 기술 진단 정보: 서비스 안정성 확보 및 오류 수정을 위해 파일 내용을 포함하지 않는 최소한의 비식별 진단 로그를 처리할 수 있습니다.",
         "1.4 결제 처리 위탁 고지: 유료 플랜 이용 시 결제 처리를 위해 공인 결제대행사(토스페이먼츠 등)에 결제 업무를 위탁하며, 당사는 카드번호 등 민감 결제 정보를 직접 저장하지 않습니다.",
+        "1.5 외부 예시 이미지 불러오기: 도구 소개 화면의 일부 예시 사진은 Unsplash(images.unsplash.com)에서 직접 불러옵니다. 이때 이용자의 브라우저가 Unsplash 서버에 접속하므로 IP 주소와 브라우저 정보가 Unsplash에 전달될 수 있습니다. 이용자가 올린 파일은 Unsplash로 전송되지 않습니다.",
       ],
     },
     {
