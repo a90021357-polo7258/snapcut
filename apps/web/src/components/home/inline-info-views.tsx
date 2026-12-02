@@ -1204,7 +1204,7 @@ export function InlinePrivacyView() {
           ? "개인정보 보호 원칙, 서버 처리 및 약 1시간 자동 삭제 기준 안내"
           : "Privacy principles, server processing, and automatic file retention notice"
       }
-      lastUpdated={isKo ? "2026년 11월 23일" : "2026-11-23"}
+      lastUpdated={isKo ? "2026년 12월 2일" : "2026-12-02"}
       legalDoc={PRIVACY_POLICY_DOC}
     />
   );
