@@ -8,7 +8,6 @@ import React, { useEffect, useRef, useMemo } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Zap, ShieldCheck, Layers, ShoppingBag, CheckCircle2, ArrowUpRight } from 'lucide-react';
-import './humbleops_com.scoped.css';
 import type { ToolPrecisionSpec } from '@/lib/tools_spec_registry';
 import { getLocaleShard } from '@/lib/i18n-tool-spec-overlay';
 import { getCommonDictForLocale } from '@/i18n/use-common-dict';
@@ -274,10 +273,10 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
   };
 
   return (
-    <div ref={sectionRef} className="w-full relative framer-rX6iA" data-module-id="humbleopscomsection_06">
+    <div ref={sectionRef} className="w-full relative sc-rX6iA" data-module-id="humbleopscomsection_06">
       <style>{`
         /* 1. 섹션 래퍼 및 레이아웃 */
-        [data-module-id="humbleopscomsection_06"] .framer-huwddc {
+        [data-module-id="humbleopscomsection_06"] .sc-huwddc {
           width: 100% !important;
           display: flex !important;
           justify-content: center !important;
@@ -286,7 +285,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
           padding: 56px 0 16px 0 !important;
           overflow: visible !important;
         }
-        [data-module-id="humbleopscomsection_06"] .framer-vnjqrn {
+        [data-module-id="humbleopscomsection_06"] .sc-vnjqrn {
           width: 100% !important;
           max-width: 1200px !important;
           display: flex !important;
@@ -301,7 +300,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
         }
 
         /* 2. 좌측 Sticky 고정 헤드라인 패널 */
-        [data-module-id="humbleopscomsection_06"] .framer-17ripiy {
+        [data-module-id="humbleopscomsection_06"] .sc-17ripiy {
           flex: 0 0 420px !important;
           width: 420px !important;
           position: sticky !important;
@@ -315,7 +314,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
         }
 
         /* 3. 우측 시네마틱 폴더 스택 컨테이너 */
-        [data-module-id="humbleopscomsection_06"] .framer-rd4oe4 {
+        [data-module-id="humbleopscomsection_06"] .sc-rd4oe4 {
           flex: 1 1 0px !important;
           width: 100% !important;
           max-width: 680px !important;
@@ -460,19 +459,19 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
 
         /* 반응형 모바일 분기 */
         @media (max-width: 960px) {
-          [data-module-id="humbleopscomsection_06"] .framer-vnjqrn {
+          [data-module-id="humbleopscomsection_06"] .sc-vnjqrn {
             flex-direction: column !important;
             gap: 40px !important;
             padding: 0 20px !important;
           }
-          [data-module-id="humbleopscomsection_06"] .framer-17ripiy {
+          [data-module-id="humbleopscomsection_06"] .sc-17ripiy {
             position: relative !important;
             top: 0 !important;
             width: 100% !important;
             flex: none !important;
             padding: 0 !important;
           }
-          [data-module-id="humbleopscomsection_06"] .framer-rd4oe4 {
+          [data-module-id="humbleopscomsection_06"] .sc-rd4oe4 {
             width: 100% !important;
             max-width: 100% !important;
             padding-top: 24px !important;
@@ -499,16 +498,16 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
         }
       `}</style>
 
-      <section className="framer-huwddc" data-framer-name="Tailor Made">
-        <div className="framer-vnjqrn" data-framer-name="Content">
+      <section className="sc-huwddc" data-sc-name="Tailor Made">
+        <div className="sc-vnjqrn" data-sc-name="Content">
           
           {/* ============================================================
             * LEFT COLUMN: Sticky Hero Advantage Panel (Position: Sticky)
             * ============================================================ */}
           <div 
             ref={stackHeaderRef}
-            className="framer-17ripiy will-change-[transform,opacity]" 
-            data-framer-name="Sticky Headline"
+            className="sc-17ripiy will-change-[transform,opacity]" 
+            data-sc-name="Sticky Headline"
           >
             {/* Main Headline */}
             <h3 className="text-3xl sm:text-4xl font-black text-zinc-900 tracking-tight leading-[1.25] whitespace-pre-line word-keep-all">
@@ -542,7 +541,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
             * RIGHT COLUMN: 5-Card Cinematic Folder Stacking Pipeline
             * Final Modal Formation with 5 Staggered Manila Folder Tabs
             * ============================================================ */}
-          <div className="framer-rd4oe4" data-framer-name="FolderCards">
+          <div className="sc-rd4oe4" data-sc-name="FolderCards">
             
             {/* ------------------------------------------------------------
               * CARD 1: (Tab Ear 0: Left 16px)

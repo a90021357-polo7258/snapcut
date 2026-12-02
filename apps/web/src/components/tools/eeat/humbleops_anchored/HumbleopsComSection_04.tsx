@@ -8,7 +8,6 @@ import React, { useEffect, useRef, useState, useMemo } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion, AnimatePresence } from 'framer-motion';
-import './humbleops_com.scoped.css';
 import { WebGPUScanningMaskViewer } from './viewers/WebGPUScanningMaskViewer';
 import { RefractionShadowComparisonViewer } from './viewers/RefractionShadowComparisonViewer';
 import { StampVectorExtractViewer } from './viewers/StampVectorExtractViewer';
@@ -1306,7 +1305,7 @@ export interface HumbleopsComSection_04Props {
 
 /**
  * HumbleopsComSection_04
- * ID: humbleopscomsection_04 | Class: ['framer-920cbv']
+ * ID: humbleopscomsection_04 | Class: ['sc-920cbv']
  * Interactive 5-Role Tab Slider with Real Video & Floor Operation Mockups
  * Data-Driven Architecture: Accepts spec prop and dynamically binds pipeline steps
  */
@@ -1473,33 +1472,33 @@ export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
 
   return (
     <div ref={sectionRef} className="w-full relative" data-module-id="humbleopscomsection_04">
-      <section className="framer-920cbv" data-framer-name="System">
+      <section className="sc-920cbv" data-sc-name="System">
         <div className="ssr-variant w-full">
-          <div className="framer-8cfjjl-container">
-            <div className="framer-QBN3R framer-15b764w framer-v-15b764w" data-framer-name="Desktop • 1" style={{ maxWidth: '100%', width: '100%', opacity: '1' }}>
-              <div ref={tabsHeaderRef} className="framer-a6tfuq will-change-[transform,opacity]" data-framer-name="Tabs" style={{ opacity: '1' }}>
-                <div className="framer-1he98p5" style={{ opacity: '1' }}>
-                  <div className="framer-hwc1h3" data-framer-name="Tabs" style={{ opacity: '1' }}>
-                    <div className="framer-x7r05z" data-framer-name="Tab Container" style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: '16px', width: '100%', maxWidth: '1080px', margin: '0 auto', opacity: '1' }}>
+          <div className="sc-8cfjjl-container">
+            <div className="sc-QBN3R sc-15b764w sc-v-15b764w" data-sc-name="Desktop • 1" style={{ maxWidth: '100%', width: '100%', opacity: '1' }}>
+              <div ref={tabsHeaderRef} className="sc-a6tfuq will-change-[transform,opacity]" data-sc-name="Tabs" style={{ opacity: '1' }}>
+                <div className="sc-1he98p5" style={{ opacity: '1' }}>
+                  <div className="sc-hwc1h3" data-sc-name="Tabs" style={{ opacity: '1' }}>
+                    <div className="sc-x7r05z" data-sc-name="Tab Container" style={{ display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: '16px', width: '100%', maxWidth: '1080px', margin: '0 auto', opacity: '1' }}>
                       {roleTabs.map((tab, idx) => {
                         const isActive = activeTab === idx;
                         return (
                           <div 
                             key={`${tab.name}-${idx}`}
-                            className="framer-1xwa32b-container cursor-pointer group" 
+                            className="sc-1xwa32b-container cursor-pointer group" 
                             style={{ flex: '1 1 0px', minWidth: '0', display: 'flex', flexDirection: 'column', alignItems: 'center', cursor: 'pointer', opacity: '1' }}
                             onClick={() => setActiveTab(idx)}
                           >
                             <div 
-                              className={`framer-8Baxq framer-a7oqyh ${isActive ? 'framer-v-a7oqyh' : 'framer-v-1nim0lj'}`} 
-                              data-framer-name={isActive ? 'Active' : 'Inactive'} 
+                              className={`sc-8Baxq sc-a7oqyh ${isActive ? 'sc-v-a7oqyh' : 'sc-v-1nim0lj'}`} 
+                              data-sc-name={isActive ? 'Active' : 'Inactive'} 
                               data-highlight="true" 
                               tabIndex="0" 
                               style={{ width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', cursor: 'pointer', paddingBottom: '4px', opacity: '1' }}
                             >
-                              <div className={isActive ? 'framer-jh73tw' : 'framer-fusc4w'} data-framer-name={isActive ? 'Text Active' : 'Text InActvie'} style={{ width: '100%', opacity: '1' }}>
-                                <div className="framer-1kkfhld" data-framer-name={isActive ? 'Text Active' : 'Text InActvie'} data-framer-component-type="RichTextContainer" style={{ width: '100%', textAlign: 'center', opacity: '1' }}>
-                                  <p className="framer-text" style={{ 
+                              <div className={isActive ? 'sc-jh73tw' : 'sc-fusc4w'} data-sc-name={isActive ? 'Text Active' : 'Text InActvie'} style={{ width: '100%', opacity: '1' }}>
+                                <div className="sc-1kkfhld" data-sc-name={isActive ? 'Text Active' : 'Text InActvie'} data-sc-component-type="RichTextContainer" style={{ width: '100%', textAlign: 'center', opacity: '1' }}>
+                                  <p className="sc-text" style={{ 
                                     whiteSpace: 'nowrap', 
                                     width: '100%', 
                                     textAlign: 'center', 
@@ -1513,8 +1512,8 @@ export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
                                   </p>
                                 </div>
                               </div>
-                              <div className={isActive ? 'framer-mqfrfm' : 'framer-4gqvqw'} data-framer-name={isActive ? 'loadbar 2' : 'loadbarStop'} style={{ width: '100%', height: '3px', backgroundColor: isActive ? 'rgba(255, 66, 0, 0.15)' : 'rgba(0, 0, 0, 0.08)', position: 'relative', marginTop: '12px', borderRadius: '2px', opacity: '1', transition: 'background-color 0.2s ease' }}>
-                                {isActive && <div className="framer-v21fwl" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '3px', backgroundColor: 'rgb(255, 66, 0)', borderRadius: '2px', opacity: '1' }}></div>}
+                              <div className={isActive ? 'sc-mqfrfm' : 'sc-4gqvqw'} data-sc-name={isActive ? 'loadbar 2' : 'loadbarStop'} style={{ width: '100%', height: '3px', backgroundColor: isActive ? 'rgba(255, 66, 0, 0.15)' : 'rgba(0, 0, 0, 0.08)', position: 'relative', marginTop: '12px', borderRadius: '2px', opacity: '1', transition: 'background-color 0.2s ease' }}>
+                                {isActive && <div className="sc-v21fwl" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '3px', backgroundColor: 'rgb(255, 66, 0)', borderRadius: '2px', opacity: '1' }}></div>}
                               </div>
                             </div>
                           </div>
@@ -1528,14 +1527,14 @@ export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
               {/* Dynamic Content Panel */}
               <div 
                 ref={roleCardRef}
-                className="framer-1d1x0hm will-change-[transform,opacity] origin-top" 
-                data-framer-name="Content" 
+                className="sc-1d1x0hm will-change-[transform,opacity] origin-top" 
+                data-sc-name="Content" 
                 style={{ width: '100%', maxWidth: '1120px', margin: '36px auto 0 auto', display: 'block', opacity: '1' }}
               >
-                <div className="framer-1wkg473" data-framer-name="Content" style={{ backgroundColor: 'rgb(236, 235, 232)', borderRadius: '24px', padding: '36px', width: '100%', opacity: '1' }}>
-                  <div className="framer-1921pes-container" data-framer-name="1" name="1" style={{ width: '100%', opacity: '1', transform: 'none' }}>
-                    <div name="1" className="framer-Kud1n framer-0uCAw framer-4eGvY framer-oygs0 framer-HnL4P framer-1k1bbam framer-v-1k1bbam" data-border="true" data-framer-name="Desktop" style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', justifyContent: 'space-between', gap: '40px', width: '100%', maxWidth: '1080px', margin: '0 auto', backgroundColor: 'rgb(255, 255, 255)', borderRadius: '20px', padding: '44px 40px', boxShadow: 'rgba(0, 0, 0, 0.04) 0px 20px 40px -10px', opacity: '1', boxSizing: 'border-box' }}>
-                      <div className="framer-ce7klm" data-border="true" data-framer-name="Content" style={{ flex: '0 0 460px', width: '460px', minWidth: '420px', maxWidth: '480px', display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: '20px', opacity: '1', boxSizing: 'border-box' }}>
+                <div className="sc-1wkg473" data-sc-name="Content" style={{ backgroundColor: 'rgb(236, 235, 232)', borderRadius: '24px', padding: '36px', width: '100%', opacity: '1' }}>
+                  <div className="sc-1921pes-container" data-sc-name="1" name="1" style={{ width: '100%', opacity: '1', transform: 'none' }}>
+                    <div name="1" className="sc-Kud1n sc-0uCAw sc-4eGvY sc-oygs0 sc-HnL4P sc-1k1bbam sc-v-1k1bbam" data-border="true" data-sc-name="Desktop" style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', justifyContent: 'space-between', gap: '40px', width: '100%', maxWidth: '1080px', margin: '0 auto', backgroundColor: 'rgb(255, 255, 255)', borderRadius: '20px', padding: '44px 40px', boxShadow: 'rgba(0, 0, 0, 0.04) 0px 20px 40px -10px', opacity: '1', boxSizing: 'border-box' }}>
+                      <div className="sc-ce7klm" data-border="true" data-sc-name="Content" style={{ flex: '0 0 460px', width: '460px', minWidth: '420px', maxWidth: '480px', display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: '20px', opacity: '1', boxSizing: 'border-box' }}>
                         {/* Step Micro Tag */}
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FF4200]/10 border border-[#FF4200]/25 text-[#FF4200] self-start">
                           <span className="w-1.5 h-1.5 rounded-full bg-[#FF4200] animate-pulse"></span>
@@ -1545,16 +1544,16 @@ export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
                         </div>
 
                         {/* Headline & Subtitle */}
-                        <div className="framer-1824viv space-y-2.5" data-framer-name="Text" style={{ opacity: '1' }}>
-                          <div className="framer-qq01r6" data-framer-component-type="RichTextContainer" style={{ transform: 'none', opacity: '1' }}>
-                            <h3 className="framer-text framer-styles-preset-1dikhoh" data-styles-preset="rkLdNH3dB" style={{ fontSize: '26px', fontWeight: '800', lineHeight: '1.3', color: '#111111', wordBreak: 'normal', overflowWrap: 'break-word', letterSpacing: '-0.02em' }}>
+                        <div className="sc-1824viv space-y-2.5" data-sc-name="Text" style={{ opacity: '1' }}>
+                          <div className="sc-qq01r6" data-sc-component-type="RichTextContainer" style={{ transform: 'none', opacity: '1' }}>
+                            <h3 className="sc-text sc-styles-preset-1dikhoh" data-styles-preset="rkLdNH3dB" style={{ fontSize: '26px', fontWeight: '800', lineHeight: '1.3', color: '#111111', wordBreak: 'normal', overflowWrap: 'break-word', letterSpacing: '-0.02em' }}>
                               {currentRole.headlinePrefix}{' '}
                               <span style={{ color: '#FF4200' }}>{currentRole.highlight}</span>
                               {currentRole.headlineSuffix}
                             </h3>
                           </div>
-                          <div className="framer-1nvljnc" data-framer-component-type="RichTextContainer" style={{ transform: 'none', opacity: '1' }}>
-                            <p className="framer-text framer-styles-preset-18romo" data-styles-preset="Xazazavdq" style={{ fontSize: '14.5px', color: 'rgba(0,0,0,0.6)', fontWeight: '500', lineHeight: '1.5' }}>{currentRole.subtitle}</p>
+                          <div className="sc-1nvljnc" data-sc-component-type="RichTextContainer" style={{ transform: 'none', opacity: '1' }}>
+                            <p className="sc-text sc-styles-preset-18romo" data-styles-preset="Xazazavdq" style={{ fontSize: '14.5px', color: 'rgba(0,0,0,0.6)', fontWeight: '500', lineHeight: '1.5' }}>{currentRole.subtitle}</p>
                           </div>
                         </div>
 
@@ -1595,9 +1594,9 @@ export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
 
                       {/* Visual Media Showcase with Aspect-Ratio Lockbox & High-End Interactive Viewers */}
                       <div 
-                        className="framer-18qtnn relative" 
+                        className="sc-18qtnn relative" 
                         data-border="true" 
-                        data-framer-name="Visual" 
+                        data-sc-name="Visual" 
                         style={{ 
                           flex: '1 1 540px', 
                           width: '100%', 

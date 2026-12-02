@@ -49,7 +49,6 @@ import { HumbleopsComSection_04 } from "./eeat/humbleops_anchored/HumbleopsComSe
 import { HumbleopsComSection_06 } from "./eeat/humbleops_anchored/HumbleopsComSection_06";
 import { HumbleopsComSection_07 } from "./eeat/humbleops_anchored/HumbleopsComSection_07";
 import { ProTipsEditorialSection } from "./eeat/ProTipsEditorialSection";
-import "./eeat/humbleops_anchored/humbleops_com.scoped.css";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
