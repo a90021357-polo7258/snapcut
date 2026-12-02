@@ -21,7 +21,7 @@ import {
 import { SnapCutImageMotionBackground } from './SnapCutImageMotionBackground';
 
 // 실제 움직이는 24 FPS 애니메이션 시퀀스 에셋 (True Animated Sequence Invariant 준수)
-const ANIMATED_DANCE_GIF = 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHp1aGNtcTRyYW80OHZrc243OHVpZGZwbTF2cjN1dHdpMmJpOXFjZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7TKMGpxVMEfqYJG8/giphy.gif';
+const ANIMATED_DANCE_GIF = '/assets/showcase/gif_demo_self.gif';
 
 /**
  * [STEP 01] GifWebpFrameScanViewer

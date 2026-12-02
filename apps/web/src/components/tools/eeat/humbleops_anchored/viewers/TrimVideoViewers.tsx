@@ -137,7 +137,7 @@ export const TrimVideoViewer1: React.FC<ViewerProps> = () => {
           {/* 비디오 프리뷰 */}
           <div className="relative rounded-xl overflow-hidden aspect-[21/9] bg-black flex items-center justify-center border border-white/10">
             <video 
-              src="/assets/H2DOHT16v4ULLoNid98xP8upA.mp4"
+              src="/assets/video_studio/trim_demo_self.mp4"
               poster="/assets/video_studio/video_master_scrubber.jpg"
               autoPlay 
               loop 

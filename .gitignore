@@ -93,3 +93,7 @@ run-ai-*.py
 
 # i18n Claude Code batch handoff scratch (export/import intermediates)
 .i18n-batches/
+
+# 내부 백업·타사 사이트 파일은 공개 저장소에 올리지 않음
+apps/web/.safety_snapshots/
+apps/web/public/assets/humbleops_com/
