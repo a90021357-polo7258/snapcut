@@ -105,8 +105,8 @@ export default defineConfig({
           ) {
             return "eeat-spec-overlay";
           }
-          if (norm.includes("/src/components/tools/eeat/humbleops_anchored/viewers/")) {
-            return "eeat-humbleops-viewers";
+          if (norm.includes("/src/components/tools/eeat/sections/viewers/")) {
+            return "eeat-section-viewers";
           }
           if (norm.includes("/src/components/tools/eeat/")) {
             if (norm.includes("/eeat/Video")) return "eeat-showcases-video";

@@ -1,6 +1,6 @@
 // @ts-nocheck
 // ============================================================================
-// 🧱 NEXUS LEGO ENGINE FROZEN BLOCK: [humbleops_anchored/HumbleopsComSection_04.tsx]
+// 🧱 NEXUS LEGO ENGINE FROZEN BLOCK: [sections/ToolWorkflowSection.tsx]
 // ⚠️ ZERO-HANDWRITTEN-JSX COMPLIANT: DO NOT MODIFY SKELETON MANUALLY
 // Injected by: nexus_lego_composer guard_backfill | Timestamp: 2026-09-16T08:46:11.166499
 // ============================================================================
@@ -1299,17 +1299,17 @@ const ROLE_TABS = [
   }
 ];
 
-export interface HumbleopsComSection_04Props {
+export interface ToolWorkflowSectionProps {
   spec?: ToolPrecisionSpec;
 }
 
 /**
- * HumbleopsComSection_04
- * ID: humbleopscomsection_04 | Class: ['sc-920cbv']
+ * ToolWorkflowSection
+ * ID: toolworkflow | Class: ['sc-920cbv']
  * Interactive 5-Role Tab Slider with Real Video & Floor Operation Mockups
  * Data-Driven Architecture: Accepts spec prop and dynamically binds pipeline steps
  */
-export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
+export function ToolWorkflowSection({ spec }: ToolWorkflowSectionProps) {
   const sectionRef = useRef(null);
   const tabsHeaderRef = useRef(null);
   const roleCardRef = useRef(null);
@@ -1471,7 +1471,7 @@ export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
   const currentDrawer = drawers[activeTab] || drawers[0];
 
   return (
-    <div ref={sectionRef} className="w-full relative" data-module-id="humbleopscomsection_04">
+    <div ref={sectionRef} className="w-full relative" data-module-id="toolworkflow">
       <section className="sc-920cbv" data-sc-name="System">
         <div className="ssr-variant w-full">
           <div className="sc-8cfjjl-container">
@@ -4271,4 +4271,4 @@ export function HumbleopsComSection_04({ spec }: HumbleopsComSection_04Props) {
 }
 
 
-export default HumbleopsComSection_04;
+export default ToolWorkflowSection;

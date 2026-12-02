@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { ToolPrecisionSpec } from '@/lib/tools_spec_registry';
-import { SnapCutArchiveMotionBackground } from './humbleops_anchored/viewers/SnapCutArchiveMotionBackground';
+import { SnapCutArchiveMotionBackground } from './sections/viewers/SnapCutArchiveMotionBackground';
 
 interface CsvExcelShowcaseStageProps {
   spec: ToolPrecisionSpec;

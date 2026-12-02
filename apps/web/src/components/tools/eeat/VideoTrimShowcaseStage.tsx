@@ -17,7 +17,7 @@ import {
 import { cn } from '@/lib/utils';
 import { ToolPrecisionSpec } from '@/lib/tools_spec_registry';
 import { SAMPLE_VIDEOS } from '@/components/home/PreviewsCardGrid';
-import { SnapCutVideoMotionBackground } from './humbleops_anchored/viewers/SnapCutVideoMotionBackground';
+import { SnapCutVideoMotionBackground } from './sections/viewers/SnapCutVideoMotionBackground';
 
 interface VideoTrimShowcaseStageProps {
   spec: ToolPrecisionSpec;

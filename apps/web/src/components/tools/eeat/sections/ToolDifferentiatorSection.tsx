@@ -1,6 +1,6 @@
 // @ts-nocheck
 // ============================================================================
-// 🧱 NEXUS LEGO ENGINE FROZEN BLOCK: [humbleops_anchored/HumbleopsComSection_06.tsx]
+// 🧱 NEXUS LEGO ENGINE FROZEN BLOCK: [sections/ToolDifferentiatorSection.tsx]
 // ⚠️ ZERO-HANDWRITTEN-JSX COMPLIANT: DO NOT MODIFY SKELETON MANUALLY
 // Injected by: nexus_lego_composer guard_backfill | Timestamp: 2026-09-16T08:46:11.166499
 // ============================================================================
@@ -16,20 +16,20 @@ if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger);
 }
 
-export interface HumbleopsComSection_06Props {
+export interface ToolDifferentiatorSectionProps {
   spec?: ToolPrecisionSpec;
   toolName?: string;
   locale?: string;
 }
 
 /**
- * HumbleopsComSection_06
+ * ToolDifferentiatorSection
  * S-Class Cinematic File-Folder Tab Ears Stacking Engine
  * Anchored to SNAP CUT v2.1 Precision Differentiator Matrix
  * Final Modal Formation with 5 Staggered Index Tabs (Manila Folder Aesthetic)
  * Data-Driven Architecture: Accepts spec and toolName props
  */
-export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', locale = 'ko' }: HumbleopsComSection_06Props) {
+export function ToolDifferentiatorSection({ spec, toolName = '미디어 도구', locale = 'ko' }: ToolDifferentiatorSectionProps) {
   const isKo = !locale || locale === 'ko' || locale.startsWith('ko-');
   const shard = getLocaleShard(locale);
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -273,10 +273,10 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
   };
 
   return (
-    <div ref={sectionRef} className="w-full relative sc-rX6iA" data-module-id="humbleopscomsection_06">
+    <div ref={sectionRef} className="w-full relative sc-rX6iA" data-module-id="tooldifferentiator">
       <style>{`
         /* 1. 섹션 래퍼 및 레이아웃 */
-        [data-module-id="humbleopscomsection_06"] .sc-huwddc {
+        [data-module-id="tooldifferentiator"] .sc-huwddc {
           width: 100% !important;
           display: flex !important;
           justify-content: center !important;
@@ -285,7 +285,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
           padding: 56px 0 16px 0 !important;
           overflow: visible !important;
         }
-        [data-module-id="humbleopscomsection_06"] .sc-vnjqrn {
+        [data-module-id="tooldifferentiator"] .sc-vnjqrn {
           width: 100% !important;
           max-width: 1200px !important;
           display: flex !important;
@@ -300,7 +300,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
         }
 
         /* 2. 좌측 Sticky 고정 헤드라인 패널 */
-        [data-module-id="humbleopscomsection_06"] .sc-17ripiy {
+        [data-module-id="tooldifferentiator"] .sc-17ripiy {
           flex: 0 0 420px !important;
           width: 420px !important;
           position: sticky !important;
@@ -314,7 +314,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
         }
 
         /* 3. 우측 시네마틱 폴더 스택 컨테이너 */
-        [data-module-id="humbleopscomsection_06"] .sc-rd4oe4 {
+        [data-module-id="tooldifferentiator"] .sc-rd4oe4 {
           flex: 1 1 0px !important;
           width: 100% !important;
           max-width: 680px !important;
@@ -328,7 +328,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
         }
 
         /* 4. 카드 본체 섀도우 및 보더 (스케치와 동일한 파일 서류철 폴더 모달) */
-        [data-module-id="humbleopscomsection_06"] .folder-stack-card {
+        [data-module-id="tooldifferentiator"] .folder-stack-card {
           position: sticky !important;
           background: #ffffff !important;
           border: 1px solid rgba(0, 0, 0, 0.12) !important;
@@ -340,41 +340,41 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
           top: 152px !important;
           transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-stack-card:hover {
+        [data-module-id="tooldifferentiator"] .folder-stack-card:hover {
           border-color: rgba(255, 66, 0, 0.35) !important;
         }
 
         /* 5. 스크롤 최종 반응 시 단일 모달로 겹쳐지는 Sticky 위치 및 스케치 특유의 다층 실루엣 */
         /* 모든 카드의 sticky top을 152px로 일치시켜 5개 탭 귀가 수평 일직선으로 완벽 정렬되도록 보장 */
-        [data-module-id="humbleopscomsection_06"] .folder-card-0 {
+        [data-module-id="tooldifferentiator"] .folder-card-0 {
           top: 152px !important;
           z-index: 21 !important;
           width: calc(100% + 24px) !important;
           margin-left: -12px !important;
           background: #faf8f5 !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-card-1 {
+        [data-module-id="tooldifferentiator"] .folder-card-1 {
           top: 152px !important;
           z-index: 22 !important;
           width: calc(100% + 18px) !important;
           margin-left: -9px !important;
           background: #fbf9f6 !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-card-2 {
+        [data-module-id="tooldifferentiator"] .folder-card-2 {
           top: 152px !important;
           z-index: 23 !important;
           width: calc(100% + 12px) !important;
           margin-left: -6px !important;
           background: #fcfbfa !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-card-3 {
+        [data-module-id="tooldifferentiator"] .folder-card-3 {
           top: 152px !important;
           z-index: 24 !important;
           width: calc(100% + 6px) !important;
           margin-left: -3px !important;
           background: #fdfcfb !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-card-4 {
+        [data-module-id="tooldifferentiator"] .folder-card-4 {
           top: 152px !important;
           z-index: 25 !important;
           width: 100% !important;
@@ -383,7 +383,7 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
         }
 
         /* 6. 파일 폴더 인덱스 탭 귀 (Folder Tab Ears) 5대 가로 엇갈림 반응형 분배 */
-        [data-module-id="humbleopscomsection_06"] .folder-tab-ear {
+        [data-module-id="tooldifferentiator"] .folder-tab-ear {
           position: absolute !important;
           top: -42px !important;
           height: 44px !important;
@@ -406,44 +406,44 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
           transition: transform 0.2s ease, background-color 0.2s ease !important;
           overflow: hidden !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-tab-ear:hover {
+        [data-module-id="tooldifferentiator"] .folder-tab-ear:hover {
           transform: translateY(-2px) !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-tab-ear-0 {
+        [data-module-id="tooldifferentiator"] .folder-tab-ear-0 {
           left: 1.5% !important;
           background: #faf8f5 !important;
           border-bottom: 2px solid #faf8f5 !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-tab-ear-1 {
+        [data-module-id="tooldifferentiator"] .folder-tab-ear-1 {
           left: 21% !important;
           background: #fbf9f6 !important;
           border-bottom: 2px solid #fbf9f6 !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-tab-ear-2 {
+        [data-module-id="tooldifferentiator"] .folder-tab-ear-2 {
           left: 40.5% !important;
           background: #fcfbfa !important;
           border-bottom: 2px solid #fcfbfa !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-tab-ear-3 {
+        [data-module-id="tooldifferentiator"] .folder-tab-ear-3 {
           left: 60% !important;
           background: #fdfcfb !important;
           border-bottom: 2px solid #fdfcfb !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-tab-ear-4 {
+        [data-module-id="tooldifferentiator"] .folder-tab-ear-4 {
           left: 79.5% !important;
           background: #ffffff !important;
           border-bottom: 2px solid #ffffff !important;
         }
 
         /* 탭 귀 내부 타이포그래피 */
-        [data-module-id="humbleopscomsection_06"] .folder-tab-dot {
+        [data-module-id="tooldifferentiator"] .folder-tab-dot {
           width: 6px !important;
           height: 6px !important;
           border-radius: 50% !important;
           background-color: #FF4200 !important;
           flex-shrink: 0 !important;
         }
-        [data-module-id="humbleopscomsection_06"] .folder-tab-label {
+        [data-module-id="tooldifferentiator"] .folder-tab-label {
           font-family: inherit !important;
           font-size: 11.5px !important;
           font-weight: 700 !important;
@@ -459,33 +459,33 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
 
         /* 반응형 모바일 분기 */
         @media (max-width: 960px) {
-          [data-module-id="humbleopscomsection_06"] .sc-vnjqrn {
+          [data-module-id="tooldifferentiator"] .sc-vnjqrn {
             flex-direction: column !important;
             gap: 40px !important;
             padding: 0 20px !important;
           }
-          [data-module-id="humbleopscomsection_06"] .sc-17ripiy {
+          [data-module-id="tooldifferentiator"] .sc-17ripiy {
             position: relative !important;
             top: 0 !important;
             width: 100% !important;
             flex: none !important;
             padding: 0 !important;
           }
-          [data-module-id="humbleopscomsection_06"] .sc-rd4oe4 {
+          [data-module-id="tooldifferentiator"] .sc-rd4oe4 {
             width: 100% !important;
             max-width: 100% !important;
             padding-top: 24px !important;
             gap: 48px !important;
           }
-          [data-module-id="humbleopscomsection_06"] .folder-card-0,
-          [data-module-id="humbleopscomsection_06"] .folder-card-1,
-          [data-module-id="humbleopscomsection_06"] .folder-card-2,
-          [data-module-id="humbleopscomsection_06"] .folder-card-3,
-          [data-module-id="humbleopscomsection_06"] .folder-card-4 {
+          [data-module-id="tooldifferentiator"] .folder-card-0,
+          [data-module-id="tooldifferentiator"] .folder-card-1,
+          [data-module-id="tooldifferentiator"] .folder-card-2,
+          [data-module-id="tooldifferentiator"] .folder-card-3,
+          [data-module-id="tooldifferentiator"] .folder-card-4 {
             position: relative !important;
             top: 0 !important;
           }
-          [data-module-id="humbleopscomsection_06"] .folder-tab-ear {
+          [data-module-id="tooldifferentiator"] .folder-tab-ear {
             position: relative !important;
             top: 0 !important;
             left: 0 !important;
@@ -892,4 +892,4 @@ export function HumbleopsComSection_06({ spec, toolName = '미디어 도구', lo
   );
 }
 
-export default HumbleopsComSection_06;
+export default ToolDifferentiatorSection;

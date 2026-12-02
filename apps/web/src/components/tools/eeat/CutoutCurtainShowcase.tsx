@@ -281,7 +281,7 @@ export function CutoutCurtainShowcase({ toolName = "AI 배경 제거", spec, loc
         fontFamily: '"Geist", "Pretendard Variable", sans-serif',
       }}
     >
-      {/* 1. Humbleops 헤더: Bricolage Grotesque 대형 타이포 */}
+      {/* 1. 섹션 헤더: Bricolage Grotesque 대형 타이포 */}
       <div 
         ref={curtainHeaderRef}
         className="flex flex-col lg:flex-row lg:items-end justify-between mb-8 sm:mb-10 gap-6 max-w-6xl mx-auto will-change-[transform,opacity]"
@@ -302,7 +302,7 @@ export function CutoutCurtainShowcase({ toolName = "AI 배경 제거", spec, loc
           />
         </div>
 
-        {/* 3-Mode 세그먼트 스위처 (Apple / Humbleops 하이브리드) */}
+        {/* 3-Mode 세그먼트 스위처 */}
         <div
           className="flex items-center gap-1 p-1 rounded-2xl self-start lg:self-end bg-slate-100/80 border border-slate-200/90 shadow-2xs"
         >
@@ -342,7 +342,7 @@ export function CutoutCurtainShowcase({ toolName = "AI 배경 제거", spec, loc
         </div>
       </div>
 
-      {/* 2. Studio Viewport Container (Humbleops & SnapOtter 클린 라이트 테마) */}
+      {/* 2. Studio Viewport Container (클린 라이트 테마) */}
       <div 
         ref={curtainCardRef}
         className="max-w-6xl mx-auto will-change-[transform,opacity] origin-top"

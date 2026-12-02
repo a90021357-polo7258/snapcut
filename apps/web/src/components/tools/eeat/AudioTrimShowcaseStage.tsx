@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { ToolPrecisionSpec } from '@/lib/tools_spec_registry';
-import { SnapCutAudioMotionBackground } from './humbleops_anchored/viewers/SnapCutAudioMotionBackground';
+import { SnapCutAudioMotionBackground } from './sections/viewers/SnapCutAudioMotionBackground';
 
 interface AudioTrimShowcaseStageProps {
   spec: ToolPrecisionSpec;

@@ -110,9 +110,9 @@ export function StepGuideSection({ toolName }: StepGuideSectionProps) {
       className="w-full relative py-16 sm:py-20 md:py-24 border-t border-slate-200/80"
       style={{ fontFamily: '"Geist", "Pretendard Variable", sans-serif' }}
     >
-      {/* 1. Humbleops 헤더: 오렌지 Pill 뱃지 & Bricolage 대형 타이포그래피 */}
+      {/* 1. 섹션 헤더: 오렌지 Pill 뱃지 & Bricolage 대형 타이포그래피 */}
       <div className="flex flex-col items-center text-center mb-14 sm:mb-16">
-        {/* Humbleops Signature Pill Badge */}
+        {/* Section Pill Badge */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-4 transition-all duration-300 hover:scale-105"
           style={{
             backgroundColor: "rgba(255, 64, 0, 0.07)",
@@ -160,7 +160,7 @@ export function StepGuideSection({ toolName }: StepGuideSectionProps) {
         </p>
       </div>
 
-      {/* 2. Humbleops 3-Step Timeline Cards Grid */}
+      {/* 2. 3-Step Timeline Cards Grid */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 relative max-w-6xl mx-auto">
         {steps.map((item, idx) => {
           const Icon = item.icon;
@@ -187,7 +187,7 @@ export function StepGuideSection({ toolName }: StepGuideSectionProps) {
               )}
 
               <div>
-                {/* Humbleops Signature Timeline Track & Blip */}
+                {/* Timeline Track & Blip */}
                 <div className="mb-6">
                   <div
                     className="relative w-full h-8 flex items-center px-2 rounded-lg"
@@ -204,7 +204,7 @@ export function StepGuideSection({ toolName }: StepGuideSectionProps) {
                       ))}
                     </div>
 
-                    {/* Humbleops Signature Glowing Orange Blip */}
+                    {/* Glowing Orange Blip */}
                     <div
                       className="absolute top-1/2 -translate-y-1/2 w-4 h-4 rounded-full flex items-center justify-center transition-all duration-500 group-hover:scale-125"
                       style={{

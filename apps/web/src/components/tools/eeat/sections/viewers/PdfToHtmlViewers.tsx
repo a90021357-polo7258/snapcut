@@ -163,7 +163,7 @@ export const PdfToHtmlViewer1: React.FC<ViewerProps> = () => {
               2026 차세대 AI 미디어 플랫폼 기술 백서
             </h1>
             <div className="flex items-center gap-2 text-xs text-slate-400">
-              <span>작성: HumbleOps 엔지니어링 랩</span>
+              <span>작성: SNAP CUT 엔지니어링 랩</span>
               <span>•</span>
               <span>2026-10-25</span>
             </div>

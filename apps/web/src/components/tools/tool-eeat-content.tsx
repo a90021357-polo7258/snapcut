@@ -45,9 +45,9 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { CutoutCurtainShowcase } from "./eeat/CutoutCurtainShowcase";
 import { UniversalShowcaseHarness } from "./eeat/UniversalShowcaseHarness";
-import { HumbleopsComSection_04 } from "./eeat/humbleops_anchored/HumbleopsComSection_04";
-import { HumbleopsComSection_06 } from "./eeat/humbleops_anchored/HumbleopsComSection_06";
-import { HumbleopsComSection_07 } from "./eeat/humbleops_anchored/HumbleopsComSection_07";
+import { ToolWorkflowSection } from "./eeat/sections/ToolWorkflowSection";
+import { ToolDifferentiatorSection } from "./eeat/sections/ToolDifferentiatorSection";
+import { ToolBenchmarkSection } from "./eeat/sections/ToolBenchmarkSection";
 import { ProTipsEditorialSection } from "./eeat/ProTipsEditorialSection";
 
 if (typeof window !== "undefined") {
@@ -314,22 +314,22 @@ export function ToolEeatContent({
 
       {/* ============================================================
         * ACT 2: Interactive 5-Pipeline Role Slider (Track B S-Class Ingestion)
-        * HumbleopsComSection_04: Precision Workflows & Real-time WebGPU Telemetry
+        * ToolWorkflowSection: Precision Workflows & Real-time WebGPU Telemetry
         * ============================================================ */}
-      <HumbleopsComSection_04 spec={spec} />
+      <ToolWorkflowSection spec={spec} />
 
       {/* ============================================================
         * ACT 3: 5 Core Differentiators & Cinematic Folder Stacking
-        * HumbleopsComSection_06: S-Class Sticky Panel & Stacking Cards Engine
+        * ToolDifferentiatorSection: S-Class Sticky Panel & Stacking Cards Engine
         * ============================================================ */}
-      <HumbleopsComSection_06 spec={spec} toolName={toolName} locale={locale} />
+      <ToolDifferentiatorSection spec={spec} toolName={toolName} locale={locale} />
 
       {/* ============================================================
         * ACT 4: Deep-Tech Architecture Benchmark Matrix (누끼 전용 도구에만 노출 — P0-10)
         * ============================================================ */}
       {["remove-bg", "remove-background", "background-replace", "remove-gif-background"].includes(
         (toolId || "").toLowerCase(),
-      ) && <HumbleopsComSection_07 locale={locale} />}
+      ) && <ToolBenchmarkSection locale={locale} />}
 
       {/* ============================================================
         * ACT 5: Pro Tips for Flawless Cutouts & Coupang Affiliate Box

@@ -314,7 +314,7 @@ export function ToolPage({
     return () => ro.disconnect();
   }, []);
 
-  // Oryzo v2 Hero Showcase Floating Entry Timeline
+  // Hero showcase floating entry timeline
   const heroContainerRef = useRef<HTMLDivElement>(null);
   const heroBadgeRef = useRef<HTMLDivElement>(null);
   const heroHeadlineRef = useRef<HTMLDivElement>(null);
@@ -372,7 +372,7 @@ export function ToolPage({
   } = useFileStore();
   const hasFile = files.length > 0;
 
-  // Oryzo v2 Hero Showcase Cinematic Scale-Overlap Floating Timeline (Zero-FOUC Pre-Paint Engine)
+  // Hero showcase scale-overlap floating entry timeline (pre-paint)
   useLayoutEffect(() => {
     if (hasFile) return;
     if (!heroContainerRef.current) return;
@@ -389,7 +389,7 @@ export function ToolPage({
         force3D: true,
       });
 
-      // 2. Oryzo v2 시네마틱 스케일 오버랩 부양 시퀀스
+      // 2. 시네마틱 스케일 오버랩 부양 시퀀스
       const tl = gsap.timeline({
         defaults: { ease: "power3.out" },
         onComplete: () => {
@@ -1395,7 +1395,7 @@ export function ToolPage({
               <span className="text-[#FF4200] font-bold text-xs">무료 시작</span>
             </div>
 
-            {/* Oryzo v2 Exact Typography Block */}
+            {/* Hero typography block */}
             <div ref={heroHeadlineRef} className="mt-4 space-y-4 will-change-[transform,opacity]">
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-[1.18] word-keep-all">
                 {toolName}

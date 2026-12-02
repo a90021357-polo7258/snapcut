@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { ToolPrecisionSpec } from '@/lib/tools_spec_registry';
-import { SnapCutPdfMotionBackground } from './humbleops_anchored/viewers/SnapCutPdfMotionBackground';
+import { SnapCutPdfMotionBackground } from './sections/viewers/SnapCutPdfMotionBackground';
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger);

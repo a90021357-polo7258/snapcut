@@ -23,7 +23,7 @@
   100% { transform: rotate(360deg); }
 }
 
-.humbleops-com-scope {
+.sc-section-scope {
   @media (min-width: 810px) and (max-width: 1439.98px) {
     .hidden-1gg0wjx { display: none !important; }
   }

@@ -48,7 +48,7 @@ export const EpubConvertViewer0: React.FC<ViewerProps> = () => {
             </div>
             <div className="bg-white border border-slate-200 rounded-lg p-4 font-sans text-xs text-slate-700 h-44 overflow-y-auto space-y-2 leading-relaxed">
               <div className="font-bold text-sm text-amber-900">[도서명: 디지털 출판과 전자책 레이아웃 가이드]</div>
-              <div className="text-[11px] text-slate-500">저자: HumbleOps 연구소 • 언어: ko-KR</div>
+              <div className="text-[11px] text-slate-500">저자: SNAP CUT 연구소 • 언어: ko-KR</div>
               <div className="text-slate-400 border-t border-slate-100 pt-2">----------------------------------------</div>
               <div className="font-semibold text-slate-800">제1장. 브라우저 기반 고성능 컴퓨팅의 태동</div>
               <p className="text-slate-600">전자책 포맷(EPUB)은 다양한 화면 크기에 맞춰 글자와 단락을 자동으로 재배치합니다. PDF로 변환할 때는 인쇄 규격에 맞춰 여백과 페이지 나눔을 정돈하는 과정이 중요합니다.</p>

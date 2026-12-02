@@ -148,11 +148,11 @@ import { CsvMergeShowcaseStage } from './CsvMergeShowcaseStage';
 import { CsvChartMakerShowcaseStage } from './CsvChartMakerShowcaseStage';
 import { ZipFilesShowcaseStage } from './ZipFilesShowcaseStage';
 import { UnzipFilesShowcaseStage } from './UnzipFilesShowcaseStage';
-import { SnapCutVideoMotionBackground } from './humbleops_anchored/viewers/SnapCutVideoMotionBackground';
-import { SnapCutAudioMotionBackground } from './humbleops_anchored/viewers/SnapCutAudioMotionBackground';
-import { SnapCutPdfMotionBackground } from './humbleops_anchored/viewers/SnapCutPdfMotionBackground';
-import { SnapCutImageMotionBackground } from './humbleops_anchored/viewers/SnapCutImageMotionBackground';
-import { SnapCutArchiveMotionBackground } from './humbleops_anchored/viewers/SnapCutArchiveMotionBackground';
+import { SnapCutVideoMotionBackground } from './sections/viewers/SnapCutVideoMotionBackground';
+import { SnapCutAudioMotionBackground } from './sections/viewers/SnapCutAudioMotionBackground';
+import { SnapCutPdfMotionBackground } from './sections/viewers/SnapCutPdfMotionBackground';
+import { SnapCutImageMotionBackground } from './sections/viewers/SnapCutImageMotionBackground';
+import { SnapCutArchiveMotionBackground } from './sections/viewers/SnapCutArchiveMotionBackground';
 
 interface UniversalShowcaseHarnessProps {
   spec: ToolPrecisionSpec;

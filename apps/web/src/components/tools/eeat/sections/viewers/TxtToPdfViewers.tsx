@@ -291,7 +291,7 @@ export const TxtToPdfViewer3: React.FC<ViewerProps> = () => {
 
         {/* 가상 A4 하단 푸터 */}
         <div className="bg-white border border-slate-200 rounded-xl p-4 shadow-sm flex items-center justify-between text-xs text-slate-500 border-dashed">
-          <span>HumbleOps Media Automation Platform</span>
+          <span>SNAP CUT Media Platform</span>
           <span className="font-bold text-indigo-600 font-mono">- 1 / 2 -</span>
         </div>
       </div>

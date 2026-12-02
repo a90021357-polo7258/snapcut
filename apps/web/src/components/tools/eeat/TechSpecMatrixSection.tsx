@@ -86,7 +86,7 @@ export function TechSpecMatrixSection() {
       className="w-full relative py-16 sm:py-20 md:py-24 border-t border-slate-200/80"
       style={{ fontFamily: '"Geist", "Pretendard Variable", sans-serif' }}
     >
-      {/* 1. Humbleops 헤더: 오렌지 Pill 뱃지 & Bricolage Grotesque */}
+      {/* 1. 섹션 헤더: 오렌지 Pill 뱃지 & Bricolage Grotesque */}
       <div className="flex flex-col items-center text-center mb-14 sm:mb-16">
         <div
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-4 transition-all duration-300 hover:scale-105"

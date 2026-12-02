@@ -110,10 +110,10 @@ export const PdfToTextViewer1: React.FC<ViewerProps> = () => {
             <span className="text-[10px] bg-rose-100 text-rose-700 px-2 py-0.5 rounded font-bold">오염됨</span>
           </div>
           <div className="bg-white p-3 rounded-lg border border-rose-200 text-xs font-mono text-slate-600 space-y-2">
-            <div className="text-rose-500 line-through text-[10px]">2026 감사보고서 (HumbleOps Lab)</div>
+            <div className="text-rose-500 line-through text-[10px]">2026 감사보고서 (SNAP CUT Lab)</div>
             <div>당사는 2026 회계연도 동안 핵심 클라우드 미디어 서비스 부문에서</div>
             <div className="text-rose-500 line-through text-[10px]">- Page 1 of 12 -</div>
-            <div className="text-rose-500 line-through text-[10px]">2026 감사보고서 (HumbleOps Lab)</div>
+            <div className="text-rose-500 line-through text-[10px]">2026 감사보고서 (SNAP CUT Lab)</div>
             <div>전년 대비 42%의 매출 성장을 달성하였습니다.</div>
             <div className="text-rose-500 line-through text-[10px]">- Page 2 of 12 -</div>
           </div>

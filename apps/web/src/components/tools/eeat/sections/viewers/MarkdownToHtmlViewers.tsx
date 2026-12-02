@@ -200,7 +200,7 @@ export const MarkdownToHtmlViewer2: React.FC<ViewerProps> = () => {
           </button>
         </div>
         <div className="p-4 space-y-1 text-slate-300">
-          <div><span className="text-purple-400">import</span> {"{"} convertMarkdown {"}"} <span className="text-purple-400">from</span> <span className="text-emerald-400">'@humbleops/md-engine'</span>;</div>
+          <div><span className="text-purple-400">import</span> {"{"} convertMarkdown {"}"} <span className="text-purple-400">from</span> <span className="text-emerald-400">'@snapcut/md-engine'</span>;</div>
           <div><span className="text-purple-400">const</span> html = <span className="text-blue-400">convertMarkdown</span>(source, {"{"} theme: <span className="text-emerald-400">'notion'</span> {"}"});</div>
         </div>
       </div>

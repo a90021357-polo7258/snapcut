@@ -169,7 +169,7 @@ export const ToEpubViewer2: React.FC<ViewerProps> = () => {
           <input 
             type="text" 
             readOnly 
-            value="HumbleOps 엔지니어링팀" 
+            value="SNAP CUT 엔지니어링팀" 
             className="w-full p-2 bg-slate-50 border border-slate-200 rounded font-medium text-slate-900"
           />
         </div>

@@ -1,6 +1,6 @@
 // @ts-nocheck
 // ============================================================================
-// 🧱 NEXUS LEGO ENGINE FROZEN BLOCK: [humbleops_anchored/HumbleopsComSection_07.tsx]
+// 🧱 NEXUS LEGO ENGINE FROZEN BLOCK: [sections/ToolBenchmarkSection.tsx]
 // ⚠️ ZERO-HANDWRITTEN-JSX COMPLIANT: DO NOT MODIFY SKELETON MANUALLY
 // Injected by: nexus_lego_composer guard_backfill | Timestamp: 2026-09-16T08:46:11.166499
 // ============================================================================
@@ -14,11 +14,11 @@ if (typeof window !== 'undefined') {
 }
 
 /**
- * HumbleopsComSection_07
+ * ToolBenchmarkSection
  * ID:  | Class: ['sc-9brq79']
  * Natural 60FPS Flow with Behavioral Ingestion
  */
-export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
+export function ToolBenchmarkSection({ locale = 'ko' }: { locale?: string }) {
   const arch = getCustomI18n(locale).architectureTable;
   const sectionRef = useRef(null);
   const tableHeaderRef = useRef(null);
@@ -82,10 +82,10 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
 
 
   return (
-    <div ref={sectionRef} className="w-full relative" data-module-id="humbleopscomsection_07">
+    <div ref={sectionRef} className="w-full relative" data-module-id="toolbenchmark">
       <style>{`
         /* 0. 대주제 & 소주제 완벽 중앙 정렬 및 타이포그래피 스케일 */
-        [data-module-id="humbleopscomsection_07"] .sc-mginzw {
+        [data-module-id="toolbenchmark"] .sc-mginzw {
           display: flex !important;
           flex-direction: column !important;
           align-items: center !important;
@@ -95,13 +95,13 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           max-width: 960px !important;
           margin: 0 auto 36px auto !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-bpols1-container {
+        [data-module-id="toolbenchmark"] .sc-bpols1-container {
           display: flex !important;
           justify-content: center !important;
           width: 100% !important;
           margin-bottom: 20px !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-ASDK4 {
+        [data-module-id="toolbenchmark"] .sc-ASDK4 {
           display: inline-flex !important;
           align-items: center !important;
           justify-content: center !important;
@@ -110,7 +110,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           border: 1px solid rgba(255, 66, 0, 0.22) !important;
           border-radius: 9999px !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-ASDK4 p {
+        [data-module-id="toolbenchmark"] .sc-ASDK4 p {
           color: #FF4200 !important;
           font-size: 13px !important;
           font-weight: 700 !important;
@@ -118,11 +118,11 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           text-transform: uppercase !important;
           margin: 0 !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-wj91m4 {
+        [data-module-id="toolbenchmark"] .sc-wj91m4 {
           width: 100% !important;
           margin-bottom: 16px !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-wj91m4 h3 {
+        [data-module-id="toolbenchmark"] .sc-wj91m4 h3 {
           font-size: 38px !important;
           font-weight: 800 !important;
           line-height: 1.3 !important;
@@ -132,11 +132,11 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           word-break: keep-all !important;
           margin: 0 !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-tnu6tz {
+        [data-module-id="toolbenchmark"] .sc-tnu6tz {
           width: 100% !important;
           border: none !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-nya7e3 p {
+        [data-module-id="toolbenchmark"] .sc-nya7e3 p {
           font-size: 16.5px !important;
           font-weight: 500 !important;
           line-height: 1.65 !important;
@@ -148,14 +148,14 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
         }
 
         /* 1. 전체 테이블 래퍼 하이엔드 그림자 & 완벽 중앙 정렬 (1200px 일치) */
-        [data-module-id="humbleopscomsection_07"] .sc-9brq79 {
+        [data-module-id="toolbenchmark"] .sc-9brq79 {
           width: 100% !important;
           display: flex !important;
           flex-direction: column !important;
           align-items: center !important;
           justify-content: center !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-1gvmmou {
+        [data-module-id="toolbenchmark"] .sc-1gvmmou {
           width: 100% !important;
           max-width: 1200px !important;
           margin: 0 auto !important;
@@ -165,14 +165,14 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           justify-content: center !important;
           padding: 0 !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-4oszmf-container {
+        [data-module-id="toolbenchmark"] .sc-4oszmf-container {
           width: 100% !important;
           max-width: 1200px !important;
           margin: 0 auto !important;
           display: flex !important;
           justify-content: center !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-kO5H9 {
+        [data-module-id="toolbenchmark"] .sc-kO5H9 {
           width: 100% !important;
           max-width: 1200px !important;
           margin: 0 auto !important;
@@ -182,7 +182,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           align-items: center !important;
           justify-content: center !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-1f1pdmq {
+        [data-module-id="toolbenchmark"] .sc-1f1pdmq {
           width: 100% !important;
           max-width: 1200px !important;
           margin: 0 auto !important;
@@ -193,7 +193,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           justify-content: center !important;
           overflow: visible !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-nffz6h {
+        [data-module-id="toolbenchmark"] .sc-nffz6h {
           background: #ffffff !important;
           border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
           border-left: 1px solid rgba(0, 0, 0, 0.08) !important;
@@ -211,7 +211,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           flex-direction: row !important;
           align-items: stretch !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-wpiddf {
+        [data-module-id="toolbenchmark"] .sc-wpiddf {
           background: #ffffff !important;
           border-left: 1px solid rgba(0, 0, 0, 0.08) !important;
           border-right: 1px solid rgba(0, 0, 0, 0.08) !important;
@@ -232,8 +232,8 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
 
         /* 2. 테이블 5개 열 너비 1:1 완벽 동기화 (칼럼 어긋남 영구 차단, 합계 1200px 일치) */
         /* 1열: 비교 기준 라벨 (고정 200px) */
-        [data-module-id="humbleopscomsection_07"] .sc-1kicgp,
-        [data-module-id="humbleopscomsection_07"] .sc-y92ewj {
+        [data-module-id="toolbenchmark"] .sc-1kicgp,
+        [data-module-id="toolbenchmark"] .sc-y92ewj {
           flex: 0 0 200px !important;
           width: 200px !important;
           max-width: 200px !important;
@@ -242,14 +242,14 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
         }
 
         /* 2, 3, 4, 5열: 250px 균등 고정 (250px * 4 + 200px = 1200px 정합) */
-        [data-module-id="humbleopscomsection_07"] .sc-tl9qq5,
-        [data-module-id="humbleopscomsection_07"] .sc-kv5xjh,
-        [data-module-id="humbleopscomsection_07"] .sc-rrjnzw,
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp,
-        [data-module-id="humbleopscomsection_07"] .sc-fw7k7c,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab,
-        [data-module-id="humbleopscomsection_07"] .sc-cikklq,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 {
+        [data-module-id="toolbenchmark"] .sc-tl9qq5,
+        [data-module-id="toolbenchmark"] .sc-kv5xjh,
+        [data-module-id="toolbenchmark"] .sc-rrjnzw,
+        [data-module-id="toolbenchmark"] .sc-cmqgqp,
+        [data-module-id="toolbenchmark"] .sc-fw7k7c,
+        [data-module-id="toolbenchmark"] .sc-wlkyab,
+        [data-module-id="toolbenchmark"] .sc-cikklq,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 {
           flex: 1 1 250px !important;
           width: 250px !important;
           max-width: 250px !important;
@@ -258,11 +258,11 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
         }
 
         /* 3. 오렌지 시그니처 림 카드 (화이트 베이스 + 2px 오렌지 정밀 테두리 + 플랫 타이포) */
-        [data-module-id="humbleopscomsection_07"] .sc-tl9qq5::after,
-        [data-module-id="humbleopscomsection_07"] .sc-kv5xjh::after {
+        [data-module-id="toolbenchmark"] .sc-tl9qq5::after,
+        [data-module-id="toolbenchmark"] .sc-kv5xjh::after {
           display: none !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-tl9qq5 {
+        [data-module-id="toolbenchmark"] .sc-tl9qq5 {
           background: #ffffff !important;
           border-top: 2px solid #FF4200 !important;
           border-left: 2px solid #FF4200 !important;
@@ -283,7 +283,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           z-index: 30 !important;
           text-shadow: none !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-tl9qq5 .sc-d7xq3p span {
+        [data-module-id="toolbenchmark"] .sc-tl9qq5 .sc-d7xq3p span {
           font-size: 14px !important;
           letter-spacing: 0.05em !important;
           white-space: nowrap !important;
@@ -291,7 +291,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           color: #FF4200 !important;
           text-shadow: none !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-kv5xjh {
+        [data-module-id="toolbenchmark"] .sc-kv5xjh {
           background: #ffffff !important;
           border-left: 2px solid #FF4200 !important;
           border-right: 2px solid #FF4200 !important;
@@ -310,7 +310,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           z-index: 25 !important;
           text-shadow: none !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-kv5xjh > div {
+        [data-module-id="toolbenchmark"] .sc-kv5xjh > div {
           border-bottom: 1px solid rgba(255, 66, 0, 0.10) !important;
           height: 67px !important;
           display: flex !important;
@@ -321,7 +321,7 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           background: transparent !important;
           box-sizing: border-box !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-kv5xjh > div:last-child {
+        [data-module-id="toolbenchmark"] .sc-kv5xjh > div:last-child {
           border-bottom: none !important;
           border-bottom-left-radius: 18px !important;
           border-bottom-right-radius: 18px !important;
@@ -329,12 +329,12 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
         }
 
         /* 4. 1열(라벨 열) 스타일 및 가로 구분선 */
-        [data-module-id="humbleopscomsection_07"] .sc-y92ewj {
+        [data-module-id="toolbenchmark"] .sc-y92ewj {
           background-color: #f8fafc !important;
           border-right: 1px solid rgba(0, 0, 0, 0.08) !important;
           border-bottom-left-radius: 20px !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-y92ewj > div {
+        [data-module-id="toolbenchmark"] .sc-y92ewj > div {
           border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
           height: 67px !important;
           display: flex !important;
@@ -343,11 +343,11 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           background: transparent !important;
           box-sizing: border-box !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-y92ewj > div:last-child {
+        [data-module-id="toolbenchmark"] .sc-y92ewj > div:last-child {
           border-bottom: none !important;
           border-bottom-left-radius: 20px !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-y92ewj h6 {
+        [data-module-id="toolbenchmark"] .sc-y92ewj h6 {
           font-weight: 700 !important;
           color: #1e293b !important;
           font-size: 13.5px !important;
@@ -355,9 +355,9 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
         }
 
         /* 5. 3, 4, 5열 가로 구분선 및 정렬 */
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp > div,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab > div,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 > div {
+        [data-module-id="toolbenchmark"] .sc-cmqgqp > div,
+        [data-module-id="toolbenchmark"] .sc-wlkyab > div,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 > div {
           border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
           border-right: 1px solid rgba(0, 0, 0, 0.04) !important;
           height: 67px !important;
@@ -369,32 +369,32 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           background-color: #ffffff !important;
           box-sizing: border-box !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp > div:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab > div:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 > div:last-child {
+        [data-module-id="toolbenchmark"] .sc-cmqgqp > div:last-child,
+        [data-module-id="toolbenchmark"] .sc-wlkyab > div:last-child,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 > div:last-child {
           border-bottom: none !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 > div:last-child {
+        [data-module-id="toolbenchmark"] .sc-f9cse6 > div:last-child {
           border-bottom: none !important;
           border-bottom-right-radius: 20px !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 {
+        [data-module-id="toolbenchmark"] .sc-f9cse6 {
           border-bottom-right-radius: 20px !important;
         }
 
         /* 마지막 9행 높이 여유 확장 (8pt grid 규격: 76px) */
-        [data-module-id="humbleopscomsection_07"] .sc-kv5xjh > div:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-y92ewj > div:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp > div:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab > div:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 > div:last-child {
+        [data-module-id="toolbenchmark"] .sc-kv5xjh > div:last-child,
+        [data-module-id="toolbenchmark"] .sc-y92ewj > div:last-child,
+        [data-module-id="toolbenchmark"] .sc-cmqgqp > div:last-child,
+        [data-module-id="toolbenchmark"] .sc-wlkyab > div:last-child,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 > div:last-child {
           height: 76px !important;
         }
 
         /* 6. 3, 4, 5열 텍스트 위아래 줄바꿈 및 띄어쓰기 완전 분리 */
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp p,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab p,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 p {
+        [data-module-id="toolbenchmark"] .sc-cmqgqp p,
+        [data-module-id="toolbenchmark"] .sc-wlkyab p,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 p {
           display: flex !important;
           flex-direction: column !important;
           align-items: center !important;
@@ -404,24 +404,24 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
           width: 100% !important;
           margin: 0 !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp p > span,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab p > span,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 p > span {
+        [data-module-id="toolbenchmark"] .sc-cmqgqp p > span,
+        [data-module-id="toolbenchmark"] .sc-wlkyab p > span,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 p > span {
           display: block !important;
           width: 100% !important;
           text-align: center !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp p > span:first-child,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab p > span:first-child,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 p > span:first-child {
+        [data-module-id="toolbenchmark"] .sc-cmqgqp p > span:first-child,
+        [data-module-id="toolbenchmark"] .sc-wlkyab p > span:first-child,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 p > span:first-child {
           font-size: 13.5px !important;
           font-weight: 600 !important;
           line-height: 1.25 !important;
           color: #1e293b !important;
         }
-        [data-module-id="humbleopscomsection_07"] .sc-cmqgqp p > span:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-wlkyab p > span:last-child,
-        [data-module-id="humbleopscomsection_07"] .sc-f9cse6 p > span:last-child {
+        [data-module-id="toolbenchmark"] .sc-cmqgqp p > span:last-child,
+        [data-module-id="toolbenchmark"] .sc-wlkyab p > span:last-child,
+        [data-module-id="toolbenchmark"] .sc-f9cse6 p > span:last-child {
           font-size: 11.5px !important;
           font-weight: 400 !important;
           line-height: 1.25 !important;
@@ -1104,4 +1104,4 @@ export function HumbleopsComSection_07({ locale = 'ko' }: { locale?: string }) {
 }
 
 
-export default HumbleopsComSection_07;
+export default ToolBenchmarkSection;
