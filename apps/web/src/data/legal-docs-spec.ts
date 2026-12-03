@@ -311,7 +311,7 @@ export const COOKIE_POLICY_DOC: LegalDocumentData = {
   badge: "LEGAL & COOKIE COMPLIANCE",
   enTitle: "Cookie Policy",
   koTitle: "쿠키 정책",
-  lastUpdated: "2026-11-03",
+  lastUpdated: "2026-11-25",
   sections: [
     {
       id: "sec-1",

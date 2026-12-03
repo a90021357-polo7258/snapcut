@@ -1226,7 +1226,7 @@ export function InlineTermsView() {
           ? "서비스 실행 환경, AGPLv3 오픈소스 고지 및 제휴 링크 안내"
           : "Service execution terms, AGPLv3 open-source notice, and affiliate disclosure"
       }
-      lastUpdated={isKo ? "2026년 11월 23일" : "2026-11-23"}
+      lastUpdated={isKo ? "2026년 11월 29일" : "2026-11-29"}
       legalDoc={TERMS_OF_SERVICE_DOC}
     />
   );
@@ -1248,7 +1248,7 @@ export function InlineCookiesView() {
           ? "브라우저 저장소(localStorage/IndexedDB) 및 Google AdSense 광고 쿠키 안내"
           : "Browser storage (localStorage/IndexedDB) and Google AdSense advertising cookie notice"
       }
-      lastUpdated={isKo ? "2026년 11월 23일" : "2026-11-23"}
+      lastUpdated={isKo ? "2026년 11월 25일" : "2026-11-25"}
       legalDoc={COOKIE_POLICY_DOC}
     />
   );

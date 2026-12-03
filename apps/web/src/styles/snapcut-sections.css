@@ -474,3 +474,45 @@
   box-sizing: border-box !important;
 }
 }
+
+/* 휴대폰·태블릿(809.98px 이하) ToolWorkflowSection(04번 영역) 반응형 세로 스택 및 탭 가로 스크롤 */
+@media (max-width: 809.98px) {
+  .sc-1wkg473 {
+    padding: 16px !important;
+    box-sizing: border-box !important;
+  }
+  .sc-1k1bbam {
+    flex-direction: column !important;
+    padding: 24px 20px !important;
+    gap: 24px !important;
+  }
+  .sc-ce7klm {
+    flex: none !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+  }
+  .sc-18qtnn {
+    flex: none !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+  }
+  .sc-x7r05z {
+    overflow-x: auto !important;
+    justify-content: flex-start !important;
+    gap: 20px !important;
+    padding: 0 12px 4px !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+  }
+  .sc-x7r05z .sc-1xwa32b-container {
+    flex: 0 0 auto !important;
+    min-width: max-content !important;
+  }
+  .sc-x7r05z .sc-text {
+    white-space: nowrap !important;
+  }
+}
