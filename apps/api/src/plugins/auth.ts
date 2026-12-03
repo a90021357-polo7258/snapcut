@@ -1125,6 +1125,7 @@ export function isGuestAllowedRoute(method: string, url: string): boolean {
   ) {
     return true;
   }
+  if (upper === "POST" && path === "/api/v1/telemetry/relay") return true;
   if (upper === "GET" && path === "/api/v1/features") return true;
   return false;
 }

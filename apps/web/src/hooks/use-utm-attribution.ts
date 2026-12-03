@@ -22,7 +22,7 @@ function resolveArticleId(params: URLSearchParams): string | undefined {
 
 /**
  * 외연 원고(WordPress, Tistory, Naver, YouTube 등)에서 유입된 UTM 및 원고 ID를
- * 세션 스토리지 & 7일 TTL 로컬스토리지에 영속 바인딩하고, 최초 유입 클릭을 `:8000`에 역송신한다.
+ * 세션 스토리지 & 7일 TTL 로컬스토리지에 영속 바인딩하고, 최초 유입 클릭을 동일 출처 릴레이(/api/v1/telemetry/relay)로 송신한다.
  */
 export function useUtmAttribution(explicitToolId?: string | null): UtmAttributionContext | null {
   const location = useLocation();
@@ -63,7 +63,6 @@ export function useUtmAttribution(explicitToolId?: string | null): UtmAttributio
             stream_type: "click_to_app",
             tool_id: toolId,
             network: utmSource,
-            amount_usd: 0,
             utm_source: utmSource,
             utm_medium: utmMedium,
             utm_campaign: utmCampaign,

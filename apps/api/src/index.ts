@@ -58,6 +58,7 @@ import { filePreviewRoutes } from "./routes/file-preview.js";
 import { fileRoutes } from "./routes/files.js";
 import { mobileBridgeRoutes } from "./routes/mobile-bridge.js";
 import { paymentRoutes } from "./routes/payments.js";
+import { telemetryRelayRoutes } from "./routes/telemetry-relay.js";
 import { registerMemeTemplates } from "./routes/meme-templates.js";
 import { registerPipelineRoutes } from "./routes/pipeline.js";
 import { preferencesRoutes } from "./routes/preferences.js";
@@ -426,6 +427,7 @@ await registerMfa(app);
 await fileRoutes(app);
 await mobileBridgeRoutes(app);
 await paymentRoutes(app);
+await telemetryRelayRoutes(app);
 await communityLedgerRoutes(app);
 
 // User file library routes (persistent file management with versioning)

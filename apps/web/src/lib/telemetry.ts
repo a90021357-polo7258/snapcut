@@ -4,7 +4,7 @@
  * 1. 100% Non-blocking: navigator.sendBeacon 우선 적용 (페이지 이탈/백그라운드 안전)
  * 2. Zero UI Disruption: 오프라인/네트워크 오류 시 무소음(Silent Fallback) 보장
  * 3. Closed-Loop UTM Attribution: 세션 및 7일 TTL 로컬스토리지의 원고 귀속 정보를 자동 병합
- * 4. Configurable Endpoint: VITE_RADAR_API_URL 환경변수 지원 (기본값: http://127.0.0.1:8000)
+ * 4. Same-Origin Relay: 브라우저에서 관제탑으로 직접 보내지 않고 SNAP CUT 서버(/api/v1/telemetry/relay)로 중계
  * ---------------------------------------------------------------------------
  */
 
@@ -46,9 +46,7 @@ export const UTM_SESSION_STORAGE_KEY = "snapcut_utm_attribution_v1";
 export const UTM_LOCAL_STORAGE_KEY = "snapcut_utm_last_touch_v1";
 export const UTM_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 
-const RADAR_API_BASE =
-  (typeof import.meta !== "undefined" && import.meta.env?.VITE_RADAR_API_URL) ||
-  "http://127.0.0.1:8000";
+const TELEMETRY_RELAY_ENDPOINT = "/api/v1/telemetry/relay";
 
 export function getStoredUtmAttribution(): UtmAttributionContext | null {
   if (typeof window === "undefined") return null;
@@ -91,7 +89,7 @@ export function persistUtmAttribution(ctx: UtmAttributionContext): void {
 
 export function trackRevenueTelemetry(payload: RevenueTelemetryPayload): void {
   try {
-    const endpoint = `${RADAR_API_BASE}/api/telemetry/revenue`;
+    const endpoint = TELEMETRY_RELAY_ENDPOINT;
     const stored = getStoredUtmAttribution();
 
     const utmSource = payload.utm_source || stored?.utm_source;
@@ -108,8 +106,11 @@ export function trackRevenueTelemetry(payload: RevenueTelemetryPayload): void {
       ...(articleId ? { article_id: articleId } : {}),
     };
 
+    // 브라우저에서 금액 필드는 송신하지 않음 (결제 금액은 서버 웹훅 전용)
+    const { amount_usd: _ignoredUsd, amount_krw: _ignoredKrw, ...safePayload } = payload;
+
     const body = JSON.stringify({
-      ...payload,
+      ...safePayload,
       tool_id: resolvedToolId,
       utm_source: utmSource,
       utm_medium: utmMedium,
@@ -125,13 +126,12 @@ export function trackRevenueTelemetry(payload: RevenueTelemetryPayload): void {
       if (sent) return;
     }
 
-    // Fallback: Fire-and-forget 비동기 fetch
+    // Fallback: 동일 출처 Fire-and-forget 비동기 fetch
     fetch(endpoint, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body,
       keepalive: true,
-      mode: "cors",
     }).catch(() => {
       // 오프라인 상태에서도 UI 흐름에 일절 간섭하지 않고 무소음 통과
     });
