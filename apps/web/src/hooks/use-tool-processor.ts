@@ -4,6 +4,7 @@ import { useTranslation } from "@/contexts/i18n-context";
 import { useAuth } from "@/hooks/use-auth";
 import { getCommonDictForLocale } from "@/i18n/use-common-dict";
 import { formatHeaders, parseApiError } from "@/lib/api";
+import { getStoredUtmAttribution, trackRevenueTelemetry } from "@/lib/telemetry";
 import { MULTI_FILE_TOOLS } from "@/lib/tool-display-modes";
 import { generateId } from "@/lib/utils";
 import { useFileStore } from "@/stores/file-store";
@@ -32,6 +33,32 @@ const IDLE_PROGRESS: ToolProgress = {
   percent: 0,
   elapsed: 0,
 };
+
+/** 같은 작업(jobId)이 SSE complete 와 XHR 200 양쪽에서 완료 처리되더라도 1회만 보고한다. */
+const reportedExecutionKeys = new Set<string>();
+
+/**
+ * 도구 처리 성공 직후 1회만 tool_execution 이벤트를 동일 출처 릴레이로 송신한다.
+ * (실패 및 429 한도 초과 시에는 호출하지 않으며, 금액 필드는 보내지 않는다.)
+ */
+function reportToolExecution(toolId: string, executionKey?: string): void {
+  if (executionKey) {
+    if (reportedExecutionKeys.has(executionKey)) return;
+    if (reportedExecutionKeys.size >= 200) {
+      reportedExecutionKeys.clear();
+    }
+    reportedExecutionKeys.add(executionKey);
+  }
+  const stored = getStoredUtmAttribution();
+  trackRevenueTelemetry({
+    stream_type: "tool_execution",
+    tool_id: toolId,
+    utm_source: stored?.utm_source,
+    utm_medium: stored?.utm_medium,
+    utm_campaign: stored?.utm_campaign,
+    article_id: stored?.article_id,
+  });
+}
 
 // AI tools return 202 and deliver results via SSE (not XHR response).
 const AI_PYTHON_TOOLS = new Set<string>(PYTHON_SIDECAR_TOOLS);
@@ -207,6 +234,7 @@ export function useToolProcessor(toolId: string) {
               ...(result.savedFileId ? { serverFileId: result.savedFileId } : {}),
             });
             useDailyQuotaStore.getState().consumeQuota(toolId, isLoggedInRef.current);
+            reportToolExecution(toolId, result.jobId || jobId);
             setProcessing(false);
             setProgress(IDLE_PROGRESS);
             return;
@@ -396,6 +424,7 @@ export function useToolProcessor(toolId: string) {
                 ...(result.savedFileId ? { serverFileId: result.savedFileId } : {}),
               });
               useDailyQuotaStore.getState().consumeQuota(toolId, isLoggedInRef.current);
+              reportToolExecution(toolId, clientJobId || result.jobId);
               setProcessing(false);
               setProgress(IDLE_PROGRESS);
               return;
@@ -521,6 +550,7 @@ export function useToolProcessor(toolId: string) {
               ...(result.savedFileId ? { serverFileId: result.savedFileId } : {}),
             });
             useDailyQuotaStore.getState().consumeQuota(toolId, isLoggedInRef.current);
+            reportToolExecution(toolId, clientJobId || result.jobId);
           } catch {
             setError(toolErrorDict?.invalidServerResponse ?? "Invalid response from server");
           }
@@ -737,6 +767,7 @@ export function useToolProcessor(toolId: string) {
           // Malformed header - fall back to empty mapping, all entries marked failed
         }
 
+        let batchSuccessCount = 0;
         for (let i = 0; i < entries.length; i++) {
           const processedName = fileResults[String(i)];
           if (processedName && extracted[processedName]) {
@@ -753,9 +784,13 @@ export function useToolProcessor(toolId: string) {
               status: "completed",
               error: null,
             });
+            batchSuccessCount += 1;
           } else {
             updateEntry(i, { status: "failed", error: "File not found in batch results" });
           }
+        }
+        if (batchSuccessCount > 0) {
+          reportToolExecution(toolId, clientJobId);
         }
 
         setProcessing(false);

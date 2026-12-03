@@ -9,6 +9,17 @@ import {
 import { normalizeToolId } from "@/lib/tool-aliases";
 
 const CLICK_TRACKED_SESSION_KEY = "snapcut_utm_click_tracked_v1";
+let lastTrackedVisitKey: string | null = null;
+
+const TOOL_CATEGORY_SEGMENTS = new Set(["image", "video", "audio", "pdf", "files", "file", "tools", "data"]);
+
+function extractToolIdFromPathname(pathname: string): string | undefined {
+  const parts = pathname.split("/").filter(Boolean);
+  if (parts.length >= 2 && TOOL_CATEGORY_SEGMENTS.has(parts[0].toLowerCase())) {
+    return parts[1];
+  }
+  return undefined;
+}
 
 function resolveArticleId(params: URLSearchParams): string | undefined {
   const explicitId = params.get("article_id") || params.get("manuscript_id");
@@ -37,7 +48,11 @@ export function useUtmAttribution(explicitToolId?: string | null): UtmAttributio
     const utmCampaign = params.get("utm_campaign")?.trim() || undefined;
     const utmContent = params.get("utm_content")?.trim() || undefined;
     const articleId = resolveArticleId(params);
-    const rawTool = explicitToolId || params.get("tool")?.trim() || undefined;
+    const rawTool =
+      explicitToolId ||
+      params.get("tool")?.trim() ||
+      extractToolIdFromPathname(location.pathname) ||
+      undefined;
     const toolId = rawTool ? normalizeToolId(rawTool) : undefined;
 
     if (utmSource || utmMedium || utmCampaign || articleId) {
@@ -53,11 +68,12 @@ export function useUtmAttribution(explicitToolId?: string | null): UtmAttributio
       persistUtmAttribution(nextCtx);
       setAttribution(nextCtx);
 
-      // 동일 세션 내 중복 click_to_app 송신 방지
+      // 동일 방문(같은 UTM + 같은 경로)에서는 1건만 송신 (AppLayout과 ToolPage 중복 호출 차단)
       try {
-        const dedupeKey = `${utmSource || ""}|${utmCampaign || ""}|${articleId || ""}|${toolId || ""}`;
+        const dedupeKey = `${utmSource || ""}|${utmMedium || ""}|${utmCampaign || ""}|${articleId || ""}|${location.pathname}`;
         const prevKey = window.sessionStorage.getItem(CLICK_TRACKED_SESSION_KEY);
-        if (prevKey !== dedupeKey) {
+        if (lastTrackedVisitKey !== dedupeKey && prevKey !== dedupeKey) {
+          lastTrackedVisitKey = dedupeKey;
           window.sessionStorage.setItem(CLICK_TRACKED_SESSION_KEY, dedupeKey);
           trackRevenueTelemetry({
             stream_type: "click_to_app",
