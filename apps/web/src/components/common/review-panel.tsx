@@ -4,6 +4,8 @@ import { useCallback, useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { useTranslation } from "@/contexts/i18n-context";
+import { useAuth } from "@/hooks/use-auth";
+import { getCommonDictForLocale, useCommonDict } from "@/i18n/use-common-dict";
 import { formatFileSize, triggerDownload } from "@/lib/download";
 import { classifyFeedbackError } from "@/lib/feedback";
 import { format } from "@/lib/format";
@@ -45,6 +47,14 @@ const MULTI_OUTPUT_TOOLS = new Set([
   "split-csv",
 ]);
 
+/** 파일 용량 압축·최적화 계열 도구 (결과가 원본보다 작아지지 않았을 때 안내 표시 대상) */
+const COMPRESS_TOOLS = new Set([
+  "compress",
+  "compress-pdf",
+  "compress-video",
+  "optimize-for-web",
+]);
+
 interface ReviewPanelProps {
   filename: string;
   fileSize: number;
@@ -77,6 +87,18 @@ export function ReviewPanel({
   duration,
 }: ReviewPanelProps) {
   const { t, locale } = useTranslation();
+  const { authEnabled, isAuthenticated } = useAuth();
+  const commonDict = useCommonDict();
+  const compressNoShrinkNotice =
+    commonDict.toolUi?.compressNoShrinkNotice ??
+    getCommonDictForLocale("en").toolUi?.compressNoShrinkNotice ??
+    "This file is already small, so it couldn't be made smaller.";
+  const loginToSaveVaultNotice =
+    commonDict.toolUi?.loginToSaveVault ??
+    getCommonDictForLocale("en").toolUi?.loginToSaveVault ??
+    "Log in to save to your vault.";
+  const isGuestUser =
+    authEnabled && !isAuthenticated && !localStorage.getItem("snapotter-token");
   const retentionNotice = useMemo(() => getRetentionNotice(locale), [locale]);
   const isServerOutput = Boolean(downloadUrl) && !downloadUrl.startsWith("blob:") && !downloadUrl.startsWith("data:");
 
@@ -159,8 +181,15 @@ export function ReviewPanel({
   };
 
   const [saveStatus, setSaveStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [guestSaveNotice, setGuestSaveNotice] = useState(false);
 
   const handleSaveToFiles = useCallback(async () => {
+    // 비로그인 손님은 보관함에 저장하지 않고 로그인 안내 문구만 표시한다(버튼은 숨기지 않음).
+    if (isGuestUser) {
+      setGuestSaveNotice(true);
+      return;
+    }
+    setGuestSaveNotice(false);
     setSaveStatus("saving");
     try {
       const res = await fetch(downloadUrl);
@@ -183,7 +212,7 @@ export function ReviewPanel({
       setSaveStatus("error");
       setTimeout(() => setSaveStatus("idle"), 3000);
     }
-  }, [downloadUrl, filename, effectiveFilename, fileType]);
+  }, [downloadUrl, filename, effectiveFilename, fileType, isGuestUser]);
 
   const hasBatchStats =
     totalCount != null && totalCount > 1 && successCount != null && failedCount != null;
@@ -242,6 +271,16 @@ export function ReviewPanel({
           </span>
         </div>
       </motion.div>
+
+      {/* 압축 계열 도구에서 결과가 원본보다 작아지지 않았을 때 안내 */}
+      {!hasBatchStats &&
+        COMPRESS_TOOLS.has(currentToolId) &&
+        originalSize > 0 &&
+        fileSize >= originalSize && (
+          <p className="px-1 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+            {compressNoShrinkNotice}
+          </p>
+        )}
 
       {/* Batch partial failure summary */}
       {hasBatchStats && failedCount > 0 && (
@@ -402,6 +441,14 @@ export function ReviewPanel({
               </span>
             </motion.button>
           </div>
+          {guestSaveNotice && (
+            <p
+              className="px-1 text-[11px] leading-relaxed text-amber-700 dark:text-amber-300"
+              data-testid="guest-save-notice"
+            >
+              {loginToSaveVaultNotice}
+            </p>
+          )}
         </div>
       )}
 

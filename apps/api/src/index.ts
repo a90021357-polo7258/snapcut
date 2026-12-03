@@ -137,9 +137,11 @@ await ensureDefaultTeam();
 
 if (env.AUTH_ENABLED) {
   await ensureDefaultAdmin();
-} else {
-  await ensureAnonymousUser();
 }
+// 손님 출입(AUTH_ENABLED=true) 및 비인증 모드 모두에서 anonymous(role: "user") 계정을 보장하고,
+// 기존 DB에 role="admin"으로 남아 있으면 시작 시 "user"로 하향 갱신한다.
+// (ensureDefaultAdmin 이후에 호출해 최초 설치 시 기본 admin 생성 조건을 방해하지 않는다.)
+await ensureAnonymousUser();
 
 async function ensureInstanceId() {
   const [existing] = await db

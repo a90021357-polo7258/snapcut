@@ -199,6 +199,18 @@ export interface CommonDictionary {
   community?: Record<string, any>;
   pipelines?: Record<string, any>;
   subpages?: Record<string, any>;
+  toolErrors?: {
+    loginRequired: string;
+    invalidServerResponse: string;
+    featureNotInstalled: string;
+    processingFailed: string;
+    batchProcessingFailed: string;
+  };
+  toolUi?: {
+    loginButton: string;
+    compressNoShrinkNotice: string;
+    loginToSaveVault: string;
+  };
 }
 
 export function getCommonDictForLocale(locale?: string): CommonDictionary {

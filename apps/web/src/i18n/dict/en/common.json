@@ -4339,5 +4339,17 @@
         "a": "Perspective Crop, QR Generator, and Sign PDF run entirely in your browser. Background Removal attempts WebGPU in your browser first and falls back to server processing when needed."
       }
     ]
+  },
+  "toolErrors": {
+    "loginRequired": "Sign in is required. Please sign in and try again.",
+    "invalidServerResponse": "Invalid response from server",
+    "featureNotInstalled": "{toolName} requires the \"{featureName}\" feature. Enable it in Settings → AI Features.",
+    "processingFailed": "Processing failed: {status}",
+    "batchProcessingFailed": "Batch processing failed: {status}"
+  },
+  "toolUi": {
+    "loginButton": "Log in",
+    "compressNoShrinkNotice": "This file is already small, so it couldn't be made smaller.",
+    "loginToSaveVault": "Log in to save to your vault."
   }
 }

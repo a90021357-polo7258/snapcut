@@ -2,6 +2,7 @@ import { ANALYTICS_EVENTS, apiToolPath, PYTHON_SIDECAR_TOOLS, TOOLS } from "@sna
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslation } from "@/contexts/i18n-context";
 import { useAuth } from "@/hooks/use-auth";
+import { getCommonDictForLocale } from "@/i18n/use-common-dict";
 import { formatHeaders, parseApiError } from "@/lib/api";
 import { MULTI_FILE_TOOLS } from "@/lib/tool-display-modes";
 import { generateId } from "@/lib/utils";
@@ -93,7 +94,9 @@ function extractFilenameFromDownloadUrl(url?: string | null, fallbackName?: stri
 }
 
 export function useToolProcessor(toolId: string) {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
+  const toolErrorDict =
+    getCommonDictForLocale(locale)?.toolErrors ?? getCommonDictForLocale("en")?.toolErrors;
   const {
     processing,
     error,
@@ -519,21 +522,30 @@ export function useToolProcessor(toolId: string) {
             });
             useDailyQuotaStore.getState().consumeQuota(toolId, isLoggedInRef.current);
           } catch {
-            setError("Invalid response from server");
+            setError(toolErrorDict?.invalidServerResponse ?? "Invalid response from server");
           }
+        } else if (xhr.status === 401) {
+          setError(
+            toolErrorDict?.loginRequired ??
+              "Sign in is required. Please sign in and try again.",
+          );
         } else {
           try {
             const body = JSON.parse(xhr.responseText);
             const parsed = parseApiError(body, xhr.status);
             if (typeof parsed === "object" && parsed.type === "feature_not_installed") {
+              const tpl =
+                toolErrorDict?.featureNotInstalled ??
+                '{toolName} requires the "{featureName}" feature. Enable it in Settings → AI Features.';
               setError(
-                `${toolName} requires the "${parsed.featureName}" feature. Enable it in Settings → AI Features.`,
+                tpl.replace("{toolName}", toolName).replace("{featureName}", parsed.featureName),
               );
             } else {
               setError(parsed as string);
             }
           } catch {
-            setError(`Processing failed: ${xhr.status}`);
+            const tpl = toolErrorDict?.processingFailed ?? "Processing failed: {status}";
+            setError(tpl.replace("{status}", String(xhr.status)));
           }
         }
 
@@ -672,18 +684,34 @@ export function useToolProcessor(toolId: string) {
         }
 
         if (!response.ok) {
+          if (response.status === 401) {
+            setError(
+              toolErrorDict?.loginRequired ??
+                "Sign in is required. Please sign in and try again.",
+            );
+            setProcessing(false);
+            setProgress(IDLE_PROGRESS);
+            return;
+          }
           const text = await response.text();
           let errorMsg: string;
           try {
             const body = JSON.parse(text);
             const parsed = parseApiError(body, response.status);
             if (typeof parsed === "object" && parsed.type === "feature_not_installed") {
-              errorMsg = `${toolName} requires the "${parsed.featureName}" feature. Enable it in Settings → AI Features.`;
+              const tpl =
+                toolErrorDict?.featureNotInstalled ??
+                '{toolName} requires the "{featureName}" feature. Enable it in Settings → AI Features.';
+              errorMsg = tpl
+                .replace("{toolName}", toolName)
+                .replace("{featureName}", parsed.featureName);
             } else {
               errorMsg = parsed as string;
             }
           } catch {
-            errorMsg = `Batch processing failed: ${response.status}`;
+            const tpl =
+              toolErrorDict?.batchProcessingFailed ?? "Batch processing failed: {status}";
+            errorMsg = tpl.replace("{status}", String(response.status));
           }
           setError(errorMsg);
           setProcessing(false);

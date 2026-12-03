@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { SOURCE_DOCS_URL } from "@/lib/source-url";
 import { useTranslation } from "@/contexts/i18n-context";
 import { useAuth } from "@/hooks/use-auth";
+import { getCommonDictForLocale, useCommonDict } from "@/i18n/use-common-dict";
 import { clearToken } from "@/lib/api";
 import { SNAP_POPOVER_EXIT, SNAP_POPOVER_SPRING } from "@/lib/motion-tokens";
 import { cn } from "@/lib/utils";
@@ -15,12 +16,16 @@ interface AvatarDropdownProps {
 
 export function AvatarDropdown({ onSettingsClick, variant = "light" }: AvatarDropdownProps) {
   const { t } = useTranslation();
-  const { authEnabled } = useAuth();
+  const commonDict = useCommonDict();
+  const { authEnabled, isAuthenticated } = useAuth();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
+  const hasToken = isAuthenticated || Boolean(localStorage.getItem("snapotter-token"));
   const username = localStorage.getItem("snapotter-username") || "admin";
   const initial = username.charAt(0).toUpperCase();
+  const loginButtonLabel =
+    commonDict.toolUi?.loginButton ?? getCommonDictForLocale("en").toolUi?.loginButton ?? "Log in";
 
   useEffect(() => {
     function handleClickOutside(e: MouseEvent) {
@@ -40,6 +45,26 @@ export function AvatarDropdown({ onSettingsClick, variant = "light" }: AvatarDro
       document.removeEventListener("keydown", handleKeyDown);
     };
   }, [open]);
+
+  if (authEnabled && !hasToken) {
+    return (
+      <button
+        type="button"
+        onClick={() => {
+          window.location.href = "/login";
+        }}
+        className={cn(
+          "px-3 py-1 rounded-full text-xs font-semibold transition-colors",
+          variant === "dark"
+            ? "bg-white/10 text-white hover:bg-white/20 border border-white/15"
+            : "bg-slate-100 text-slate-800 hover:bg-slate-200 border border-slate-200/90",
+        )}
+        data-testid="login-button"
+      >
+        {loginButtonLabel}
+      </button>
+    );
+  }
 
   const handleLogout = async () => {
     try {

@@ -276,7 +276,7 @@ export function AudioWaveformCutter({ src, className, filename }: AudioWaveformC
             <div className="flex items-center gap-2">
               <span className="text-xs font-bold text-slate-800">오디오 파형 정밀 트리머</span>
               <span className="rounded-full bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 text-[10px] font-bold text-amber-700 font-mono">
-                123APPS GRADE
+                정밀 편집
               </span>
             </div>
             {filename && (

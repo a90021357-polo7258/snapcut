@@ -483,9 +483,10 @@ export function createToolRoute<T>(app: FastifyInstance, config: ToolRouteConfig
         }
 
         // Check per-user concurrent job limit before enqueuing
+        // 손님(isGuest)은 모두 동일한 anonymous id를 공유하므로 동시 작업 수 검사를 건너뛴다(IP 기준 일일 무료 한도 적용).
         const userId = authUser.id;
         const maxConcurrent = await getSettingNumber("maxConcurrentJobsPerUser", 0);
-        if (maxConcurrent > 0 && userId) {
+        if (maxConcurrent > 0 && userId && !authUser.isGuest) {
           const activeJobs = await db
             .select({ count: sql<number>`count(*)::int` })
             .from(schema.jobs)
@@ -521,7 +522,7 @@ export function createToolRoute<T>(app: FastifyInstance, config: ToolRouteConfig
           filename,
           settings,
           dbSettings,
-          fileId: fileId ?? undefined,
+          fileId: authUser.isGuest ? undefined : (fileId ?? undefined),
           clientJobId: clientJobId ?? undefined,
           kind: "tool",
           analyticsDistinctId: request.headers["x-posthog-distinct-id"] as string | undefined,

@@ -25,6 +25,7 @@ export interface AuthUser {
   username: string;
   role: string;
   apiKeyPermissions?: string[];
+  isGuest?: boolean;
 }
 
 const MAX_USERS = env.MAX_USERS;
@@ -190,14 +191,23 @@ export async function ensureDefaultTeam(): Promise<void> {
 
 export async function ensureAnonymousUser(): Promise<void> {
   const [existing] = await db.select().from(schema.users).where(eq(schema.users.id, "anonymous"));
-  if (existing) return;
+  if (existing) {
+    // 기존 DB에 role="admin"으로 생성된 anonymous 계정이 남아 있으면 시작 시 "user"로 하향 갱신한다.
+    if (existing.role !== "user") {
+      await db
+        .update(schema.users)
+        .set({ role: "user" })
+        .where(eq(schema.users.id, "anonymous"));
+    }
+    return;
+  }
 
   await db
     .insert(schema.users)
     .values({
       id: "anonymous",
       username: "anonymous",
-      role: "admin",
+      role: "user",
       mustChangePassword: false,
       authProvider: "local",
     })
@@ -1101,6 +1111,24 @@ function isPublicRoute(url: string): boolean {
   return PUBLIC_PATHS.some((path) => url.startsWith(path));
 }
 
+/**
+ * 로그인 없이 손님(role: "user", isGuest: true)으로 허용하는 도구/파이프라인/AI 기능 조회 주소.
+ * PUBLIC_PATHS와 분리 관리하며, 손님 요청에는 절대 role "admin"을 부여하지 않는다.
+ */
+export function isGuestAllowedRoute(method: string, url: string): boolean {
+  const upper = method.toUpperCase();
+  const path = url.split("?")[0].replace(/\/+$/, "");
+  if (upper === "POST" && path.startsWith("/api/v1/tools/")) return true;
+  if (
+    upper === "POST" &&
+    (path === "/api/v1/pipeline/execute" || path === "/api/v1/pipeline/batch")
+  ) {
+    return true;
+  }
+  if (upper === "GET" && path === "/api/v1/features") return true;
+  return false;
+}
+
 /** SPA bundle assets are public by definition (the login page needs them). */
 export function isStaticAssetRequest(method: string, url: string): boolean {
   return (
@@ -1124,9 +1152,19 @@ export async function authMiddleware(app: FastifyInstance): Promise<void> {
     }
 
     const isPublic = isPublicRoute(request.url);
+    const isGuestAllowed = isGuestAllowedRoute(request.method, request.url);
 
     const token = extractToken(request);
     if (!token) {
+      if (isGuestAllowed) {
+        (request as FastifyRequest & { user?: AuthUser }).user = {
+          id: "anonymous",
+          username: "guest",
+          role: "user",
+          isGuest: true,
+        };
+        return;
+      }
       // Public routes don't require a token
       if (isPublic) return;
       return reply.status(401).send({ error: "Authentication required" });

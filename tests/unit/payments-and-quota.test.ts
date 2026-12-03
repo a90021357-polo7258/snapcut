@@ -83,6 +83,16 @@ function createFakeRedis(): {
       counters.set(key, next);
       return next;
     },
+    async decr(key: string) {
+      const next = (counters.get(key) ?? 0) - 1;
+      counters.set(key, next);
+      return next;
+    },
+    async del(key: string) {
+      counters.delete(key);
+      ttls.delete(key);
+      return 1;
+    },
     async expire(key: string, seconds: number, mode?: "NX") {
       if (mode === "NX" && ttls.has(key)) return 0;
       ttls.set(key, seconds);
@@ -729,6 +739,67 @@ describe("payment-real-1 + payment-fix-1: Toss 실결제 및 서버 횟수 제�
     expect(secondCall.statusCode).toBe(200);
     expect(_getPaymentRecordForTest(orderId)?.firstUsedAt).toBe(firstUsedAt);
     expect(infoSpy).toHaveBeenCalledTimes(1);
+
+    await app.close();
+  });
+
+  it("13) release-prep-8: 성공(200)은 1 증가, 실패(501)는 DECR로 원복, 429(한도 초과)는 되돌리지 않음, 키 만료 시 DEL 정리", async () => {
+    const { redis, counters, ttls } = createFakeRedis();
+    const app = createTestApp();
+    await registerDailyQuota(app, { redisProvider: () => redis });
+
+    app.post("/api/v1/tools/image/resize", async () => ({ ok: true }));
+    app.post("/api/v1/tools/image/remove-background", async (_req, reply) =>
+      reply.status(501).send({ code: "FEATURE_NOT_INSTALLED", error: "Feature not installed" }),
+    );
+    app.post("/api/v1/tools/image/expire-midflight", async (_req, reply) => {
+      // 요청 처리 도중 자정 만료로 키가 사라진 상황 시뮬레이션
+      counters.clear();
+      ttls.clear();
+      return reply.status(501).send({ code: "FEATURE_NOT_INSTALLED", error: "Feature not installed" });
+    });
+
+    const getCounter = () => {
+      const vals = Array.from(counters.values());
+      return vals.length > 0 ? vals[0] : 0;
+    };
+
+    // 1. 성공 요청 -> 카운터 1 증가
+    const okRes = await app.inject({ method: "POST", url: "/api/v1/tools/image/resize" });
+    expect(okRes.statusCode).toBe(200);
+    expect(getCounter()).toBe(1);
+
+    // 2. 실패(501) 요청 -> preHandler 증가 후 onResponse에서 DECR로 원래 값(1) 복구
+    const failRes = await app.inject({
+      method: "POST",
+      url: "/api/v1/tools/image/remove-background",
+    });
+    expect(failRes.statusCode).toBe(501);
+    expect(getCounter()).toBe(1);
+
+    // 3. 나머지 9회 성공으로 한도(10회) 도달
+    for (let i = 0; i < 9; i++) {
+      const r = await app.inject({ method: "POST", url: "/api/v1/tools/image/resize" });
+      expect(r.statusCode).toBe(200);
+    }
+    expect(getCounter()).toBe(10);
+
+    // 4. 11번째 요청 -> 429(DAILY_QUOTA_EXCEEDED), DECR로 되돌리지 않고 11 유지
+    const exceededRes = await app.inject({ method: "POST", url: "/api/v1/tools/image/resize" });
+    expect(exceededRes.statusCode).toBe(429);
+    expect(exceededRes.json().code).toBe("DAILY_QUOTA_EXCEEDED");
+    expect(getCounter()).toBe(11);
+
+    // 5. 키가 없을 때(자정 만료 등) 실패 되돌리기 -> DECR <= 0 이므로 DEL 되어 키가 남지 않음
+    counters.clear();
+    ttls.clear();
+    const expiredFailRes = await app.inject({
+      method: "POST",
+      url: "/api/v1/tools/image/expire-midflight",
+    });
+    expect(expiredFailRes.statusCode).toBe(501);
+    expect(counters.size).toBe(0);
+    expect(ttls.size).toBe(0);
 
     await app.close();
   });

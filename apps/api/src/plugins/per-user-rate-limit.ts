@@ -15,7 +15,7 @@ const WINDOW_MS = 60_000; // 1-minute sliding window
 export async function registerPerUserRateLimit(app: FastifyInstance): Promise<void> {
   app.addHook("preHandler", async (request: FastifyRequest, reply: FastifyReply) => {
     const user = getAuthUser(request);
-    if (!user) return; // Anonymous/public requests skip per-user limits
+    if (!user || user.isGuest) return; // Anonymous/guest/public requests skip per-user limits
 
     // Only rate-limit API routes
     if (!request.url.startsWith("/api/")) return;

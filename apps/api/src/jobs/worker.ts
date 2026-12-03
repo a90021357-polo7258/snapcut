@@ -287,14 +287,17 @@ async function processToolJob(job: Job<ToolJobData>): Promise<ToolJobResult> {
       // (data.fileId is set by tool-factory when the upload referenced a
       // library file). Without a fileId this is a no-op, so tool-first uploads
       // are not auto-saved.
-      const savedFileId = await autoSaveToLibrary({
-        fileId: data.fileId,
-        userId: data.userId,
-        buffer: resultBuffer,
-        outName,
-        contentType: resultContentType,
-        toolId: data.toolId,
-      });
+      const savedFileId =
+        data.userId === "anonymous"
+          ? undefined
+          : await autoSaveToLibrary({
+              fileId: data.fileId,
+              userId: data.userId,
+              buffer: resultBuffer,
+              outName,
+              contentType: resultContentType,
+              toolId: data.toolId,
+            });
 
       const durationMs = Date.now() - startTime;
 

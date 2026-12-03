@@ -86,7 +86,10 @@ export async function hasValidPass(request: FastifyRequest): Promise<boolean> {
  * - 파일 수가 100개 이하이거나 유효한 패스가 있으면 true
  * - 초과 시 402 { code: "BATCH_LIMIT", limit: 100 } 응답 후 false
  */
-type QuotaTrackedRequest = FastifyRequest & { snapcutPassOrderId?: string };
+type QuotaTrackedRequest = FastifyRequest & {
+  snapcutPassOrderId?: string;
+  snapcutQuotaRedisKey?: string;
+};
 
 export async function enforceFreeBatchLimit(
   request: FastifyRequest,
@@ -120,6 +123,8 @@ export interface DailyQuotaRedisMultiLike {
 
 export interface DailyQuotaRedisLike {
   incr(key: string): Promise<number>;
+  decr?(key: string): Promise<number>;
+  del?(key: string): Promise<unknown>;
   expire(key: string, seconds: number, mode?: "NX"): Promise<unknown>;
   multi?: () => DailyQuotaRedisMultiLike;
 }
@@ -182,6 +187,7 @@ export async function registerDailyQuota(
       const used = await incrementQuotaAtomic(redis, redisKey, ttlSec);
 
       if (used > limit) {
+        // 429(DAILY_QUOTA_EXCEEDED)로 막은 요청은 한도 초과 확인용으로 올린 횟수이므로 되돌리지 않는다.
         return reply.status(429).send({
           code: "DAILY_QUOTA_EXCEEDED",
           limit,
@@ -189,17 +195,38 @@ export async function registerDailyQuota(
           error: "오늘의 무료 처리 횟수를 모두 사용했습니다.",
         });
       }
+
+      // 한도 내에서 통과시킨 요청만 redisKey를 기록해 두고, 4xx/5xx 실패 시 onResponse에서 DECR로 되돌린다.
+      (request as QuotaTrackedRequest).snapcutQuotaRedisKey = redisKey;
     } catch (err) {
       request.log.warn({ err, redisKey }, "[DailyQuota] Redis 오류로 횟수 제한을 건너뜁니다");
     }
   });
 
-  // 실제 처리 응답이 2xx일 때만 패스 첫 사용 시각 기록 (실패·취소 시 미기록, 단건·일괄 공통)
+  // 실제 처리 응답이 2xx일 때만 패스 첫 사용 시각 기록 + 4xx/5xx 실패 시 무료 횟수 환불(DECR)
   app.addHook("onResponse", async (request: FastifyRequest, reply: FastifyReply) => {
-    const orderId = (request as QuotaTrackedRequest).snapcutPassOrderId;
-    if (!orderId) return;
-    if (reply.statusCode >= 200 && reply.statusCode < 300) {
+    const tracked = request as QuotaTrackedRequest;
+    const orderId = tracked.snapcutPassOrderId;
+    if (orderId && reply.statusCode >= 200 && reply.statusCode < 300) {
       await markPassFirstUse(orderId);
+    }
+
+    // preHandler에서 한도 내 통과로 횟수를 올린 요청이 4xx/5xx로 실패하면 DECR로 되돌린다.
+    // (429 DAILY_QUOTA_EXCEEDED는 애초에 snapcutQuotaRedisKey를 기록하지 않으며, 방어적으로도 제외한다.)
+    const quotaKey = tracked.snapcutQuotaRedisKey;
+    if (quotaKey && reply.statusCode >= 400 && reply.statusCode !== 429) {
+      try {
+        const redis = getRedis();
+        if (typeof redis.decr === "function") {
+          const next = await redis.decr(quotaKey);
+          // 자정 만료 등으로 키가 사라진 뒤 DECR되어 0 이하가 되면 TTL 없는 음수/0 키를 남기지 않도록 DEL로 정리한다.
+          if (next <= 0 && typeof redis.del === "function") {
+            await redis.del(quotaKey);
+          }
+        }
+      } catch (err) {
+        request.log.warn({ err, redisKey: quotaKey }, "[DailyQuota] Redis 오류로 실패 횟수 되돌리기를 건너뜁니다");
+      }
     }
   });
 }
