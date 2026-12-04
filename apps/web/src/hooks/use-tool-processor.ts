@@ -38,12 +38,36 @@ const IDLE_PROGRESS: ToolProgress = {
 const reportedExecutionKeys = new Set<string>();
 
 /**
+ * 도구 실행 중복 방지 키를 단일 규칙으로 결정한다.
+ * 클라이언트가 만든 작업 번호(clientJobId)를 항상 우선하고, 없을 때만 서버 jobId 를 사용한다.
+ */
+export function resolveToolExecutionKey(
+  clientJobId?: string | null,
+  serverJobId?: string | null,
+): string | undefined {
+  const client = clientJobId?.trim();
+  if (client) return client;
+  const server = serverJobId?.trim();
+  return server || undefined;
+}
+
+/** 테스트 격리용 중복 방지 키 초기화 헬퍼 */
+export function resetReportedToolExecutions(): void {
+  reportedExecutionKeys.clear();
+}
+
+/**
  * 도구 처리 성공 직후 1회만 tool_execution 이벤트를 동일 출처 릴레이로 송신한다.
  * (실패 및 429 한도 초과 시에는 호출하지 않으며, 금액 필드는 보내지 않는다.)
  */
-function reportToolExecution(toolId: string, executionKey?: string): void {
+export function reportToolExecution(
+  toolId: string,
+  clientJobId?: string | null,
+  serverJobId?: string | null,
+): boolean {
+  const executionKey = resolveToolExecutionKey(clientJobId, serverJobId);
   if (executionKey) {
-    if (reportedExecutionKeys.has(executionKey)) return;
+    if (reportedExecutionKeys.has(executionKey)) return false;
     if (reportedExecutionKeys.size >= 200) {
       reportedExecutionKeys.clear();
     }
@@ -58,6 +82,7 @@ function reportToolExecution(toolId: string, executionKey?: string): void {
     utm_campaign: stored?.utm_campaign,
     article_id: stored?.article_id,
   });
+  return true;
 }
 
 // AI tools return 202 and deliver results via SSE (not XHR response).
@@ -234,7 +259,7 @@ export function useToolProcessor(toolId: string) {
               ...(result.savedFileId ? { serverFileId: result.savedFileId } : {}),
             });
             useDailyQuotaStore.getState().consumeQuota(toolId, isLoggedInRef.current);
-            reportToolExecution(toolId, result.jobId || jobId);
+            reportToolExecution(toolId, jobId, result.jobId);
             setProcessing(false);
             setProgress(IDLE_PROGRESS);
             return;
@@ -424,7 +449,7 @@ export function useToolProcessor(toolId: string) {
                 ...(result.savedFileId ? { serverFileId: result.savedFileId } : {}),
               });
               useDailyQuotaStore.getState().consumeQuota(toolId, isLoggedInRef.current);
-              reportToolExecution(toolId, clientJobId || result.jobId);
+              reportToolExecution(toolId, clientJobId, result.jobId);
               setProcessing(false);
               setProgress(IDLE_PROGRESS);
               return;
@@ -550,7 +575,7 @@ export function useToolProcessor(toolId: string) {
               ...(result.savedFileId ? { serverFileId: result.savedFileId } : {}),
             });
             useDailyQuotaStore.getState().consumeQuota(toolId, isLoggedInRef.current);
-            reportToolExecution(toolId, clientJobId || result.jobId);
+            reportToolExecution(toolId, clientJobId, result.jobId);
           } catch {
             setError(toolErrorDict?.invalidServerResponse ?? "Invalid response from server");
           }
