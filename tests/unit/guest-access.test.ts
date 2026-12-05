@@ -2,7 +2,7 @@
  * release-prep-9 단위 테스트 — 손님 출입증 (AUTH_ENABLED=true, 토큰 없는 요청)
  * - 도구 처리·파이프라인 실행/일괄·AI 기능 조회만 손님(role: "user", isGuest: true)으로 허용
  * - 설정·사용자 관리·결제 관리·파이프라인 저장/목록/삭제는 401 유지
- * - 무효 토큰을 보낸 요청은 401 유지
+ * - polish-1: 만료·무효 토큰(및 무효 API 키)으로 도구 요청 시 손님(role: "user", isGuest: true) 200 폴백, 관리 경로는 401 유지
  * - 손님 11번째 요청 429 + 실패(501) 시 DECR 원복(prep-8 동작 유지)
  * - ensureAnonymousUser가 기존 role="admin" 계정을 "user"로 하향 갱신
  */
@@ -26,9 +26,14 @@ vi.mock("../../apps/api/src/config.js", () => ({
 vi.mock("../../apps/api/src/db/index.js", () => ({
   db: {
     select: () => ({
-      from: () => ({
-        where: async () => (mockAnonymousRow ? [mockAnonymousRow] : []),
-      }),
+      from: () => {
+        const rows = mockAnonymousRow ? [mockAnonymousRow] : [];
+        const query = Promise.resolve(rows) as Promise<unknown[]> & {
+          where: () => Promise<unknown[]>;
+        };
+        query.where = async () => rows;
+        return query;
+      },
     }),
     update: () => ({
       set: (vals: Record<string, unknown>) => ({
@@ -190,13 +195,49 @@ describe("release-prep-9: 손님 출입증 (AUTH_ENABLED=true)", () => {
     expect((await app.inject({ method: "POST", url: "/api/v1/pipeline/batch" })).statusCode).toBe(200);
     expect((await app.inject({ method: "GET", url: "/api/v1/features" })).statusCode).toBe(200);
 
-    // 무효 토큰이 있으면 도구 경로도 401 유지
-    const badTokenRes = await app.inject({
+    // polish-1: 만료·무효 토큰으로 도구 요청 시 손님(role='user', isGuest=true)으로 200 통과
+    const badTokenToolRes = await app.inject({
       method: "POST",
       url: "/api/v1/tools/image/resize",
-      headers: { authorization: "Bearer invalid_session_token" },
+      headers: { authorization: "Bearer expired_or_invalid_session_token" },
     });
-    expect(badTokenRes.statusCode).toBe(401);
+    expect(badTokenToolRes.statusCode).toBe(200);
+    expect(badTokenToolRes.json().user).toEqual({
+      id: "anonymous",
+      username: "guest",
+      role: "user",
+      isGuest: true,
+    });
+
+    // 무효 API 키(si_)도 도구 경로에서는 손님(절대 admin 불가)으로 200 통과
+    const badApiKeyToolRes = await app.inject({
+      method: "POST",
+      url: "/api/v1/tools/image/resize",
+      headers: { authorization: "Bearer si_invalid_key_1234567890" },
+    });
+    expect(badApiKeyToolRes.statusCode).toBe(200);
+    expect(badApiKeyToolRes.json().user.role).toBe("user");
+    expect(badApiKeyToolRes.json().user.isGuest).toBe(true);
+
+    // 만료·무효 토큰으로 설정·사용자 목록 요청 시 401 유지
+    expect(
+      (
+        await app.inject({
+          method: "GET",
+          url: "/api/v1/settings",
+          headers: { authorization: "Bearer expired_or_invalid_session_token" },
+        })
+      ).statusCode,
+    ).toBe(401);
+    expect(
+      (
+        await app.inject({
+          method: "GET",
+          url: "/api/v1/users",
+          headers: { authorization: "Bearer expired_or_invalid_session_token" },
+        })
+      ).statusCode,
+    ).toBe(401);
 
     // 관리·저장 경로는 모두 401
     expect((await app.inject({ method: "GET", url: "/api/v1/settings" })).statusCode).toBe(401);

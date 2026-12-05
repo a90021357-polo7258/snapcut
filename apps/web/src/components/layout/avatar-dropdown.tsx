@@ -12,15 +12,27 @@ import { cn } from "@/lib/utils";
 interface AvatarDropdownProps {
   onSettingsClick: () => void;
   variant?: "light" | "dark";
+  compact?: boolean;
 }
 
-export function AvatarDropdown({ onSettingsClick, variant = "light" }: AvatarDropdownProps) {
+export function AvatarDropdown({ onSettingsClick, variant = "light", compact = false }: AvatarDropdownProps) {
   const { t } = useTranslation();
   const commonDict = useCommonDict();
   const { authEnabled, isAuthenticated } = useAuth();
   const [open, setOpen] = useState(false);
+  const [tokenVersion, setTokenVersion] = useState(0);
   const ref = useRef<HTMLDivElement>(null);
 
+  useEffect(() => {
+    const onCleared = () => {
+      setOpen(false);
+      setTokenVersion((v) => v + 1);
+    };
+    window.addEventListener("snapotter:auth-cleared", onCleared);
+    return () => window.removeEventListener("snapotter:auth-cleared", onCleared);
+  }, []);
+
+  void tokenVersion;
   const hasToken = isAuthenticated || Boolean(localStorage.getItem("snapotter-token"));
   const username = localStorage.getItem("snapotter-username") || "admin";
   const initial = username.charAt(0).toUpperCase();
@@ -54,7 +66,8 @@ export function AvatarDropdown({ onSettingsClick, variant = "light" }: AvatarDro
           window.location.href = "/login";
         }}
         className={cn(
-          "px-3 py-1 rounded-full text-xs font-semibold transition-colors",
+          "rounded-full font-semibold transition-colors whitespace-nowrap shrink-0",
+          compact ? "px-2.5 py-1 text-[11px]" : "px-3 py-1 text-xs",
           variant === "dark"
             ? "bg-white/10 text-white hover:bg-white/20 border border-white/15"
             : "bg-slate-100 text-slate-800 hover:bg-slate-200 border border-slate-200/90",

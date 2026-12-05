@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { clearToken, formatHeaders } from "@/lib/api";
 import { useConnectionStore } from "@/stores/connection-store";
 
-interface AuthState {
+export interface AuthState {
   loading: boolean;
   authEnabled: boolean;
   isAuthenticated: boolean;
@@ -17,6 +17,24 @@ interface AuthState {
   ssoEnforced: boolean;
   loginMethod: string | null;
   hasLocalPassword: boolean;
+}
+
+/**
+ * snapotter:auth-cleared 이벤트 수신 시 상태 전이 규칙:
+ * 초기 인증 설정 확인 중(prev.loading === true)이면 상태를 변경하지 않아
+ * AuthGuard 가 !loading && !authEnabled 로 오판해 /login 에서 튕겨 보내는 문제를 막는다.
+ * 확인이 끝난 뒤에만 loading·authEnabled 는 그대로 두고 로그인 상태만 해제한다.
+ */
+export function applyAuthClearedState(prev: AuthState): AuthState {
+  if (prev.loading) return prev;
+  return {
+    ...prev,
+    isAuthenticated: false,
+    mustChangePassword: false,
+    mfaRequired: false,
+    role: null,
+    permissions: [],
+  };
 }
 
 const ANON_ADMIN_PERMISSIONS = [
@@ -135,6 +153,16 @@ export function useAuth() {
       }
     }
 
+    function handleAuthCleared() {
+      if (!cancelled) {
+        setState((prev) => applyAuthClearedState(prev));
+      }
+    }
+
+    if (typeof window !== "undefined") {
+      window.addEventListener("snapotter:auth-cleared", handleAuthCleared);
+    }
+
     checkAuth();
 
     const unsubscribe = useConnectionStore.subscribe((curr, prev) => {
@@ -145,6 +173,9 @@ export function useAuth() {
 
     return () => {
       cancelled = true;
+      if (typeof window !== "undefined") {
+        window.removeEventListener("snapotter:auth-cleared", handleAuthCleared);
+      }
       unsubscribe();
     };
   }, []);

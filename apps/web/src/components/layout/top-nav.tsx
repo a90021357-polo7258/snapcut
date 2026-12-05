@@ -251,7 +251,7 @@ export function TopNav({
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className={cn(
-              "p-1.5 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors mr-1 cursor-pointer",
+              "p-1.5 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors mr-1 shrink-0 cursor-pointer",
               isDark && "text-slate-300 hover:bg-[#333]",
             )}
             aria-label={dict.navDropdown?.openMenu || "메뉴 열기"}
@@ -259,10 +259,18 @@ export function TopNav({
             {mobileMenuOpen ? <X className="h-5 w-5 text-[#FF4200]" /> : <Menu className="h-5 w-5" />}
           </button>
 
+          <div className="mr-1 shrink-0">
+            <AvatarDropdown
+              onSettingsClick={onSettingsClick}
+              variant={isDark ? "dark" : "light"}
+              compact
+            />
+          </div>
+
           <button
             type="button"
             onClick={() => setProModalOpen(true)}
-            className="inline-flex items-center gap-1 px-2 py-1 rounded-lg border border-[#FF4200]/30 bg-[#FF4200]/10 text-[#FF4200] text-[11px] font-bold shadow-2xs mr-1 cursor-pointer active:scale-95 transition-all"
+            className="inline-flex items-center gap-1 px-2 py-1 rounded-lg border border-[#FF4200]/30 bg-[#FF4200]/10 text-[#FF4200] text-[11px] font-bold shadow-2xs mr-1 shrink-0 whitespace-nowrap cursor-pointer active:scale-95 transition-all"
           >
             <Crown className="w-3 h-3 text-[#FF4200]" />
             <span>PRO</span>

@@ -43,6 +43,9 @@ export function parseApiError(
   }
 
   const error = typeof body.error === "string" ? body.error : "";
+  if (isSessionExpired401(fallbackStatus, body, error)) {
+    clearToken();
+  }
   const details = body.details;
   if (!details) {
     return error || (body.message as string) || `Processing failed: ${fallbackStatus}`;
@@ -103,14 +106,44 @@ export function formatHeaders(init?: HeadersInit): Headers {
   return headers;
 }
 
+const AUTH_CLEARED_EVENT = "snapotter:auth-cleared";
+
+const SESSION_EXPIRED_MESSAGES = new Set([
+  "session expired or invalid",
+  "session expired due to inactivity",
+]);
+
+/**
+ * 서버가 실제로 반환하는 세션 만료 401 응답만 로그아웃(토큰 삭제) 대상으로 인정한다.
+ * ("Invalid TOTP code", "Invalid credentials", "Current password is incorrect" 등 일반 401은 제외)
+ */
+export function isSessionExpired401(
+  status: number,
+  body?: Record<string, unknown>,
+  message?: string,
+): boolean {
+  if (status !== 401) return false;
+  if (body?.code === "IDLE_TIMEOUT") return true;
+  const candidates = [
+    typeof body?.error === "string" ? body.error : "",
+    typeof body?.message === "string" ? body.message : "",
+    message ?? "",
+  ];
+  return candidates.some((c) => SESSION_EXPIRED_MESSAGES.has(c.trim().toLowerCase()));
+}
+
 async function throwWithMessage(res: Response): Promise<never> {
   let msg = `API error: ${res.status}`;
+  let body: Record<string, unknown> | undefined;
   try {
-    const body = await res.json();
-    if (body.error) msg = body.error;
-    else if (body.message) msg = body.message;
+    body = await res.json();
+    if (typeof body?.error === "string" && body.error) msg = body.error;
+    else if (typeof body?.message === "string" && body.message) msg = body.message;
   } catch {
     // response wasn't JSON — use the default message
+  }
+  if (isSessionExpired401(res.status, body, msg)) {
+    clearToken();
   }
   throw new Error(msg);
 }
@@ -192,6 +225,10 @@ export function setToken(token: string) {
 
 export function clearToken() {
   getBrowserStorage()?.removeItem("snapotter-token");
+  getBrowserStorage()?.removeItem("snapotter-username");
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new CustomEvent(AUTH_CLEARED_EVENT));
+  }
 }
 
 // ── File Upload / Download ──────────────────────────────────────

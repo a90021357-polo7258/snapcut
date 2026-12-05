@@ -702,8 +702,10 @@ export async function authRoutes(app: FastifyInstance): Promise<void> {
     const allTeams = await db.select().from(schema.teams);
     const teamNameById = new Map(allTeams.map((t) => [t.id, t.name]));
 
+    const visibleUsers = users.filter((u) => u.id !== "anonymous");
+
     return reply.send({
-      users: users.map((u) => ({
+      users: visibleUsers.map((u) => ({
         id: u.id,
         username: u.username,
         role: u.role,
@@ -822,10 +824,10 @@ export async function authRoutes(app: FastifyInstance): Promise<void> {
       });
     }
 
-    // Check user limit (0 = unlimited)
+    // Check user limit (0 = unlimited) — 손님용 내부 anonymous 행은 사용자 수 한도에서 제외
     if (MAX_USERS > 0) {
       const allUsers = await db.select().from(schema.users);
-      const userCount = allUsers.length;
+      const userCount = allUsers.filter((u) => u.id !== "anonymous").length;
       if (userCount >= MAX_USERS) {
         return reply.status(403).send({
           error: `User limit reached (${MAX_USERS} max)`,
@@ -1154,16 +1156,19 @@ export async function authMiddleware(app: FastifyInstance): Promise<void> {
 
     const isPublic = isPublicRoute(request.url);
     const isGuestAllowed = isGuestAllowedRoute(request.method, request.url);
+    const attachGuestUser = () => {
+      (request as FastifyRequest & { user?: AuthUser }).user = {
+        id: "anonymous",
+        username: "guest",
+        role: "user",
+        isGuest: true,
+      };
+    };
 
     const token = extractToken(request);
     if (!token) {
       if (isGuestAllowed) {
-        (request as FastifyRequest & { user?: AuthUser }).user = {
-          id: "anonymous",
-          username: "guest",
-          role: "user",
-          isGuest: true,
-        };
+        attachGuestUser();
         return;
       }
       // Public routes don't require a token
@@ -1238,6 +1243,11 @@ export async function authMiddleware(app: FastifyInstance): Promise<void> {
         authAttempts.inc({ method: "apikey", result: "failure" });
       }
 
+      // 손님 허용 도구 경로는 만료·무효 세션/API 키여도 일반 손님 권한(절대 admin 불가)으로 통과
+      if (isGuestAllowed) {
+        attachGuestUser();
+        return;
+      }
       // Public routes can proceed without a valid session
       if (isPublic) return;
       return reply.status(401).send({ error: "Session expired or invalid" });
@@ -1246,6 +1256,10 @@ export async function authMiddleware(app: FastifyInstance): Promise<void> {
     const [user] = await db.select().from(schema.users).where(eq(schema.users.id, session.userId));
 
     if (!user) {
+      if (isGuestAllowed) {
+        attachGuestUser();
+        return;
+      }
       if (isPublic) return;
       return reply.status(401).send({ error: "User not found" });
     }
@@ -1269,6 +1283,10 @@ export async function authMiddleware(app: FastifyInstance): Promise<void> {
           const elapsed = Date.now() - session.lastActivity.getTime();
           if (elapsed > idleTimeoutMinutes * 60 * 1000) {
             await db.delete(schema.sessions).where(eq(schema.sessions.id, token));
+            if (isGuestAllowed) {
+              attachGuestUser();
+              return;
+            }
             if (isPublic) return;
             return reply
               .status(401)
